@@ -3,6 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+import 'dotenv/config';
 import express, { Request, Response, NextFunction } from 'express';
 import path from 'path';
 import fs from 'fs';
@@ -20,6 +21,7 @@ import {
   buildSnapshots
 } from './src/server_db';
 import { Stage, Role, PriorityLevel, STAGES } from './src/types';
+import { generateChatReply } from './src/chat_service';
 
 // Create uploads directory on server startup
 const uploadsDir = path.join(process.cwd(), 'public', 'uploads');
@@ -476,6 +478,45 @@ async function startServer() {
   // GET Reports / Performance summary
   app.get('/api/reports', (req: Request, res: Response) => {
     res.json(getPerformanceMetrics());
+  });
+
+  // POST AI Chat — Operations Co-Pilot (server-side Gemini + live pipeline snapshot)
+  app.post('/api/chat', async (req: AuthRequest, res: Response) => {
+    const { messages } = req.body as { messages?: Array<{ role: string; content: string }> };
+
+    if (!messages || !Array.isArray(messages) || messages.length === 0) {
+      return res.status(400).json({ error: 'messages array is required.' });
+    }
+
+    const sanitized = messages
+      .filter(m => m && typeof m.content === 'string' && m.content.trim())
+      .map(m => ({
+        role: (m.role === 'model' ? 'model' : 'user') as 'user' | 'model',
+        content: m.content.trim(),
+      }));
+
+    if (sanitized.length === 0) {
+      return res.status(400).json({ error: 'At least one valid message is required.' });
+    }
+
+    try {
+      const reply = await generateChatReply(
+        sanitized,
+        req.user?.role,
+        req.user?.department
+      );
+      res.json({
+        message: {
+          role: 'model',
+          content: reply,
+        },
+      });
+    } catch (err) {
+      console.error('[Chat] Gemini error:', (err as Error).message);
+      res.status(503).json({
+        error: 'AI assistant is temporarily unavailable. Check GEMINI_API_KEY and try again.',
+      });
+    }
   });
 
   // GET Stall-detection scores — proxies in-progress orders to the Python
