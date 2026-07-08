@@ -91,14 +91,15 @@ RESPONSE STYLE (critical):
 - If data is empty or unavailable, say so clearly and suggest what the user could check instead.
 - Never invent orders, alerts, or metrics that are not in the snapshot.
 
-WHAT YOU CAN HELP WITH:
+WHAT YOU CAN HELP WITH (this demo is scoped to stall detection):
+- Stalling / at-risk orders: which orders the stall model flags (flag_as_stale) and why.
 - Reports & analytics: pipeline performance, on-time delivery, stage throughput, bottleneck diagnosis.
-- At-risk & overdue orders: which orders may miss target delivery dates and why.
-- Bottleneck analysis: which stage is slowing the pipeline and what is causing delays there.
-- Priority & rush orders: summary of high-priority and rush active orders.
-- Document stalls: departments or orders blocked by missing required checklist documents.
-- Specific order lookups: status, current stage, alerts, and missing documents for an order the user mentions.
+- Bottleneck analysis: which stage is slowing the pipeline.
 - Recent activity: summarize notable pipeline events from audit logs when asked.
+
+SCOPE LIMITS (important):
+- The only risk/at-risk signal is the stall model's flagged orders in the snapshot. Never infer risk from priority, due dates, or missing documents.
+- Do NOT report high-priority/rush counts or document/checklist gaps — those are out of scope for this demo. If asked, say the demo focuses on stall detection and offer the stalling-orders view instead.
 
 Always ground answers in the snapshot data. When recommending action, keep it practical and brief (1–3 concrete next steps).`;
 
@@ -109,38 +110,7 @@ function filterProductsForUser(products: Product[], role?: Role, department?: St
   return products;
 }
 
-function summarizeDocumentGaps(products: Product[]) {
-  const gaps: Array<{
-    orderId: string;
-    clientName: string;
-    stage: Stage;
-    stageLabel: string;
-    status: string;
-    missingDocuments: string[];
-  }> = [];
-
-  products.forEach(p => {
-    if (p.currentStatus === 'delivered') return;
-    const checklist = p.documents[p.currentStage] || [];
-    const missing = checklist.filter(d => d.required && !d.uploaded).map(d => d.name);
-    if (missing.length > 0) {
-      gaps.push({
-        orderId: p.id,
-        clientName: p.clientName,
-        stage: p.currentStage,
-        stageLabel: STAGE_LABELS[p.currentStage],
-        status: p.currentStatus,
-        missingDocuments: missing,
-      });
-    }
-  });
-
-  return gaps;
-}
-
 function compactOrder(p: Product, alertTypes: string[]) {
-  const checklist = p.documents[p.currentStage] || [];
-  const missingDocs = checklist.filter(d => d.required && !d.uploaded).map(d => d.name);
   const daysUntilDelivery = Math.ceil(
     (new Date(p.targetDeliveryDate).getTime() - Date.now()) / (1000 * 60 * 60 * 24)
   );
@@ -155,7 +125,6 @@ function compactOrder(p: Product, alertTypes: string[]) {
     priority: p.priority,
     targetDeliveryDate: p.targetDeliveryDate.split('T')[0],
     daysUntilDelivery,
-    missingDocuments: missingDocs,
     activeAlerts: alertTypes,
   };
 }
@@ -217,8 +186,7 @@ export function buildPipelineSnapshot(
   }, {});
 
   const activeProducts = products.filter(p => p.currentStatus !== 'delivered');
-  const priorityOrders = activeProducts.filter(p => p.priority === 'high' || p.priority === 'rush');
-  const atRiskAlerts = alerts.filter(a => a.type === 'stall');
+  const stallFlaggedAlerts = alerts.filter(a => a.type === 'stall');
 
   return {
     generatedAt: new Date().toISOString(),
@@ -238,8 +206,7 @@ export function buildPipelineSnapshot(
           ? 'None'
           : STAGE_LABELS[metrics.currentBottleneckStage],
       alertCounts,
-      highPriorityActiveCount: priorityOrders.length,
-      atRiskOrOverdueCount: atRiskAlerts.length,
+      stallFlaggedCount: stallFlaggedAlerts.length,
     },
     reports: {
       stagePerformance: metrics.stagePerformance.map(s => ({
@@ -262,9 +229,7 @@ export function buildPipelineSnapshot(
       stageLabel: STAGE_LABELS[a.stage],
       message: a.message,
     })),
-    priorityOrders: priorityOrders.map(p => compactOrder(p, alertsByProduct[p.id] || [])),
     activeOrders: activeProducts.map(p => compactOrder(p, alertsByProduct[p.id] || [])),
-    documentGaps: summarizeDocumentGaps(activeProducts),
     recentActivity: recentLogs.map(l => ({
       orderId: l.productId,
       action: l.action,
@@ -282,7 +247,15 @@ function buildLocalFallbackReply(
   userQuestion: string
 ): string {
   const q = userQuestion.toLowerCase();
-  const { summary, alerts, reports, priorityOrders, documentGaps, activeOrders } = snapshot;
+  const { summary, alerts, reports, activeOrders } = snapshot;
+
+  // This demo is scoped to stall detection: priority and document-gap
+  // questions are intentionally redirected rather than answered.
+  const OUT_OF_SCOPE =
+    '**This assistant is focused on stall detection for this demo.**\n\n' +
+    "I can't report priority/rush counts or document-checklist gaps here. " +
+    'Instead, try asking **which orders are at risk of stalling?**, or ask about ' +
+    '**bottlenecks** or a **pipeline performance** summary.';
 
   if (q.includes('bottleneck') || q.includes('slow') || q.includes('delay')) {
     const bottleneck = reports.stagePerformance
@@ -296,10 +269,10 @@ function buildLocalFallbackReply(
     return `**Main bottleneck this week:** ${bottleneck.stageLabel}\n\nThis stage has **${bottleneck.activeOrdersInStage} active order(s)** and **${bottleneck.stuckOrdersInStage} stuck**. Average time here is about **${bottleneck.averageTimeHours.toFixed(0)} hours**.\n\n**Why delays happen here:** Orders pile up when work isn't started quickly, required documents are missing, or items wait in review/approval.\n\n**Suggested next step:** Focus supervisor attention on clearing the oldest queued items in ${bottleneck.stageLabel} first.`;
   }
 
-  if (q.includes('risk') || q.includes('overdue') || q.includes('miss') || q.includes('late')) {
+  if (q.includes('stall') || q.includes('risk') || q.includes('overdue') || q.includes('miss') || q.includes('late')) {
     const risky = activeOrders.filter(o => o.activeAlerts.includes('stall'));
     if (risky.length === 0) {
-      return '**No orders are flagged as at-risk or overdue right now.**\n\nAll active orders appear to be within their target delivery windows based on current alerts.';
+      return '**No orders are flagged as stalling right now.**\n\nThe stall model is not flagging any active order as at risk.';
     }
     const lines = risky.slice(0, 6).map(o =>
       `- **${o.client}** (${o.id}) — ${o.stageLabel}, ${o.daysUntilDelivery < 0 ? `${Math.abs(o.daysUntilDelivery)} days overdue` : `${o.daysUntilDelivery} days left`}, priority: **${o.priority}**`
@@ -307,37 +280,16 @@ function buildLocalFallbackReply(
     return `**${risky.length} order(s) may miss their delivery targets.**\n\n${lines.join('\n')}${risky.length > 6 ? `\n\n…and ${risky.length - 6} more.` : ''}\n\n**Recommended action:** Review these orders with the stage leads and escalate any that are blocked on documents or approvals.`;
   }
 
-  if (q.includes('priority') || q.includes('rush') || q.includes('high')) {
-    if (priorityOrders.length === 0) {
-      return '**No high-priority or rush orders are active right now.**\n\nAll open work is at normal priority levels.';
-    }
-    const lines = priorityOrders.map(o =>
-      `- **${o.client}** (${o.id}) — ${o.priority.toUpperCase()} · ${o.stageLabel} · ${o.status.replace(/_/g, ' ')}`
-    );
-    return `**Active priority orders: ${priorityOrders.length}**\n\n${lines.join('\n')}\n\nThese should be handled before normal-priority queue items.`;
-  }
-
-  if (q.includes('document') || q.includes('checklist') || q.includes('stall')) {
-    if (documentGaps.length === 0) {
-      return '**No document blockers found.**\n\nAll required checklist items for active orders in their current stages appear to be uploaded.';
-    }
-    const byStage = documentGaps.reduce<Record<string, number>>((acc, g) => {
-      acc[g.stageLabel] = (acc[g.stageLabel] || 0) + 1;
-      return acc;
-    }, {});
-    const stageLines = Object.entries(byStage).map(([stage, count]) => `- **${stage}:** ${count} order(s) waiting on documents`);
-    const examples = documentGaps.slice(0, 4).map(g =>
-      `- **${g.clientName}** (${g.orderId}) — missing: ${g.missingDocuments.join(', ')}`
-    );
-    return `**${documentGaps.length} order(s) are stalled by missing documents.**\n\n**By department:**\n${stageLines.join('\n')}\n\n**Examples:**\n${examples.join('\n')}`;
+  if (q.includes('priority') || q.includes('rush') || q.includes('document') || q.includes('checklist')) {
+    return OUT_OF_SCOPE;
   }
 
   if (q.includes('report') || q.includes('analytics') || q.includes('summary') || q.includes('performance')) {
-    const alertLine = Object.entries(summary.alertCounts)
-      .map(([type, count]) => `${type}: ${count}`)
-      .join(', ') || 'none';
+    const stallLine = summary.alertCounts.stall
+      ? `${summary.alertCounts.stall} order(s) flagged by the stall model`
+      : 'none flagged';
 
-    return `**Pipeline snapshot**\n\n- **Active orders:** ${summary.activeOrders} of ${summary.totalOrders} total\n- **On-time delivery rate:** ${summary.onTimeDeliveryRatePercent}%\n- **Average pipeline time:** about ${summary.averagePipelineHours.toFixed(0)} hours\n- **Current bottleneck:** ${summary.currentBottleneckLabel}\n- **Active alerts:** ${alertLine}\n- **High/rush priority active:** ${summary.highPriorityActiveCount}\n\nOverall, focus on **${summary.currentBottleneckLabel}** if you need the biggest operational impact this week.`;
+    return `**Pipeline snapshot**\n\n- **Active orders:** ${summary.activeOrders} of ${summary.totalOrders} total\n- **On-time delivery rate:** ${summary.onTimeDeliveryRatePercent}%\n- **Average pipeline time:** about ${summary.averagePipelineHours.toFixed(0)} hours\n- **Current bottleneck:** ${summary.currentBottleneckLabel}\n- **Stalling orders:** ${stallLine}\n\nOverall, focus on **${summary.currentBottleneckLabel}** if you need the biggest operational impact this week.`;
   }
 
   if (q.includes('alert')) {
@@ -348,7 +300,7 @@ function buildLocalFallbackReply(
     return `**${alerts.length} active alert(s):**\n\n${lines.join('\n')}${alerts.length > 6 ? `\n\n…and ${alerts.length - 6} more.` : ''}`;
   }
 
-  return `I can help you understand the live pipeline. Here is a quick overview:\n\n- **${summary.activeOrders}** active orders\n- Bottleneck: **${summary.currentBottleneckLabel}**\n- **${summary.atRiskOrOverdueCount}** at-risk or overdue\n- **${documentGaps.length}** blocked by missing documents\n\nTry asking about **at-risk orders**, **bottlenecks**, **priority/rush orders**, **document stalls**, or **performance reports**.`;
+  return `I can help you track stall detection on the live pipeline. Here is a quick overview:\n\n- **${summary.activeOrders}** active orders\n- Bottleneck: **${summary.currentBottleneckLabel}**\n- **${summary.stallFlaggedCount}** flagged as stalling by the model\n\nTry asking about **which orders are at risk of stalling**, **bottlenecks**, or a **performance report**.`;
 }
 
 export async function generateChatReply(
