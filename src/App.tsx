@@ -16,6 +16,7 @@ import {
 import { 
   Header 
 } from './components/Header';
+import ChatbotWidget from './components/ChatbotWidget';
 import { 
   Product, 
   HistoryLog, 
@@ -2025,6 +2026,10 @@ export default function App() {
           </div>
         </div>
       </footer>
+
+      {isLoggedIn && authToken && (
+        <ChatbotWidget authToken={authToken} onRefreshData={fetchData} />
+      )}
 
     </div>
   );
