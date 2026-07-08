@@ -13,8 +13,6 @@ import {
   getProducts,
   getProductById,
   getHistoryLogs,
-  getAlerts,
-  evaluateAlerts,
   createProduct,
   getPerformanceMetrics,
   performAtomicAction,
@@ -105,11 +103,8 @@ async function startServer() {
     };
   };
 
-  // --- Background AI Watchdog (Every 15s) ---
-  setInterval(() => {
-    console.log('[AI Watchdog] Running routine pipeline evaluation...');
-    evaluateAlerts();
-  }, 15000);
+  // Notifications are produced by the stall-detection model (see
+  // GET /api/stall/scores), not by a background heuristic loop. No watchdog.
 
   // --- API Endpoints ---
 
@@ -137,7 +132,6 @@ async function startServer() {
 
   // GET all products (filterable by role department queue)
   app.get('/api/products', (req: AuthRequest, res: Response) => {
-    evaluateAlerts();
     let result = getProducts();
 
     // If Department Staff or Department Head, filter by their department queue automatically
@@ -469,18 +463,6 @@ async function startServer() {
     }
   });
 
-  // GET Alerts
-  app.get('/api/alerts', (req: Request, res: Response) => {
-    evaluateAlerts();
-    res.json(getAlerts());
-  });
-
-  // POST Manual AI evaluation trigger
-  app.post('/api/alerts/evaluate', (req: Request, res: Response) => {
-    evaluateAlerts();
-    res.json(getAlerts());
-  });
-
   // GET Product History Log
   app.get('/api/products/:id/history', (req: Request, res: Response) => {
     res.json(getHistoryLogs(req.params.id));
@@ -493,7 +475,6 @@ async function startServer() {
 
   // GET Reports / Performance summary
   app.get('/api/reports', (req: Request, res: Response) => {
-    evaluateAlerts();
     res.json(getPerformanceMetrics());
   });
 

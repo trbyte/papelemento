@@ -4,15 +4,15 @@
  */
 
 import React, { useState } from 'react';
-import { Bell, RefreshCw, ShieldCheck } from 'lucide-react';
-import { Role, Stage, Alert, STAGE_LABELS } from '../types';
+import { Bell, RefreshCw, Gauge } from 'lucide-react';
+import { Role, Stage, StallNotification, STAGE_LABELS } from '../types';
 
 interface HeaderProps {
   currentRole: Role;
   currentDept: Stage;
   onRoleChange: (role: Role, department: Stage) => void;
-  alerts: Alert[];
-  onTriggerWatchdog: () => void;
+  notifications: StallNotification[];
+  onRescore: () => void;
   onResetSeed: () => void;
   systemTime: Date;
 }
@@ -21,8 +21,8 @@ export const Header: React.FC<HeaderProps> = ({
   currentRole,
   currentDept,
   onRoleChange,
-  alerts,
-  onTriggerWatchdog,
+  notifications,
+  onRescore,
   onResetSeed,
   systemTime
 }) => {
@@ -50,7 +50,7 @@ export const Header: React.FC<HeaderProps> = ({
 
   const handleEvaluate = async () => {
     setIsEvaluating(true);
-    await onTriggerWatchdog();
+    await onRescore();
     setTimeout(() => setIsEvaluating(false), 500);
   };
 
@@ -62,7 +62,7 @@ export const Header: React.FC<HeaderProps> = ({
     }
   };
 
-  const activeAlerts = alerts.filter(a => !a.resolved);
+  const activeAlerts = notifications;
 
   return (
     <header className="sticky top-0 z-40 bg-white border-b border-slate-200 shadow-sm">
@@ -131,46 +131,40 @@ export const Header: React.FC<HeaderProps> = ({
               )}
             </button>
 
-            {/* Alerts Dropdown Panel */}
+            {/* Notifications Dropdown Panel (stall-detection model) */}
             {showAlertPanel && (
               <div className="absolute right-0 mt-2 w-80 bg-white border border-slate-200 shadow-xl rounded-xl z-50 overflow-hidden">
                 <div className="bg-slate-900 px-4 py-3 text-white flex items-center justify-between">
                   <div className="flex items-center space-x-2">
-                    <ShieldCheck className="w-4 h-4 text-emerald-400" />
-                    <span className="font-display font-semibold text-sm">AI Watchdog Alerts</span>
+                    <Gauge className="w-4 h-4 text-rose-400" />
+                    <span className="font-display font-semibold text-sm">Stall Detection Alerts</span>
                   </div>
-                  <span className="bg-red-500/20 text-red-300 font-mono text-[10px] px-1.5 py-0.5 rounded border border-red-500/30">
-                    {activeAlerts.length} Active
+                  <span className="bg-rose-500/20 text-rose-300 font-mono text-[10px] px-1.5 py-0.5 rounded border border-rose-500/30">
+                    {activeAlerts.length} Flagged
                   </span>
                 </div>
                 <div className="max-h-80 overflow-y-auto divide-y divide-slate-100">
                   {activeAlerts.length === 0 ? (
                     <div className="p-6 text-center text-slate-400 text-xs">
-                      All systems operating normally. No alerts triggered.
+                      No orders flagged by the stall-detection model.
                     </div>
                   ) : (
-                    activeAlerts.map(alert => (
-                      <div key={alert.id} className="p-3 hover:bg-slate-50 transition-colors">
+                    activeAlerts.map(note => (
+                      <div key={note.productId} className="p-3 hover:bg-slate-50 transition-colors">
                         <div className="flex items-center justify-between mb-1">
                           <span className="font-semibold text-slate-800 text-xs truncate">
-                            {alert.productName}
+                            {note.productName}
                           </span>
-                          <span className={`text-[9px] font-bold font-mono uppercase px-1.5 py-0.5 rounded ${
-                            alert.type === 'overdue' ? 'bg-rose-100 text-rose-700 font-extrabold' :
-                            alert.type === 'stuck' ? 'bg-amber-100 text-amber-700' :
-                            alert.type === 'rejected' ? 'bg-red-100 text-red-700 font-extrabold animate-pulse' :
-                            alert.type === 'idle' ? 'bg-purple-100 text-purple-700' :
-                            'bg-sky-100 text-sky-700'
-                          }`}>
-                            {alert.type.replace('_', ' ')}
+                          <span className="text-[9px] font-bold font-mono uppercase px-1.5 py-0.5 rounded bg-rose-100 text-rose-700 font-extrabold">
+                            {note.latePct}% late
                           </span>
                         </div>
                         <p className="text-[11px] text-slate-500 line-clamp-2 leading-relaxed">
-                          {alert.message}
+                          {note.topReason}
                         </p>
                         <div className="mt-1 flex items-center justify-between text-[10px] font-mono text-slate-400">
-                          <span>Stage: {STAGE_LABELS[alert.stage].split('.')[1].trim()}</span>
-                          <span>{new Date(alert.detectedAt).toLocaleTimeString()}</span>
+                          <span>Stage: {STAGE_LABELS[note.stage].split('.')[1].trim()}</span>
+                          <span>~{note.predictedRemainingDays.toFixed(1)}d left</span>
                         </div>
                       </div>
                     ))
@@ -178,15 +172,15 @@ export const Header: React.FC<HeaderProps> = ({
                 </div>
                 <div className="bg-slate-50 px-3 py-2.5 text-center border-t border-slate-100 space-y-1.5">
                   <div className="text-[9px] text-slate-400 font-mono flex items-center justify-center space-x-1">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                    <span>Watchdog Auto-Scanning Active (15s Loop)</span>
+                    <span className="w-1.5 h-1.5 rounded-full bg-rose-500 animate-pulse" />
+                    <span>XGBoost stall-detection model</span>
                   </div>
                   <button
                     onClick={handleEvaluate}
                     className="text-[11px] text-indigo-600 font-semibold hover:underline flex items-center justify-center mx-auto space-x-1"
                   >
-                    <RefreshCw className="w-3 h-3 text-indigo-500" />
-                    <span>Trigger Manual Diagnostic Scan</span>
+                    <RefreshCw className={`w-3 h-3 text-indigo-500 ${isEvaluating ? 'animate-spin' : ''}`} />
+                    <span>Re-score orders</span>
                   </button>
                 </div>
               </div>

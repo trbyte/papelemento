@@ -24,7 +24,7 @@ import {
   Sparkles,
   CheckCircle2
 } from 'lucide-react';
-import { Product, HistoryLog, STAGE_LABELS, Stage, STAGES, STAGE_LABELS as FULL_STAGE_LABELS } from '../types';
+import { Product, HistoryLog, STAGE_LABELS, Stage, STAGES, STAGE_LABELS as FULL_STAGE_LABELS, StallScore } from '../types';
 import { PipelineStepper } from './PipelineStepper';
 
 interface ProductCardDetailProps {
@@ -38,6 +38,7 @@ interface ProductCardDetailProps {
   onHeadSubmit?: (productId: string, action: 'submit' | 'reject', reason?: string) => Promise<void>;
   onManagerAction?: (productId: string, action: 'approve' | 'reject', reason?: string) => Promise<void>;
   onBack?: () => void;
+  stallScore?: StallScore;
 }
 
 const STAGE_SHORT_NAMES: Record<Stage, string> = {
@@ -60,7 +61,8 @@ export const ProductCardDetail: React.FC<ProductCardDetailProps> = ({
   onCompleteWork,
   onHeadSubmit,
   onManagerAction,
-  onBack
+  onBack,
+  stallScore
 }) => {
   const [dragActive, setDragActive] = useState<string | null>(null);
   const [rejectReason, setRejectReason] = useState('');
@@ -140,28 +142,16 @@ export const ProductCardDetail: React.FC<ProductCardDetailProps> = ({
            date.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit', hour12: true });
   };
 
-  // Get active AI flags if any
-  const getAiWatchdogFlags = () => {
-    if (daysLeft < 0) {
-      return {
-        type: 'overdue',
-        message: `✦ AI note — this order PO-${product.id} has breached its delivery date by ${Math.abs(daysLeft)} day(s). Flagged so it receives high-priority dispatch.`
-      };
-    } else if (product.currentStatus === 'queued' && daysLeft <= 2) {
-      return {
-        type: 'at_risk',
-        message: `✦ AI note — PO-${product.id} has only ${daysLeft} day(s) remaining, but is currently stuck in queue. Flagged so it doesn't slip.`
-      };
-    } else if (product.currentStatus === 'rejected') {
-      return {
-        type: 'rejected',
-        message: `✦ AI note — This document has been returned with remarks. Corrective file uploads are required by staff.`
-      };
-    }
-    return null;
-  };
-
-  const aiFlag = getAiWatchdogFlags();
+  // Stall-detection model flag for this order (the sole risk signal). Present
+  // only when the XGBoost model flags the order (`flag_as_stale`); the message
+  // is the model's own top reason plus its predicted remaining time.
+  const stallFlag = stallScore && stallScore.flag_as_stale
+    ? {
+        message: `✦ Stall model — ${stallScore.top_reason} `
+          + `Predicted ${stallScore.predicted_remaining_days.toFixed(1)} day(s) of work left, `
+          + `${Math.round(stallScore.late_probability * 100)}% late risk. Prioritize so it doesn't slip.`
+      }
+    : null;
 
   return (
     <div className="space-y-6 max-w-5xl mx-auto">
@@ -413,13 +403,13 @@ export const ProductCardDetail: React.FC<ProductCardDetailProps> = ({
           </div>
         </div>
 
-        {/* AI Watchdog Warning Banner (2c) */}
-        {aiFlag && (
-          <div className="bg-amber-50/50 border border-amber-200 rounded-xl p-4 text-xs text-amber-800 flex items-start space-x-3">
-            <Sparkles className="w-4 h-4 text-amber-600 shrink-0 mt-0.5 animate-pulse" />
+        {/* Stall-detection model flag banner (2c) */}
+        {stallFlag && (
+          <div className="bg-rose-50/50 border border-rose-200 rounded-xl p-4 text-xs text-rose-800 flex items-start space-x-3">
+            <Sparkles className="w-4 h-4 text-rose-600 shrink-0 mt-0.5 animate-pulse" />
             <div>
-              <p className="font-bold text-amber-900 font-display">AI Watchdog Alert</p>
-              <p className="mt-0.5 font-medium leading-relaxed">{aiFlag.message}</p>
+              <p className="font-bold text-rose-900 font-display">Stall Detection Alert</p>
+              <p className="mt-0.5 font-medium leading-relaxed">{stallFlag.message}</p>
             </div>
           </div>
         )}

@@ -76,6 +76,18 @@ export interface StallScore {
   reasons: string[];
 }
 
+// A single notification, derived on the client by joining a flagged StallScore
+// to its Product. Replaces the old heuristic Alert as the sole notification
+// source across the app — the stall model's `flag_as_stale` is the only trigger.
+export interface StallNotification {
+  productId: string;
+  productName: string;
+  stage: Stage;
+  latePct: number;             // late_probability * 100, rounded
+  predictedRemainingDays: number;
+  topReason: string;
+}
+
 export interface DocumentChecklistItem {
   name: string;
   required: boolean;
@@ -150,19 +162,6 @@ export interface HistoryLog {
   performedByUserName: string;
   timestamp: string;
   details: string;
-}
-
-export type AlertType = 'stuck' | 'overdue' | 'at_risk' | 'rejected' | 'idle';
-
-export interface Alert {
-  id: string;
-  productId: string;
-  productName: string;
-  type: AlertType;
-  message: string;
-  stage: Stage;
-  detectedAt: string;
-  resolved: boolean;
 }
 
 // Performance & Bottleneck reporting interfaces

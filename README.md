@@ -2,7 +2,7 @@
 
 Welcome to the full-stack prototype of the queue-based document tracking and workflow automation system for **Papelemento**, a manufacturing company. 
 
-This prototype digitalizes a 7-stage sequential production pipeline with role-based approvals, dynamic priority-driven queues, and an automated background AI Monitor (Watchdog) that raises real-time alerts for stuck, overdue, or at-risk orders.
+This prototype digitalizes a 7-stage sequential production pipeline with role-based approvals, dynamic priority-driven queues, and a trained **XGBoost stall-detection model** that scores every in-progress order and raises the app's notifications for the ones predicted to slip their promised date.
 
 ## 🛠️ Full-Stack Technology Stack
 
@@ -35,31 +35,43 @@ To test all workflows, use the **User/Role Switcher Dropdown** in the header. Th
 | **Sales Representative** | Register new orders, edit order specs, and adjust priority levels at any time (immediately re-sorts queues). |
 | **Department Staff** | See only their department's queue, mark work in progress, drag-and-drop/upload required checklists, and submit work as completed. |
 | **Department Head** | Audit and verify checklist uploads. Approve to submit to Manager, or reject with a reason to return back to staff. |
-| **Manufacturing Manager** | Full visibility of all 7 pipeline queues. Approve to advance a product or reject back to a department. Receives AI alerts. |
+| **Manufacturing Manager** | Full visibility of all 7 pipeline queues. Approve to advance a product or reject back to a department. Receives stall-detection notifications. |
 
 ---
 
-## 🤖 AI Watchdog Monitor
+## 🔔 Notifications — Stall Detection is the single source
 
-The **AI Watchdog** runs as a background process checking the database on a set interval. It evaluates active items against:
-1. **Stuck-in-Stage Alert**: Flags any product resting in a queue for more than **48 hours** (relative to stage entry timestamp).
-2. **Delivery Date Breach**: Flags any product whose target delivery date has passed as **Overdue**.
-3. **At-Risk Warning (Heuristic Trend)**: Early alert system that compares remaining pipeline stages against available days. (If remaining stages count exceeds available days, the product is flagged as "At Risk").
+There is **no background heuristic watchdog**. Every notification in the app — the
+header bell + badge, the manager's dashboard banner, the "stall-flagged orders" feed,
+the per-stage pipeline dots, and the per-order detail banner — is driven by **one**
+signal: the stall-detection model's `flag_as_stale` verdict (see the module below).
+
+- An order is flagged when the model predicts it needs more remaining work-days than it
+  has left before its promised date, or its late-probability crosses the flag line.
+- Notifications are computed on the client by joining the model's flagged scores
+  (`GET /api/stall/scores`) to their products — nothing is polled or cached server-side.
+- If the Python scoring sidecar is offline, the app **fails soft**: notifications simply
+  go empty and the Stall Detection tab shows a "service offline" state (no errors).
+- Only orders carrying model attributes are scored, so the legacy workflow seed lots do
+  not raise notifications — the demo's risk signal comes entirely from the scored orders.
 
 ---
 
 ## 📦 Database Seeding & Reset
 
 The database is initialized automatically with realistic production data:
-- **Product A (On-Track)**: Stage 5 (`PRODUCTION`), high priority.
-- **Product B (Stuck)**: Stage 3 (`MOLDING`), normal priority, entered stage **96 hours ago** (instantly triggers a **Stuck Alert**).
-- **Product C (Overdue)**: Stage 6 (`PAINTING`), rush priority, delivery date was **2 days ago** (instantly triggers an **Overdue Alert**).
-- **Product D (At-Risk)**: Stage 2 (`PDDAF`), high priority, delivery is **tomorrow** (instantly triggers an **At Risk Alert**).
-- **Product E (Delivered)**: Fully complete.
+- **Workflow demo lots (Products A–E)**: representative orders spread across the pipeline
+  (on-track, mid-stage, and a delivered lot) used to exercise the queue/approval flow.
+  These are legacy workflow lots without model attributes, so they do not raise
+  stall-detection notifications.
+- **15 scored stall-detection orders** (`CUR-…`): seeded from the model's demo board with
+  their verbatim feature snapshot, sampling the late-% range smoothly so the notification
+  spread is visible in a demo (see the Stall Detection module below).
 
 ### 🔄 Admin Triggers
-In the header, the following custom utility buttons are available:
-- **`Cpu Icon` (AI Scan)**: Manually trigger the background AI Watchdog to evaluate active queues instantly.
+In the header, the following utility controls are available:
+- **`Re-score orders`** (bell dropdown / pipeline strip): re-pull the model's scores so
+  notifications recompute immediately (they otherwise refresh on the normal data poll).
 - **`Refresh Icon` (Seed Reset)**: Reset the database and clear all uploads back to the pristine seed state.
 
 ---
