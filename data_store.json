@@ -1,0 +1,1374 @@
+{
+  "products": [
+    {
+      "id": "prod-001",
+      "clientName": "Alpha Aerospace Corp",
+      "specs": "Custom Grade-5 Titanium Turbine Blades (Batch of 48)",
+      "customizationNotes": "Requires heat resistance treatment testing logs attached to casting report.",
+      "targetDeliveryDate": "2026-07-15T09:50:08.876Z",
+      "currentStage": "PRODUCTION",
+      "currentStatus": "in-progress",
+      "priority": "high",
+      "customizationRequests": [
+        {
+          "id": "cust-1",
+          "requestText": "Thermal barrier coating thickness test",
+          "status": "pending"
+        }
+      ],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_signed.pdf",
+            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedByRole": "Department Staff",
+            "uploadedByUserName": "pddaf_staff"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Customer_Signed_Contract_signed.pdf",
+            "fileUrl": "/uploads/Customer_Signed_Contract_signed.pdf",
+            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedByRole": "Department Staff",
+            "uploadedByUserName": "pddaf_staff"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_Reference_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_Reference_signed.pdf",
+            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedByRole": "Department Staff",
+            "uploadedByUserName": "pddaf_staff"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "3D_CAD_Model_Design_signed.pdf",
+            "fileUrl": "/uploads/3D_CAD_Model_Design_signed.pdf",
+            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedByRole": "Department Staff",
+            "uploadedByUserName": "pddaf_staff"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Technical_Blueprint_Blueprint_signed.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Blueprint_signed.pdf",
+            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedByRole": "Department Staff",
+            "uploadedByUserName": "pddaf_staff"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Material_Specs_Approval_Sheet_signed.pdf",
+            "fileUrl": "/uploads/Material_Specs_Approval_Sheet_signed.pdf",
+            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedByRole": "Department Staff",
+            "uploadedByUserName": "pddaf_staff"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Technical_Blueprint_Reference_signed.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Reference_signed.pdf",
+            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedByRole": "Department Staff",
+            "uploadedByUserName": "pddaf_staff"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Mold_Integrity_Report_signed.pdf",
+            "fileUrl": "/uploads/Mold_Integrity_Report_signed.pdf",
+            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedByRole": "Department Staff",
+            "uploadedByUserName": "pddaf_staff"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pattern_Release_Verification_signed.pdf",
+            "fileUrl": "/uploads/Pattern_Release_Verification_signed.pdf",
+            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedByRole": "Department Staff",
+            "uploadedByUserName": "pddaf_staff"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Mold_Integrity_Report_Reference_signed.pdf",
+            "fileUrl": "/uploads/Mold_Integrity_Report_Reference_signed.pdf",
+            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedByRole": "Department Staff",
+            "uploadedByUserName": "pddaf_staff"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pouring_Logs_and_Temperature_Sheet_signed.pdf",
+            "fileUrl": "/uploads/Pouring_Logs_and_Temperature_Sheet_signed.pdf",
+            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedByRole": "Department Staff",
+            "uploadedByUserName": "pddaf_staff"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Spectrochemical_Metal_Analysis_signed.pdf",
+            "fileUrl": "/uploads/Spectrochemical_Metal_Analysis_signed.pdf",
+            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedByRole": "Department Staff",
+            "uploadedByUserName": "pddaf_staff"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-06-28T09:50:08.876Z",
+          "workCompletedAt": "2026-06-29T09:50:08.876Z",
+          "headCheckedAt": "2026-06-29T09:50:08.876Z",
+          "managerApprovedAt": "2026-06-30T09:50:08.876Z"
+        },
+        "PDDAF": {
+          "enteredAt": "2026-06-30T09:50:08.876Z",
+          "workCompletedAt": "2026-07-01T09:50:08.876Z",
+          "headCheckedAt": "2026-07-01T09:50:08.876Z",
+          "managerApprovedAt": "2026-07-02T09:50:08.876Z"
+        },
+        "MOLDING": {
+          "enteredAt": "2026-07-02T09:50:08.876Z",
+          "workCompletedAt": "2026-07-03T09:50:08.876Z",
+          "headCheckedAt": "2026-07-03T09:50:08.876Z",
+          "managerApprovedAt": "2026-07-04T09:50:08.876Z"
+        },
+        "CASTING": {
+          "enteredAt": "2026-07-04T09:50:08.876Z",
+          "workCompletedAt": "2026-07-06T09:50:08.876Z",
+          "headCheckedAt": "2026-07-06T09:50:08.876Z",
+          "managerApprovedAt": "2026-07-07T09:50:08.876Z"
+        },
+        "PRODUCTION": {
+          "enteredAt": "2026-07-07T09:50:08.876Z",
+          "workStartedAt": "2026-07-07T09:50:08.876Z"
+        },
+        "PAINTING": {},
+        "PACKING": {}
+      },
+      "createdAt": "2026-06-28T09:50:08.876Z",
+      "updatedAt": "2026-07-07T09:50:08.876Z"
+    },
+    {
+      "id": "prod-002",
+      "clientName": "Beta BioMedical Inc",
+      "specs": "Medical Grade Orthopedic Hip Joint Implants (Batch of 100)",
+      "customizationNotes": "Mirror polish finish and ultra-clean room molding.",
+      "targetDeliveryDate": "2026-07-18T09:50:08.876Z",
+      "currentStage": "MOLDING",
+      "currentStatus": "queued",
+      "priority": "normal",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_final.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_final.pdf",
+            "uploadedAt": "2026-07-02T09:50:08.876Z"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Customer_Signed_Contract_final.pdf",
+            "fileUrl": "/uploads/Customer_Signed_Contract_final.pdf",
+            "uploadedAt": "2026-07-02T09:50:08.876Z"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_Reference_final.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_Reference_final.pdf",
+            "uploadedAt": "2026-07-02T09:50:08.876Z"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "3D_CAD_Model_Design_final.pdf",
+            "fileUrl": "/uploads/3D_CAD_Model_Design_final.pdf",
+            "uploadedAt": "2026-07-02T09:50:08.876Z"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Technical_Blueprint_Blueprint_final.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Blueprint_final.pdf",
+            "uploadedAt": "2026-07-02T09:50:08.876Z"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Material_Specs_Approval_Sheet_final.pdf",
+            "fileUrl": "/uploads/Material_Specs_Approval_Sheet_final.pdf",
+            "uploadedAt": "2026-07-02T09:50:08.876Z"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-06-26T09:50:08.876Z",
+          "workCompletedAt": "2026-06-27T09:50:08.876Z",
+          "headCheckedAt": "2026-06-27T09:50:08.876Z",
+          "managerApprovedAt": "2026-06-28T09:50:08.876Z"
+        },
+        "PDDAF": {
+          "enteredAt": "2026-06-28T09:50:08.876Z",
+          "workCompletedAt": "2026-06-30T09:50:08.876Z",
+          "headCheckedAt": "2026-06-30T09:50:08.876Z",
+          "managerApprovedAt": "2026-07-02T09:50:08.876Z"
+        },
+        "MOLDING": {
+          "enteredAt": "2026-07-02T09:50:08.876Z"
+        },
+        "CASTING": {},
+        "PRODUCTION": {},
+        "PAINTING": {},
+        "PACKING": {}
+      },
+      "createdAt": "2026-06-26T09:50:08.876Z",
+      "updatedAt": "2026-07-02T09:50:08.876Z"
+    },
+    {
+      "id": "prod-003",
+      "clientName": "Gamma Gaskets Ltd",
+      "specs": "High-Temperature Silicone Valve Flange Seals (Batch of 500)",
+      "customizationNotes": "Special red chemical-resistant sealant coating required.",
+      "targetDeliveryDate": "2026-07-06T09:50:08.876Z",
+      "currentStage": "PAINTING",
+      "currentStatus": "pending_head_review",
+      "priority": "rush",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_ok.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_ok.pdf",
+            "uploadedAt": "2026-07-06T09:50:08.876Z"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Customer_Signed_Contract_ok.pdf",
+            "fileUrl": "/uploads/Customer_Signed_Contract_ok.pdf",
+            "uploadedAt": "2026-07-06T09:50:08.876Z"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_Reference_ok.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_Reference_ok.pdf",
+            "uploadedAt": "2026-07-06T09:50:08.876Z"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "3D_CAD_Model_Design_ok.pdf",
+            "fileUrl": "/uploads/3D_CAD_Model_Design_ok.pdf",
+            "uploadedAt": "2026-07-06T09:50:08.876Z"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Technical_Blueprint_Blueprint_ok.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Blueprint_ok.pdf",
+            "uploadedAt": "2026-07-06T09:50:08.876Z"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Material_Specs_Approval_Sheet_ok.pdf",
+            "fileUrl": "/uploads/Material_Specs_Approval_Sheet_ok.pdf",
+            "uploadedAt": "2026-07-06T09:50:08.876Z"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Technical_Blueprint_Reference_ok.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Reference_ok.pdf",
+            "uploadedAt": "2026-07-06T09:50:08.876Z"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Mold_Integrity_Report_ok.pdf",
+            "fileUrl": "/uploads/Mold_Integrity_Report_ok.pdf",
+            "uploadedAt": "2026-07-06T09:50:08.876Z"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pattern_Release_Verification_ok.pdf",
+            "fileUrl": "/uploads/Pattern_Release_Verification_ok.pdf",
+            "uploadedAt": "2026-07-06T09:50:08.876Z"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Mold_Integrity_Report_Reference_ok.pdf",
+            "fileUrl": "/uploads/Mold_Integrity_Report_Reference_ok.pdf",
+            "uploadedAt": "2026-07-06T09:50:08.876Z"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pouring_Logs_and_Temperature_Sheet_ok.pdf",
+            "fileUrl": "/uploads/Pouring_Logs_and_Temperature_Sheet_ok.pdf",
+            "uploadedAt": "2026-07-06T09:50:08.876Z"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Spectrochemical_Metal_Analysis_ok.pdf",
+            "fileUrl": "/uploads/Spectrochemical_Metal_Analysis_ok.pdf",
+            "uploadedAt": "2026-07-06T09:50:08.876Z"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Pouring_Logs_Reference_ok.pdf",
+            "fileUrl": "/uploads/Pouring_Logs_Reference_ok.pdf",
+            "uploadedAt": "2026-07-06T09:50:08.876Z"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "BOM_Assembly_Checklist_ok.pdf",
+            "fileUrl": "/uploads/BOM_Assembly_Checklist_ok.pdf",
+            "uploadedAt": "2026-07-06T09:50:08.876Z"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Subcomponent_Quality_Certificate_ok.pdf",
+            "fileUrl": "/uploads/Subcomponent_Quality_Certificate_ok.pdf",
+            "uploadedAt": "2026-07-06T09:50:08.876Z"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-06-23T09:50:08.876Z",
+          "workCompletedAt": "2026-06-24T09:50:08.876Z",
+          "headCheckedAt": "2026-06-24T09:50:08.876Z",
+          "managerApprovedAt": "2026-06-25T09:50:08.876Z"
+        },
+        "PDDAF": {
+          "enteredAt": "2026-06-25T09:50:08.876Z",
+          "workCompletedAt": "2026-06-26T09:50:08.876Z",
+          "headCheckedAt": "2026-06-27T09:50:08.876Z",
+          "managerApprovedAt": "2026-06-28T09:50:08.876Z"
+        },
+        "MOLDING": {
+          "enteredAt": "2026-06-28T09:50:08.876Z",
+          "workCompletedAt": "2026-06-29T09:50:08.876Z",
+          "headCheckedAt": "2026-06-29T09:50:08.876Z",
+          "managerApprovedAt": "2026-06-30T09:50:08.876Z"
+        },
+        "CASTING": {
+          "enteredAt": "2026-06-30T09:50:08.876Z",
+          "workCompletedAt": "2026-07-02T09:50:08.876Z",
+          "headCheckedAt": "2026-07-02T09:50:08.876Z",
+          "managerApprovedAt": "2026-07-03T09:50:08.876Z"
+        },
+        "PRODUCTION": {
+          "enteredAt": "2026-07-03T09:50:08.876Z",
+          "workCompletedAt": "2026-07-05T09:50:08.876Z",
+          "headCheckedAt": "2026-07-05T09:50:08.876Z",
+          "managerApprovedAt": "2026-07-06T09:50:08.876Z"
+        },
+        "PAINTING": {
+          "enteredAt": "2026-07-06T09:50:08.876Z",
+          "workStartedAt": "2026-07-06T09:50:08.876Z",
+          "workCompletedAt": "2026-07-07T09:50:08.876Z",
+          "headCheckedAt": "2026-07-07T09:50:08.876Z"
+        },
+        "PACKING": {}
+      },
+      "createdAt": "2026-06-23T09:50:08.876Z",
+      "updatedAt": "2026-07-07T09:50:08.876Z"
+    },
+    {
+      "id": "prod-004",
+      "clientName": "Delta Dredging Equipments",
+      "specs": "Heavy Duty Forged Steel Core Assembly Gearbox",
+      "customizationNotes": "Dual customization specs regarding gear-tooth depth profile.",
+      "targetDeliveryDate": "2026-07-09T09:50:08.876Z",
+      "currentStage": "PDDAF",
+      "currentStatus": "queued",
+      "priority": "high",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_submitted.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_submitted.pdf",
+            "uploadedAt": "2026-07-06T09:50:08.876Z"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Customer_Signed_Contract_submitted.pdf",
+            "fileUrl": "/uploads/Customer_Signed_Contract_submitted.pdf",
+            "uploadedAt": "2026-07-06T09:50:08.876Z"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-07-05T09:50:08.876Z",
+          "workCompletedAt": "2026-07-06T09:50:08.876Z",
+          "headCheckedAt": "2026-07-06T09:50:08.876Z",
+          "managerApprovedAt": "2026-07-06T09:50:08.876Z"
+        },
+        "PDDAF": {
+          "enteredAt": "2026-07-06T09:50:08.876Z"
+        },
+        "MOLDING": {},
+        "CASTING": {},
+        "PRODUCTION": {},
+        "PAINTING": {},
+        "PACKING": {}
+      },
+      "createdAt": "2026-07-05T09:50:08.876Z",
+      "updatedAt": "2026-07-06T09:50:08.876Z"
+    },
+    {
+      "id": "prod-005",
+      "clientName": "Epsilon Energy Partners",
+      "specs": "Subsea Flow-Control Valve Bodies (Batch of 5)",
+      "customizationNotes": "Standard specs, expedited packing.",
+      "targetDeliveryDate": "2026-07-07T09:50:08.876Z",
+      "currentStage": "PACKING",
+      "currentStatus": "delivered",
+      "priority": "low",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_verified.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Customer_Signed_Contract_verified.pdf",
+            "fileUrl": "/uploads/Customer_Signed_Contract_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_Reference_verified.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_Reference_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "3D_CAD_Model_Design_verified.pdf",
+            "fileUrl": "/uploads/3D_CAD_Model_Design_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Technical_Blueprint_Blueprint_verified.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Blueprint_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Material_Specs_Approval_Sheet_verified.pdf",
+            "fileUrl": "/uploads/Material_Specs_Approval_Sheet_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Technical_Blueprint_Reference_verified.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Reference_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Mold_Integrity_Report_verified.pdf",
+            "fileUrl": "/uploads/Mold_Integrity_Report_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pattern_Release_Verification_verified.pdf",
+            "fileUrl": "/uploads/Pattern_Release_Verification_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Mold_Integrity_Report_Reference_verified.pdf",
+            "fileUrl": "/uploads/Mold_Integrity_Report_Reference_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pouring_Logs_and_Temperature_Sheet_verified.pdf",
+            "fileUrl": "/uploads/Pouring_Logs_and_Temperature_Sheet_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Spectrochemical_Metal_Analysis_verified.pdf",
+            "fileUrl": "/uploads/Spectrochemical_Metal_Analysis_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Pouring_Logs_Reference_verified.pdf",
+            "fileUrl": "/uploads/Pouring_Logs_Reference_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "BOM_Assembly_Checklist_verified.pdf",
+            "fileUrl": "/uploads/BOM_Assembly_Checklist_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Subcomponent_Quality_Certificate_verified.pdf",
+            "fileUrl": "/uploads/Subcomponent_Quality_Certificate_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "BOM_Assembly_Checklist_Reference_verified.pdf",
+            "fileUrl": "/uploads/BOM_Assembly_Checklist_Reference_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Coating_Dry_Film_Thickness_Check_verified.pdf",
+            "fileUrl": "/uploads/Coating_Dry_Film_Thickness_Check_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Color_Match_Panel_Approval_verified.pdf",
+            "fileUrl": "/uploads/Color_Match_Panel_Approval_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Coating_Thickness_Reference_verified.pdf",
+            "fileUrl": "/uploads/Coating_Thickness_Reference_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Final_Dimensional_Inspection_Report_verified.pdf",
+            "fileUrl": "/uploads/Final_Dimensional_Inspection_Report_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pre-Shipment_Packing_QA_Checklist_verified.pdf",
+            "fileUrl": "/uploads/Pre-Shipment_Packing_QA_Checklist_verified.pdf",
+            "uploadedAt": "2026-07-04T09:50:08.876Z"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-06-26T09:50:08.876Z",
+          "workCompletedAt": "2026-06-27T09:50:08.876Z",
+          "headCheckedAt": "2026-06-27T09:50:08.876Z",
+          "managerApprovedAt": "2026-06-28T09:50:08.876Z"
+        },
+        "PDDAF": {
+          "enteredAt": "2026-06-28T09:50:08.876Z",
+          "workCompletedAt": "2026-06-29T09:50:08.876Z",
+          "headCheckedAt": "2026-06-29T09:50:08.876Z",
+          "managerApprovedAt": "2026-06-30T09:50:08.876Z"
+        },
+        "MOLDING": {
+          "enteredAt": "2026-06-30T09:50:08.876Z",
+          "workCompletedAt": "2026-07-01T09:50:08.876Z",
+          "headCheckedAt": "2026-07-01T09:50:08.876Z",
+          "managerApprovedAt": "2026-07-02T09:50:08.876Z"
+        },
+        "CASTING": {
+          "enteredAt": "2026-07-02T09:50:08.876Z",
+          "workCompletedAt": "2026-07-03T09:50:08.876Z",
+          "headCheckedAt": "2026-07-03T09:50:08.876Z",
+          "managerApprovedAt": "2026-07-04T09:50:08.876Z"
+        },
+        "PRODUCTION": {
+          "enteredAt": "2026-07-04T09:50:08.876Z",
+          "workCompletedAt": "2026-07-05T09:50:08.876Z",
+          "headCheckedAt": "2026-07-05T09:50:08.876Z",
+          "managerApprovedAt": "2026-07-05T09:50:08.876Z"
+        },
+        "PAINTING": {
+          "enteredAt": "2026-07-05T09:50:08.876Z",
+          "workCompletedAt": "2026-07-06T09:50:08.876Z",
+          "headCheckedAt": "2026-07-06T09:50:08.876Z",
+          "managerApprovedAt": "2026-07-06T09:50:08.876Z"
+        },
+        "PACKING": {
+          "enteredAt": "2026-07-06T09:50:08.876Z",
+          "workCompletedAt": "2026-07-06T09:50:08.876Z",
+          "headCheckedAt": "2026-07-06T09:50:08.876Z",
+          "managerApprovedAt": "2026-07-06T09:50:08.876Z"
+        }
+      },
+      "deliveredAt": "2026-07-06T09:50:08.876Z",
+      "createdAt": "2026-06-26T09:50:08.876Z",
+      "updatedAt": "2026-07-06T09:50:08.876Z"
+    }
+  ],
+  "historyLogs": [
+    {
+      "id": "log-101",
+      "productId": "prod-001",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_rep1",
+      "timestamp": "2026-06-28T09:50:08.876Z",
+      "details": "Registered order for Alpha Aerospace."
+    },
+    {
+      "id": "log-102",
+      "productId": "prod-001",
+      "action": "HEAD_SUBMIT",
+      "stage": "SALES",
+      "performedByRole": "Department Head",
+      "performedByUserName": "sales_head",
+      "timestamp": "2026-06-29T09:50:08.876Z",
+      "details": "Submitted files for Manager approval."
+    },
+    {
+      "id": "log-103",
+      "productId": "prod-001",
+      "action": "MANAGER_APPROVE",
+      "stage": "SALES",
+      "performedByRole": "Manufacturing Manager",
+      "performedByUserName": "chief_manager",
+      "timestamp": "2026-06-30T09:50:08.876Z",
+      "details": "Approved order entry. Advanced to PDDAF stage."
+    },
+    {
+      "id": "log-104",
+      "productId": "prod-001",
+      "action": "MANAGER_APPROVE",
+      "stage": "PDDAF",
+      "performedByRole": "Manufacturing Manager",
+      "performedByUserName": "chief_manager",
+      "timestamp": "2026-07-02T09:50:08.876Z",
+      "details": "Approved designs. Advanced to MOLDING."
+    },
+    {
+      "id": "log-105",
+      "productId": "prod-001",
+      "action": "MANAGER_APPROVE",
+      "stage": "MOLDING",
+      "performedByRole": "Manufacturing Manager",
+      "performedByUserName": "chief_manager",
+      "timestamp": "2026-07-04T09:50:08.876Z",
+      "details": "Approved molds. Advanced to CASTING."
+    },
+    {
+      "id": "log-106",
+      "productId": "prod-001",
+      "action": "MANAGER_APPROVE",
+      "stage": "CASTING",
+      "performedByRole": "Manufacturing Manager",
+      "performedByUserName": "chief_manager",
+      "timestamp": "2026-07-07T09:50:08.876Z",
+      "details": "Approved castings. Advanced to PRODUCTION."
+    },
+    {
+      "id": "log-107",
+      "productId": "prod-001",
+      "action": "WORK_START",
+      "stage": "PRODUCTION",
+      "performedByRole": "Department Staff",
+      "performedByUserName": "production_staff",
+      "timestamp": "2026-07-07T09:50:08.876Z",
+      "details": "Began assembly work on the shop floor."
+    },
+    {
+      "id": "log-201",
+      "productId": "prod-002",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_rep2",
+      "timestamp": "2026-06-26T09:50:08.876Z",
+      "details": "Registered order for Beta BioMedical."
+    },
+    {
+      "id": "log-202",
+      "productId": "prod-002",
+      "action": "MANAGER_APPROVE",
+      "stage": "SALES",
+      "performedByRole": "Manufacturing Manager",
+      "performedByUserName": "chief_manager",
+      "timestamp": "2026-06-28T09:50:08.876Z",
+      "details": "Approved order entry."
+    },
+    {
+      "id": "log-203",
+      "productId": "prod-002",
+      "action": "MANAGER_APPROVE",
+      "stage": "PDDAF",
+      "performedByRole": "Manufacturing Manager",
+      "performedByUserName": "chief_manager",
+      "timestamp": "2026-07-02T09:50:08.876Z",
+      "details": "Approved design blueprints. Advanced to MOLDING."
+    },
+    {
+      "id": "log-301",
+      "productId": "prod-003",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_rep1",
+      "timestamp": "2026-06-23T09:50:08.876Z",
+      "details": "Registered rush order for Gamma Gaskets."
+    },
+    {
+      "id": "log-302",
+      "productId": "prod-003",
+      "action": "MANAGER_APPROVE",
+      "stage": "PRODUCTION",
+      "performedByRole": "Manufacturing Manager",
+      "performedByUserName": "chief_manager",
+      "timestamp": "2026-07-06T09:50:08.876Z",
+      "details": "Approved production work. Advanced to PAINTING."
+    },
+    {
+      "id": "log-303",
+      "productId": "prod-003",
+      "action": "WORK_START",
+      "stage": "PAINTING",
+      "performedByRole": "Department Staff",
+      "performedByUserName": "painting_staff",
+      "timestamp": "2026-07-06T09:50:08.876Z",
+      "details": "Began red sealant coating spraying."
+    },
+    {
+      "id": "log-304",
+      "productId": "prod-003",
+      "action": "WORK_COMPLETE",
+      "stage": "PAINTING",
+      "performedByRole": "Department Staff",
+      "performedByUserName": "painting_staff",
+      "timestamp": "2026-07-07T09:50:08.876Z",
+      "details": "Spraying complete, documents uploaded."
+    },
+    {
+      "id": "log-305",
+      "productId": "prod-003",
+      "action": "HEAD_SUBMIT",
+      "stage": "PAINTING",
+      "performedByRole": "Department Head",
+      "performedByUserName": "painting_head",
+      "timestamp": "2026-07-07T09:50:08.876Z",
+      "details": "Verified checklists and submitted to Manager."
+    },
+    {
+      "id": "log-401",
+      "productId": "prod-004",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_rep1",
+      "timestamp": "2026-07-05T09:50:08.876Z",
+      "details": "Registered heavy assembly order for Delta Dredging."
+    },
+    {
+      "id": "log-402",
+      "productId": "prod-004",
+      "action": "MANAGER_APPROVE",
+      "stage": "SALES",
+      "performedByRole": "Manufacturing Manager",
+      "performedByUserName": "chief_manager",
+      "timestamp": "2026-07-06T09:50:08.876Z",
+      "details": "Approved and advanced to PDDAF."
+    },
+    {
+      "id": "log-501",
+      "productId": "prod-005",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_rep2",
+      "timestamp": "2026-06-26T09:50:08.876Z",
+      "details": "Registered order for Epsilon Energy."
+    },
+    {
+      "id": "log-502",
+      "productId": "prod-005",
+      "action": "DELIVER",
+      "stage": "PACKING",
+      "performedByRole": "Manufacturing Manager",
+      "performedByUserName": "chief_manager",
+      "timestamp": "2026-07-06T09:50:08.876Z",
+      "details": "Final packing approved. Shipped and delivered to Epsilon."
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alert-stuck-prod-002",
+      "productId": "prod-002",
+      "productName": "Beta BioMedical Inc (Medical Grade Orthopedic Hip J...)",
+      "type": "stuck",
+      "message": "Product has been stuck in stage MOLDING for 144.0 hours (Threshold: 48h). Status is currently 'queued'.",
+      "stage": "MOLDING",
+      "detectedAt": "2026-07-08T09:50:08.876Z",
+      "resolved": false
+    },
+    {
+      "id": "alert-stuck-prod-003",
+      "productId": "prod-003",
+      "productName": "Gamma Gaskets Ltd (High-Temperature Silicone Valv...)",
+      "type": "stuck",
+      "message": "Product has been stuck in stage PAINTING for 48.0 hours (Threshold: 48h). Status is currently 'pending_head_review'.",
+      "stage": "PAINTING",
+      "detectedAt": "2026-07-08T09:50:08.876Z",
+      "resolved": false
+    },
+    {
+      "id": "alert-overdue-prod-003",
+      "productId": "prod-003",
+      "productName": "Gamma Gaskets Ltd (High-Temperature Silicone Valv...)",
+      "type": "overdue",
+      "message": "Product has breached target delivery date (7/6/2026). Current stage: PAINTING.",
+      "stage": "PAINTING",
+      "detectedAt": "2026-07-08T09:50:08.876Z",
+      "resolved": false
+    },
+    {
+      "id": "alert-stuck-prod-004",
+      "productId": "prod-004",
+      "productName": "Delta Dredging Equipments (Heavy Duty Forged Steel Core A...)",
+      "type": "stuck",
+      "message": "Product has been stuck in stage PDDAF for 48.0 hours (Threshold: 48h). Status is currently 'queued'.",
+      "stage": "PDDAF",
+      "detectedAt": "2026-07-08T09:50:08.876Z",
+      "resolved": false
+    },
+    {
+      "id": "alert-atrisk-prod-004",
+      "productId": "prod-004",
+      "productName": "Delta Dredging Equipments (Heavy Duty Forged Steel Core A...)",
+      "type": "at_risk",
+      "message": "At Risk of Delay: 6 remaining stages but only 1.0 days until target delivery (7/9/2026).",
+      "stage": "PDDAF",
+      "detectedAt": "2026-07-08T09:50:08.876Z",
+      "resolved": false
+    }
+  ]
+}
