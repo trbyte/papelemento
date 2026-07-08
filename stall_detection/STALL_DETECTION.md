@@ -31,9 +31,9 @@
 
 ## 1. What it does & why we built it this way
 
-Papelemento already ships a **heuristic** AI Watchdog (README §"AI Watchdog"): it flags an order once it has *already* sat >48h in a stage, is *already* overdue, or trips a simple remaining‑stages‑vs‑days rule. Those are **reactive** — they fire when the problem is visible.
+Papelemento previously shipped a **heuristic** AI Watchdog: it flagged an order once it had *already* sat >48h in a stage, was *already* overdue, or tripped a simple remaining‑stages‑vs‑days rule. Those were **reactive** — they fired when the problem was already visible. **That watchdog has been removed.** This model is now the **single source of notifications** across the whole app (header bell, manager banner, flagged‑orders feed, pipeline dots, per‑order banner) — see [README.md](../README.md) → "Notifications — Stall Detection is the single source".
 
-The stall‑detection module is the **proactive** counterpart. Given an order's *current* position in the 7‑stage pipeline (which step, how long it's been there, how long each prior step took, product type, quantity, region, days left to the promised date), it predicts **before** the deadline slips:
+The stall‑detection module is the **proactive** replacement. Given an order's *current* position in the 7‑stage pipeline (which step, how long it's been there, how long each prior step took, product type, quantity, region, days left to the promised date), it predicts **before** the deadline slips:
 
 - **how many days remain** until the order finishes (regression), and
 - **the probability it finishes late** (classification),

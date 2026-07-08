@@ -17,15 +17,15 @@ import {
   Header 
 } from './components/Header';
 import { 
-  Product, 
-  HistoryLog, 
-  Alert, 
-  PerformanceSummary, 
+  Product,
+  HistoryLog,
+  PerformanceSummary,
   Role,
   Stage,
   STAGE_LABELS,
   STAGES,
   StallScore,
+  StallNotification,
   ProductType,
   DeliveryRegion,
   PRODUCT_TYPES,
@@ -122,7 +122,6 @@ export default function App() {
   // Data States
   const [products, setProducts] = useState<Product[]>([]);
   const [historyLogs, setHistoryLogs] = useState<HistoryLog[]>([]);
-  const [alerts, setAlerts] = useState<Alert[]>([]);
   const [reports, setReports] = useState<PerformanceSummary | null>(null);
   const [stallScores, setStallScores] = useState<StallScore[]>([]);
   const [stallAvailable, setStallAvailable] = useState<boolean>(true);
@@ -220,13 +219,6 @@ export default function App() {
       const logsData = await logsRes.json();
       if (Array.isArray(logsData)) {
         setHistoryLogs(logsData);
-      }
-
-      // Alerts
-      const alertsRes = await fetch('/api/alerts', { headers });
-      const alertsData = await alertsRes.json();
-      if (Array.isArray(alertsData)) {
-        setAlerts(alertsData);
       }
 
       // Reports
@@ -468,16 +460,11 @@ export default function App() {
     }
   };
 
-  const handleTriggerWatchdog = async () => {
+  // Re-pull the stall-detection model scores (notifications recompute from them).
+  const handleRescore = async () => {
     try {
-      const response = await fetch('/api/alerts/evaluate', {
-        method: 'POST',
-        headers: { 'Authorization': `Bearer ${authToken}` }
-      });
-      if (response.ok) {
-        showStatus('AI Watchdog scanned all processes. Alerts updated!');
-        fetchData();
-      }
+      await fetchData();
+      showStatus('Stall-detection model re-scored all orders.');
     } catch (e) {
       console.error(e);
     }
@@ -498,8 +485,24 @@ export default function App() {
     }
   };
 
-  // Helper to filter active alerts
-  const activeAlerts = alerts.filter(a => !a.resolved);
+  // Notifications are derived purely from the stall-detection model: every
+  // order the model flags (`flag_as_stale`) becomes a notification, joined to
+  // its product for a name/stage and sorted by late probability (highest first).
+  const stallNotifications: StallNotification[] = stallScores
+    .filter(s => s.flag_as_stale)
+    .map(s => {
+      const p = products.find(pr => pr.id === s.productId);
+      return {
+        productId: s.productId,
+        productName: p ? `${p.clientName} (${p.specs.slice(0, 30)}...)` : s.productId,
+        stage: (p?.currentStage ?? 'SALES') as Stage,
+        latePct: Math.round(s.late_probability * 100),
+        predictedRemainingDays: s.predicted_remaining_days,
+        topReason: s.top_reason,
+      };
+    })
+    .sort((a, b) => b.latePct - a.latePct);
+  const flaggedProductIds = new Set(stallNotifications.map(n => n.productId));
 
   // Count active products by stage
   const getStageCount = (stage: Stage) => {
@@ -674,7 +677,7 @@ export default function App() {
     return false;
   });
 
-  const activeAlertCount = alerts.filter(a => !a.resolved).length;
+  const activeAlertCount = stallNotifications.length;
   const completedWeekCount = products.filter(p => p.currentStatus === 'delivered').length;
 
   return (
@@ -685,8 +688,8 @@ export default function App() {
         currentRole={currentRole}
         currentDept={currentDept}
         onRoleChange={handleRoleLogin}
-        alerts={alerts}
-        onTriggerWatchdog={handleTriggerWatchdog}
+        notifications={stallNotifications}
+        onRescore={handleRescore}
         onResetSeed={handleResetSeed}
         systemTime={systemTime}
       />
@@ -868,6 +871,7 @@ export default function App() {
               onHeadSubmit={handleHeadSubmit}
               onManagerAction={handleManagerAction}
               onBack={() => setSelectedProduct(null)}
+              stallScore={stallScores.find(s => s.productId === selectedProduct.id)}
             />
           ) : (
             <div className="space-y-6">
@@ -900,24 +904,21 @@ export default function App() {
                     </button>
                   </div>
 
-                  {/* AI Watchdog banner for Manufacturing Manager (2a) */}
+                  {/* Stall-detection banner for Manufacturing Manager (2a) */}
                   {currentRole === 'Manufacturing Manager' && activeAlertCount > 0 && (
-                    <div className="bg-amber-50/50 border border-amber-200 rounded-2xl p-5 flex flex-wrap sm:flex-nowrap items-start justify-between gap-4">
+                    <div className="bg-rose-50/50 border border-rose-200 rounded-2xl p-5 flex flex-wrap sm:flex-nowrap items-start justify-between gap-4">
                       <div className="flex items-start space-x-3">
-                        <Sparkles className="w-5 h-5 text-amber-600 shrink-0 mt-0.5 animate-pulse" />
+                        <Gauge className="w-5 h-5 text-rose-600 shrink-0 mt-0.5 animate-pulse" />
                         <div>
-                          <strong className="text-xs font-bold text-amber-900 font-display block">✦ AI watchdog • {activeAlertCount} orders at risk</strong>
-                          <p className="text-[11px] text-amber-800 leading-relaxed mt-0.5">
-                            {alerts.filter(a => !a.resolved).slice(0, 2).map(a => `${a.productName}`).join(' & ')} are currently delayed or stuck. Review checklists immediately to prevent delivery breach.
+                          <strong className="text-xs font-bold text-rose-900 font-display block">✦ Stall detection • {activeAlertCount} orders flagged</strong>
+                          <p className="text-[11px] text-rose-800 leading-relaxed mt-0.5">
+                            {stallNotifications.slice(0, 2).map(n => n.productName).join(' & ')} {stallNotifications.length > 2 ? 'and others ' : ''}are predicted to slip their promised date. Prioritize before the deadline breaches.
                           </p>
                         </div>
                       </div>
-                      <button 
-                        onClick={() => {
-                          setIncomingSubTab('to_review');
-                          setSidebarTab('incoming');
-                        }}
-                        className="bg-white hover:bg-amber-100/50 text-amber-700 font-bold text-[11px] px-3.5 py-1.5 rounded-xl border border-amber-200 transition-colors shrink-0"
+                      <button
+                        onClick={() => { setSelectedProduct(null); setSidebarTab('stall'); }}
+                        className="bg-white hover:bg-rose-100/50 text-rose-700 font-bold text-[11px] px-3.5 py-1.5 rounded-xl border border-rose-200 transition-colors shrink-0"
                       >
                         Review
                       </button>
@@ -945,9 +946,9 @@ export default function App() {
                         {currentRole === 'Manufacturing Manager' ? 'Overdue / at risk' : 'Overdue in department'}
                       </span>
                       <p className="font-display font-black text-3xl text-rose-600">
-                        {currentRole === 'Manufacturing Manager' 
-                          ? activeAlertCount 
-                          : alerts.filter(a => !a.resolved && a.stage === currentDept).length}
+                        {currentRole === 'Manufacturing Manager'
+                          ? activeAlertCount
+                          : stallNotifications.filter(n => n.stage === currentDept).length}
                       </p>
                       <p className="text-[10.5px] text-slate-400 font-medium">
                         Delayed stage checklists
@@ -977,19 +978,19 @@ export default function App() {
                         <span className="text-[10.5px] font-bold font-mono text-slate-400 uppercase tracking-widest block">
                           PIPELINE OVERVIEW — WHERE ORDERS ARE NOW
                         </span>
-                        <button 
-                          onClick={handleTriggerWatchdog}
+                        <button
+                          onClick={handleRescore}
                           className="text-[10px] font-bold text-indigo-600 hover:underline flex items-center space-x-1"
                         >
                           <RefreshCw className="w-3.5 h-3.5" />
-                          <span>Scan watchdogs</span>
+                          <span>Re-score orders</span>
                         </button>
                       </div>
 
                       <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3">
                         {STAGES.map((stg, idx) => {
                           const count = getStageCount(stg);
-                          const hasStuck = activeAlerts.some(a => a.stage === stg && a.type === 'stuck');
+                          const hasStuck = stallNotifications.some(n => n.stage === stg);
 
                           return (
                             <button
@@ -1013,7 +1014,7 @@ export default function App() {
                                   {count}
                                 </span>
                                 {hasStuck && (
-                                  <span className="w-2 h-2 rounded-full bg-amber-500 animate-ping" title="Alert active" />
+                                  <span className="w-2 h-2 rounded-full bg-rose-500 animate-ping" title="Stall-flagged order in this stage" />
                                 )}
                               </div>
                             </button>
@@ -1037,7 +1038,7 @@ export default function App() {
                       ) : (
                         <div className="divide-y divide-slate-100">
                           {pendingActionProducts.map((p) => {
-                            const isOverdue = alerts.some(a => a.productId === p.id && !a.resolved);
+                            const isOverdue = flaggedProductIds.has(p.id);
                             return (
                               <div 
                                 key={p.id} 
@@ -1076,31 +1077,35 @@ export default function App() {
                     </div>
                   )}
 
-                  {/* AI Alerts feed side widget */}
+                  {/* Stall-detection flagged-order feed side widget */}
                   <div className="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm space-y-4">
                     <div className="flex items-center justify-between pb-2 border-b border-slate-100">
                       <span className="text-[10.5px] font-bold font-mono text-slate-400 uppercase tracking-widest block">
-                        ACTIVE WATCHDOG LOGS ({activeAlerts.length})
+                        STALL-FLAGGED ORDERS ({stallNotifications.length})
                       </span>
                     </div>
 
-                    {activeAlerts.length === 0 ? (
+                    {!stallAvailable ? (
                       <p className="text-xs text-slate-400 font-mono text-center py-6">
-                        No active bottleneck alerts reported by AI watchdog.
+                        Stall-detection service offline — no risk scores available.
+                      </p>
+                    ) : stallNotifications.length === 0 ? (
+                      <p className="text-xs text-slate-400 font-mono text-center py-6">
+                        No orders flagged by the stall-detection model.
                       </p>
                     ) : (
                       <div className="space-y-3.5 max-h-[220px] overflow-y-auto pr-1">
-                        {activeAlerts.map(alert => (
-                          <div key={alert.id} className="p-3 bg-slate-50 border border-slate-200 rounded-xl text-xs space-y-1">
+                        {stallNotifications.map(note => (
+                          <div key={note.productId} className="p-3 bg-slate-50 border border-slate-200 rounded-xl text-xs space-y-1">
                             <div className="flex justify-between items-center">
                               <strong className="text-slate-800 block truncate font-semibold max-w-[150px]">
-                                {alert.productName}
+                                {note.productName}
                               </strong>
-                              <span className="text-[8px] font-mono font-extrabold bg-amber-100 text-amber-700 px-1.5 py-0.5 rounded border border-amber-200 uppercase">
-                                {alert.type}
+                              <span className="text-[8px] font-mono font-extrabold bg-rose-100 text-rose-700 px-1.5 py-0.5 rounded border border-rose-200 uppercase">
+                                {note.latePct}% late
                               </span>
                             </div>
-                            <p className="text-slate-600 text-[11px] leading-relaxed">{alert.message}</p>
+                            <p className="text-slate-600 text-[11px] leading-relaxed">{note.topReason}</p>
                           </div>
                         ))}
                       </div>
@@ -1255,7 +1260,7 @@ export default function App() {
                             </thead>
                             <tbody className="divide-y divide-slate-100 font-sans text-slate-600">
                               {list.map((p) => {
-                                const isOverdue = alerts.some(a => a.productId === p.id && !a.resolved);
+                                const isOverdue = flaggedProductIds.has(p.id);
                                 
                                 return (
                                   <tr key={p.id} className="hover:bg-indigo-50/10 transition-colors">

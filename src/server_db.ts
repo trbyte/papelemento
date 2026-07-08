@@ -8,7 +8,6 @@ import path from 'path';
 import {
   Product,
   HistoryLog,
-  Alert,
   Stage,
   DocumentChecklistItem,
   PerformanceSummary,
@@ -141,8 +140,6 @@ export function buildSnapshots(list: Product[]): ModelSnapshot[] {
 // Memory storage cache
 let products: Product[] = [];
 let historyLogs: HistoryLog[] = [];
-let alerts: Alert[] = [];
-
 // Helper to write to disk atomically
 function saveToDisk() {
   try {
@@ -151,7 +148,7 @@ function saveToDisk() {
       fs.mkdirSync(dir, { recursive: true });
     }
     const tempFile = `${DB_FILE}.tmp`;
-    fs.writeFileSync(tempFile, JSON.stringify({ products, historyLogs, alerts }, null, 2), 'utf8');
+    fs.writeFileSync(tempFile, JSON.stringify({ products, historyLogs }, null, 2), 'utf8');
     fs.renameSync(tempFile, DB_FILE);
   } catch (error) {
     console.error('Failed to save database to disk:', error);
@@ -166,8 +163,7 @@ export function loadFromDisk() {
       const parsed = JSON.parse(data);
       products = parsed.products || [];
       historyLogs = parsed.historyLogs || [];
-      alerts = parsed.alerts || [];
-      console.log(`Loaded ${products.length} products, ${historyLogs.length} logs, ${alerts.length} alerts from disk.`);
+      console.log(`Loaded ${products.length} products, ${historyLogs.length} logs from disk.`);
     } else {
       console.log('No database file found. Seeding initial prototype data...');
       seedDatabase();
@@ -299,7 +295,6 @@ export function seedDatabase() {
 
   products = [];
   historyLogs = [];
-  alerts = [];
 
   // Product 1: On track - Stage 5 (Production), High Priority
   const p1Id = 'prod-001';
@@ -593,9 +588,6 @@ export function seedDatabase() {
     { id: 'log-502', productId: p5Id, action: 'DELIVER', stage: 'PACKING', performedByRole: 'Manufacturing Manager', performedByUserName: 'chief_manager', timestamp: daysAgo(1.1), details: 'Final packing approved. Shipped and delivered to Epsilon.' }
   );
 
-  // Run initial AI monitor to evaluate and set alerts
-  evaluateAlerts();
-
   // Save to disk
   saveToDisk();
 }
@@ -632,117 +624,22 @@ export function performAtomicAction<T>(
   };
   historyLogs.push(newLog);
 
-  // Re-evaluate alerts since pipeline state changed
-  evaluateAlerts();
-
   // Save changes
   saveToDisk();
 
   return result;
 }
 
-// Watchdog evaluator (AI Monitor)
-export function evaluateAlerts() {
-  const newAlerts: Alert[] = [];
-  const now = new Date();
-
-  // Rules:
-  // 1. Stuck-in-stage threshold: 48 hours (in a real scenario), but let's use custom durations in prototype
-  // We can use 48 hours for standard detection, and compare against product.stageTimestamps[currentStage].enteredAt
-  const STUCK_THRESHOLD_HOURS = 48;
-  const IDLE_THRESHOLD_HOURS = 12;
-
-  products.forEach(product => {
-    // Skip delivered
-    if (product.currentStatus === 'delivered') return;
-
-    // 4. Rejection alert: If product is rejected by a head or manager, raise alert immediately
-    if (product.currentStatus === 'rejected') {
-      const stageInfo = product.stageTimestamps[product.currentStage];
-      newAlerts.push({
-        id: `alert-rejected-${product.id}`,
-        productId: product.id,
-        productName: `${product.clientName} (${product.specs.slice(0, 30)}...)`,
-        type: 'rejected',
-        message: `REJECTED: Work order was rejected in stage ${product.currentStage}.${stageInfo?.rejectionReason ? ` Reason: "${stageInfo.rejectionReason}"` : ''} Needs immediate correction.`,
-        stage: product.currentStage,
-        detectedAt: now.toISOString(),
-        resolved: false
-      });
-    }
-
-    const stageInfo = product.stageTimestamps[product.currentStage];
-    const enteredAtStr = stageInfo?.enteredAt;
-
-    if (enteredAtStr) {
-      const enteredAt = new Date(enteredAtStr);
-      const elapsedHours = (now.getTime() - enteredAt.getTime()) / (1000 * 60 * 60);
-
-      if (elapsedHours >= STUCK_THRESHOLD_HOURS) {
-        newAlerts.push({
-          id: `alert-stuck-${product.id}`,
-          productId: product.id,
-          productName: `${product.clientName} (${product.specs.slice(0, 30)}...)`,
-          type: 'stuck',
-          message: `Product has been stuck in stage ${product.currentStage} for ${elapsedHours.toFixed(1)} hours (Threshold: ${STUCK_THRESHOLD_HOURS}h). Status is currently '${product.currentStatus}'.`,
-          stage: product.currentStage,
-          detectedAt: now.toISOString(),
-          resolved: false
-        });
-      } else if (product.currentStatus === 'queued' && elapsedHours >= IDLE_THRESHOLD_HOURS) {
-        // 5. Idle queue alert: Queued for more than 12 hours without work started
-        newAlerts.push({
-          id: `alert-idle-${product.id}`,
-          productId: product.id,
-          productName: `${product.clientName} (${product.specs.slice(0, 30)}...)`,
-          type: 'idle',
-          message: `Idle Queue Warning: Order has been queued in stage ${product.currentStage} for ${elapsedHours.toFixed(1)} hours without any manufacturing action.`,
-          stage: product.currentStage,
-          detectedAt: now.toISOString(),
-          resolved: false
-        });
-      }
-    }
-
-    // 2. Overdue: targetDeliveryDate has passed
-    const targetDate = new Date(product.targetDeliveryDate);
-    if (now.getTime() > targetDate.getTime()) {
-      newAlerts.push({
-        id: `alert-overdue-${product.id}`,
-        productId: product.id,
-        productName: `${product.clientName} (${product.specs.slice(0, 30)}...)`,
-        type: 'overdue',
-        message: `Product has breached target delivery date (${targetDate.toLocaleDateString()}). Current stage: ${product.currentStage}.`,
-        stage: product.currentStage,
-        detectedAt: now.toISOString(),
-        resolved: false
-      });
-    } else {
-      // 3. At Risk (early warning): Remaining stages vs. remaining time
-      // Simple heuristic: Each remaining stage takes on average 24 hours (1 day).
-      // If remaining stages > remaining days * 1.5, mark as "at risk".
-      const remainingDays = (targetDate.getTime() - now.getTime()) / (1000 * 60 * 60 * 24);
-      const currentStageIndex = STAGES.indexOf(product.currentStage);
-      const remainingStagesCount = STAGES.length - currentStageIndex;
-
-      // If remaining stages is 5 and we have only 1 day left, it's highly at risk
-      if (remainingStagesCount > remainingDays * 2.0 && remainingDays > 0) {
-        newAlerts.push({
-          id: `alert-atrisk-${product.id}`,
-          productId: product.id,
-          productName: `${product.clientName} (${product.specs.slice(0, 30)}...)`,
-          type: 'at_risk',
-          message: `At Risk of Delay: ${remainingStagesCount} remaining stages but only ${remainingDays.toFixed(1)} days until target delivery (${targetDate.toLocaleDateString()}).`,
-          stage: product.currentStage,
-          detectedAt: now.toISOString(),
-          resolved: false
-        });
-      }
-    }
-  });
-
-  // Keep existing resolved states if desired or fully replace alerts cache
-  alerts = newAlerts;
+// Factual "stuck" test used by bottleneck reports: an active order whose
+// current stage was entered more than 48h ago. This is a plain time computation
+// (not the removed heuristic watchdog) so reports keep a meaningful stuck count.
+const STUCK_THRESHOLD_HOURS = 48;
+function isStuckInStage(product: Product, now = new Date()): boolean {
+  if (product.currentStatus === 'delivered') return false;
+  const enteredAtStr = product.stageTimestamps[product.currentStage]?.enteredAt;
+  if (!enteredAtStr) return false;
+  const elapsedHours = (now.getTime() - new Date(enteredAtStr).getTime()) / (1000 * 60 * 60);
+  return elapsedHours >= STUCK_THRESHOLD_HOURS;
 }
 
 // DB getters
@@ -762,10 +659,6 @@ export function getHistoryLogs(productId?: string) {
     return historyLogs.filter(log => log.productId === productId).sort((a,b) => new Date(b.timestamp).getTime() - new Date(a.timestamp).getTime());
   }
   return historyLogs.sort((a,b) => new Date(b.timestamp).getTime() - new Date(a.timestamp).getTime());
-}
-
-export function getAlerts() {
-  return alerts;
 }
 
 export function createProduct(data: Partial<Product>, role: Role, username: string): Product {
@@ -811,7 +704,6 @@ export function createProduct(data: Partial<Product>, role: Role, username: stri
   };
   historyLogs.push(newLog);
 
-  evaluateAlerts();
   saveToDisk();
 
   return newProduct;
@@ -850,7 +742,7 @@ export function getPerformanceMetrics(): PerformanceSummary {
     const avg = durations.length > 0 ? durations.reduce((a,b) => a+b, 0) / durations.length : 12 + Math.random() * 12; // seeded realistic average if none finished yet
     const max = durations.length > 0 ? Math.max(...durations) : 24 + Math.random() * 12;
     const activeProducts = products.filter(p => p.currentStage === stg && p.currentStatus !== 'delivered');
-    const stuck = alerts.filter(a => a.stage === stg && a.type === 'stuck').length;
+    const stuck = activeProducts.filter(p => isStuckInStage(p)).length;
 
     // Count document flow metrics for active products in this stage
     let totalInRequired = 0;
