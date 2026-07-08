@@ -6,11 +6,9 @@
 import { GoogleGenerativeAI } from '@google/generative-ai';
 import {
   getProducts,
-  getAlerts,
   getHistoryLogs,
   getPerformanceMetrics,
   buildSnapshots,
-  evaluateAlerts,
 } from './server_db';
 import {
   Product,
@@ -18,7 +16,6 @@ import {
   STAGE_LABELS,
   Role,
   PerformanceSummary,
-  Alert,
   HistoryLog,
 } from './types';
 
@@ -33,6 +30,49 @@ interface StallScoreRow {
   late_probability: number;
   flag_as_stale: boolean;
   top_reason: string;
+}
+
+// A pipeline flag surfaced to the chatbot as read-only context. This replaces
+// the removed heuristic Alert subsystem WITHOUT reintroducing a second
+// predictive signal: `overdue` is a plain fact (target date already passed),
+// The chatbot's risk signal is the stall model's `flag_as_stale` and NOTHING
+// else — the single source across the app. No time-based overdue/at-risk
+// computation competes with it, so the chatbot's "at-risk" list matches
+// stall_detection (the notification badge / stall table) exactly.
+type AlertType = 'stall';
+
+interface DerivedAlert {
+  productId: string;
+  productName: string;
+  type: AlertType;
+  stage: Stage;
+  message: string;
+}
+
+function deriveAlerts(
+  products: Product[],
+  stallByProduct: Map<string, StallScoreRow>
+): DerivedAlert[] {
+  const out: DerivedAlert[] = [];
+
+  products.forEach(p => {
+    if (p.currentStatus === 'delivered') return;
+    const productName = `${p.clientName} (${p.specs.slice(0, 30)}...)`;
+
+    const stall = stallByProduct.get(p.id);
+    if (stall?.flag_as_stale) {
+      const latePct = Math.round(stall.late_probability * 100);
+      out.push({
+        productId: p.id,
+        productName,
+        type: 'stall',
+        stage: p.currentStage,
+        message: `Stall model flags this order (${latePct}% late risk, ~${stall.predicted_remaining_days.toFixed(1)} days left).${stall.top_reason ? ` Top reason: ${stall.top_reason}.` : ''}`,
+      });
+    }
+  });
+
+  return out;
 }
 
 const STALL_SERVICE_URL = process.env.STALL_SERVICE_URL || 'http://localhost:8000';
@@ -150,14 +190,16 @@ async function fetchStallScores(): Promise<{ available: boolean; scores: StallSc
   }
 }
 
-export function buildPipelineSnapshot(userRole?: Role, userDepartment?: Stage) {
-  evaluateAlerts();
-
+export function buildPipelineSnapshot(
+  userRole?: Role,
+  userDepartment?: Stage,
+  stallScores: StallScoreRow[] = []
+) {
   const allProducts = getProducts();
   const products = filterProductsForUser(allProducts, userRole, userDepartment);
-  const allAlerts = getAlerts();
   const productIds = new Set(products.map(p => p.id));
-  const alerts = allAlerts.filter(a => productIds.has(a.productId));
+  const stallByProduct = new Map(stallScores.map(s => [s.productId, s]));
+  const alerts = deriveAlerts(products, stallByProduct);
   const metrics: PerformanceSummary = getPerformanceMetrics();
   const recentLogs: HistoryLog[] = getHistoryLogs()
     .filter(l => productIds.has(l.productId))
@@ -176,7 +218,7 @@ export function buildPipelineSnapshot(userRole?: Role, userDepartment?: Stage) {
 
   const activeProducts = products.filter(p => p.currentStatus !== 'delivered');
   const priorityOrders = activeProducts.filter(p => p.priority === 'high' || p.priority === 'rush');
-  const atRiskAlerts = alerts.filter(a => a.type === 'at_risk' || a.type === 'overdue');
+  const atRiskAlerts = alerts.filter(a => a.type === 'stall');
 
   return {
     generatedAt: new Date().toISOString(),
@@ -255,7 +297,7 @@ function buildLocalFallbackReply(
   }
 
   if (q.includes('risk') || q.includes('overdue') || q.includes('miss') || q.includes('late')) {
-    const risky = activeOrders.filter(o => o.activeAlerts.includes('at_risk') || o.activeAlerts.includes('overdue') || o.daysUntilDelivery < 0);
+    const risky = activeOrders.filter(o => o.activeAlerts.includes('stall'));
     if (risky.length === 0) {
       return '**No orders are flagged as at-risk or overdue right now.**\n\nAll active orders appear to be within their target delivery windows based on current alerts.';
     }
@@ -314,8 +356,12 @@ export async function generateChatReply(
   userRole?: Role,
   userDepartment?: Stage
 ): Promise<string> {
-  const snapshot = buildPipelineSnapshot(userRole, userDepartment);
   const stall = await fetchStallScores();
+  const snapshot = buildPipelineSnapshot(
+    userRole,
+    userDepartment,
+    stall.available ? stall.scores : []
+  );
   const enrichedSnapshot = {
     ...snapshot,
     stallPredictions: stall.available
