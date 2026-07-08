@@ -5,7 +5,7 @@
       "clientName": "Alpha Aerospace Corp",
       "specs": "Custom Grade-5 Titanium Turbine Blades (Batch of 48)",
       "customizationNotes": "Requires heat resistance treatment testing logs attached to casting report.",
-      "targetDeliveryDate": "2026-07-15T09:50:08.876Z",
+      "targetDeliveryDate": "2026-07-15T15:49:28.692Z",
       "currentStage": "PRODUCTION",
       "currentStatus": "in-progress",
       "priority": "high",
@@ -25,7 +25,7 @@
             "direction": "IN",
             "fileName": "Sales_Order_Form_signed.pdf",
             "fileUrl": "/uploads/Sales_Order_Form_signed.pdf",
-            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedAt": "2026-07-05T15:49:28.692Z",
             "uploadedByRole": "Department Staff",
             "uploadedByUserName": "pddaf_staff"
           },
@@ -36,7 +36,7 @@
             "direction": "IN",
             "fileName": "Customer_Signed_Contract_signed.pdf",
             "fileUrl": "/uploads/Customer_Signed_Contract_signed.pdf",
-            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedAt": "2026-07-05T15:49:28.692Z",
             "uploadedByRole": "Department Staff",
             "uploadedByUserName": "pddaf_staff"
           }
@@ -49,7 +49,7 @@
             "direction": "IN",
             "fileName": "Sales_Order_Form_Reference_signed.pdf",
             "fileUrl": "/uploads/Sales_Order_Form_Reference_signed.pdf",
-            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedAt": "2026-07-05T15:49:28.692Z",
             "uploadedByRole": "Department Staff",
             "uploadedByUserName": "pddaf_staff"
           },
@@ -60,7 +60,7 @@
             "direction": "OUT",
             "fileName": "3D_CAD_Model_Design_signed.pdf",
             "fileUrl": "/uploads/3D_CAD_Model_Design_signed.pdf",
-            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedAt": "2026-07-05T15:49:28.692Z",
             "uploadedByRole": "Department Staff",
             "uploadedByUserName": "pddaf_staff"
           },
@@ -71,7 +71,7 @@
             "direction": "OUT",
             "fileName": "Technical_Blueprint_Blueprint_signed.pdf",
             "fileUrl": "/uploads/Technical_Blueprint_Blueprint_signed.pdf",
-            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedAt": "2026-07-05T15:49:28.692Z",
             "uploadedByRole": "Department Staff",
             "uploadedByUserName": "pddaf_staff"
           },
@@ -82,7 +82,7 @@
             "direction": "OUT",
             "fileName": "Material_Specs_Approval_Sheet_signed.pdf",
             "fileUrl": "/uploads/Material_Specs_Approval_Sheet_signed.pdf",
-            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedAt": "2026-07-05T15:49:28.692Z",
             "uploadedByRole": "Department Staff",
             "uploadedByUserName": "pddaf_staff"
           }
@@ -95,7 +95,7 @@
             "direction": "IN",
             "fileName": "Technical_Blueprint_Reference_signed.pdf",
             "fileUrl": "/uploads/Technical_Blueprint_Reference_signed.pdf",
-            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedAt": "2026-07-05T15:49:28.692Z",
             "uploadedByRole": "Department Staff",
             "uploadedByUserName": "pddaf_staff"
           },
@@ -106,7 +106,7 @@
             "direction": "OUT",
             "fileName": "Mold_Integrity_Report_signed.pdf",
             "fileUrl": "/uploads/Mold_Integrity_Report_signed.pdf",
-            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedAt": "2026-07-05T15:49:28.692Z",
             "uploadedByRole": "Department Staff",
             "uploadedByUserName": "pddaf_staff"
           },
@@ -117,7 +117,7 @@
             "direction": "OUT",
             "fileName": "Pattern_Release_Verification_signed.pdf",
             "fileUrl": "/uploads/Pattern_Release_Verification_signed.pdf",
-            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedAt": "2026-07-05T15:49:28.692Z",
             "uploadedByRole": "Department Staff",
             "uploadedByUserName": "pddaf_staff"
           }
@@ -130,7 +130,7 @@
             "direction": "IN",
             "fileName": "Mold_Integrity_Report_Reference_signed.pdf",
             "fileUrl": "/uploads/Mold_Integrity_Report_Reference_signed.pdf",
-            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedAt": "2026-07-05T15:49:28.692Z",
             "uploadedByRole": "Department Staff",
             "uploadedByUserName": "pddaf_staff"
           },
@@ -141,7 +141,7 @@
             "direction": "OUT",
             "fileName": "Pouring_Logs_and_Temperature_Sheet_signed.pdf",
             "fileUrl": "/uploads/Pouring_Logs_and_Temperature_Sheet_signed.pdf",
-            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedAt": "2026-07-05T15:49:28.692Z",
             "uploadedByRole": "Department Staff",
             "uploadedByUserName": "pddaf_staff"
           },
@@ -152,7 +152,7 @@
             "direction": "OUT",
             "fileName": "Spectrochemical_Metal_Analysis_signed.pdf",
             "fileUrl": "/uploads/Spectrochemical_Metal_Analysis_signed.pdf",
-            "uploadedAt": "2026-07-05T09:50:08.875Z",
+            "uploadedAt": "2026-07-05T15:49:28.692Z",
             "uploadedByRole": "Department Staff",
             "uploadedByUserName": "pddaf_staff"
           }
@@ -220,45 +220,45 @@
       },
       "stageTimestamps": {
         "SALES": {
-          "enteredAt": "2026-06-28T09:50:08.876Z",
-          "workCompletedAt": "2026-06-29T09:50:08.876Z",
-          "headCheckedAt": "2026-06-29T09:50:08.876Z",
-          "managerApprovedAt": "2026-06-30T09:50:08.876Z"
+          "enteredAt": "2026-06-28T15:49:28.692Z",
+          "workCompletedAt": "2026-06-29T15:49:28.692Z",
+          "headCheckedAt": "2026-06-29T15:49:28.692Z",
+          "managerApprovedAt": "2026-06-30T15:49:28.692Z"
         },
         "PDDAF": {
-          "enteredAt": "2026-06-30T09:50:08.876Z",
-          "workCompletedAt": "2026-07-01T09:50:08.876Z",
-          "headCheckedAt": "2026-07-01T09:50:08.876Z",
-          "managerApprovedAt": "2026-07-02T09:50:08.876Z"
+          "enteredAt": "2026-06-30T15:49:28.692Z",
+          "workCompletedAt": "2026-07-01T15:49:28.692Z",
+          "headCheckedAt": "2026-07-01T15:49:28.692Z",
+          "managerApprovedAt": "2026-07-02T15:49:28.692Z"
         },
         "MOLDING": {
-          "enteredAt": "2026-07-02T09:50:08.876Z",
-          "workCompletedAt": "2026-07-03T09:50:08.876Z",
-          "headCheckedAt": "2026-07-03T09:50:08.876Z",
-          "managerApprovedAt": "2026-07-04T09:50:08.876Z"
+          "enteredAt": "2026-07-02T15:49:28.692Z",
+          "workCompletedAt": "2026-07-03T15:49:28.692Z",
+          "headCheckedAt": "2026-07-03T15:49:28.692Z",
+          "managerApprovedAt": "2026-07-04T15:49:28.692Z"
         },
         "CASTING": {
-          "enteredAt": "2026-07-04T09:50:08.876Z",
-          "workCompletedAt": "2026-07-06T09:50:08.876Z",
-          "headCheckedAt": "2026-07-06T09:50:08.876Z",
-          "managerApprovedAt": "2026-07-07T09:50:08.876Z"
+          "enteredAt": "2026-07-04T15:49:28.692Z",
+          "workCompletedAt": "2026-07-06T15:49:28.692Z",
+          "headCheckedAt": "2026-07-06T15:49:28.692Z",
+          "managerApprovedAt": "2026-07-07T15:49:28.692Z"
         },
         "PRODUCTION": {
-          "enteredAt": "2026-07-07T09:50:08.876Z",
-          "workStartedAt": "2026-07-07T09:50:08.876Z"
+          "enteredAt": "2026-07-07T15:49:28.692Z",
+          "workStartedAt": "2026-07-07T15:49:28.692Z"
         },
         "PAINTING": {},
         "PACKING": {}
       },
-      "createdAt": "2026-06-28T09:50:08.876Z",
-      "updatedAt": "2026-07-07T09:50:08.876Z"
+      "createdAt": "2026-06-28T15:49:28.692Z",
+      "updatedAt": "2026-07-07T15:49:28.692Z"
     },
     {
       "id": "prod-002",
       "clientName": "Beta BioMedical Inc",
       "specs": "Medical Grade Orthopedic Hip Joint Implants (Batch of 100)",
       "customizationNotes": "Mirror polish finish and ultra-clean room molding.",
-      "targetDeliveryDate": "2026-07-18T09:50:08.876Z",
+      "targetDeliveryDate": "2026-07-18T15:49:28.692Z",
       "currentStage": "MOLDING",
       "currentStatus": "queued",
       "priority": "normal",
@@ -272,7 +272,7 @@
             "direction": "IN",
             "fileName": "Sales_Order_Form_final.pdf",
             "fileUrl": "/uploads/Sales_Order_Form_final.pdf",
-            "uploadedAt": "2026-07-02T09:50:08.876Z"
+            "uploadedAt": "2026-07-02T15:49:28.692Z"
           },
           {
             "name": "Customer Signed Contract",
@@ -281,7 +281,7 @@
             "direction": "IN",
             "fileName": "Customer_Signed_Contract_final.pdf",
             "fileUrl": "/uploads/Customer_Signed_Contract_final.pdf",
-            "uploadedAt": "2026-07-02T09:50:08.876Z"
+            "uploadedAt": "2026-07-02T15:49:28.692Z"
           }
         ],
         "PDDAF": [
@@ -292,7 +292,7 @@
             "direction": "IN",
             "fileName": "Sales_Order_Form_Reference_final.pdf",
             "fileUrl": "/uploads/Sales_Order_Form_Reference_final.pdf",
-            "uploadedAt": "2026-07-02T09:50:08.876Z"
+            "uploadedAt": "2026-07-02T15:49:28.692Z"
           },
           {
             "name": "3D CAD Model Design",
@@ -301,7 +301,7 @@
             "direction": "OUT",
             "fileName": "3D_CAD_Model_Design_final.pdf",
             "fileUrl": "/uploads/3D_CAD_Model_Design_final.pdf",
-            "uploadedAt": "2026-07-02T09:50:08.876Z"
+            "uploadedAt": "2026-07-02T15:49:28.692Z"
           },
           {
             "name": "Technical Blueprint Blueprint",
@@ -310,7 +310,7 @@
             "direction": "OUT",
             "fileName": "Technical_Blueprint_Blueprint_final.pdf",
             "fileUrl": "/uploads/Technical_Blueprint_Blueprint_final.pdf",
-            "uploadedAt": "2026-07-02T09:50:08.876Z"
+            "uploadedAt": "2026-07-02T15:49:28.692Z"
           },
           {
             "name": "Material Specs Approval Sheet",
@@ -319,7 +319,7 @@
             "direction": "OUT",
             "fileName": "Material_Specs_Approval_Sheet_final.pdf",
             "fileUrl": "/uploads/Material_Specs_Approval_Sheet_final.pdf",
-            "uploadedAt": "2026-07-02T09:50:08.876Z"
+            "uploadedAt": "2026-07-02T15:49:28.692Z"
           }
         ],
         "MOLDING": [
@@ -425,34 +425,34 @@
       },
       "stageTimestamps": {
         "SALES": {
-          "enteredAt": "2026-06-26T09:50:08.876Z",
-          "workCompletedAt": "2026-06-27T09:50:08.876Z",
-          "headCheckedAt": "2026-06-27T09:50:08.876Z",
-          "managerApprovedAt": "2026-06-28T09:50:08.876Z"
+          "enteredAt": "2026-06-26T15:49:28.692Z",
+          "workCompletedAt": "2026-06-27T15:49:28.692Z",
+          "headCheckedAt": "2026-06-27T15:49:28.692Z",
+          "managerApprovedAt": "2026-06-28T15:49:28.692Z"
         },
         "PDDAF": {
-          "enteredAt": "2026-06-28T09:50:08.876Z",
-          "workCompletedAt": "2026-06-30T09:50:08.876Z",
-          "headCheckedAt": "2026-06-30T09:50:08.876Z",
-          "managerApprovedAt": "2026-07-02T09:50:08.876Z"
+          "enteredAt": "2026-06-28T15:49:28.692Z",
+          "workCompletedAt": "2026-06-30T15:49:28.692Z",
+          "headCheckedAt": "2026-06-30T15:49:28.692Z",
+          "managerApprovedAt": "2026-07-02T15:49:28.692Z"
         },
         "MOLDING": {
-          "enteredAt": "2026-07-02T09:50:08.876Z"
+          "enteredAt": "2026-07-02T15:49:28.692Z"
         },
         "CASTING": {},
         "PRODUCTION": {},
         "PAINTING": {},
         "PACKING": {}
       },
-      "createdAt": "2026-06-26T09:50:08.876Z",
-      "updatedAt": "2026-07-02T09:50:08.876Z"
+      "createdAt": "2026-06-26T15:49:28.692Z",
+      "updatedAt": "2026-07-02T15:49:28.692Z"
     },
     {
       "id": "prod-003",
       "clientName": "Gamma Gaskets Ltd",
       "specs": "High-Temperature Silicone Valve Flange Seals (Batch of 500)",
       "customizationNotes": "Special red chemical-resistant sealant coating required.",
-      "targetDeliveryDate": "2026-07-06T09:50:08.876Z",
+      "targetDeliveryDate": "2026-07-06T15:49:28.692Z",
       "currentStage": "PAINTING",
       "currentStatus": "pending_head_review",
       "priority": "rush",
@@ -466,7 +466,7 @@
             "direction": "IN",
             "fileName": "Sales_Order_Form_ok.pdf",
             "fileUrl": "/uploads/Sales_Order_Form_ok.pdf",
-            "uploadedAt": "2026-07-06T09:50:08.876Z"
+            "uploadedAt": "2026-07-06T15:49:28.692Z"
           },
           {
             "name": "Customer Signed Contract",
@@ -475,7 +475,7 @@
             "direction": "IN",
             "fileName": "Customer_Signed_Contract_ok.pdf",
             "fileUrl": "/uploads/Customer_Signed_Contract_ok.pdf",
-            "uploadedAt": "2026-07-06T09:50:08.876Z"
+            "uploadedAt": "2026-07-06T15:49:28.692Z"
           }
         ],
         "PDDAF": [
@@ -486,7 +486,7 @@
             "direction": "IN",
             "fileName": "Sales_Order_Form_Reference_ok.pdf",
             "fileUrl": "/uploads/Sales_Order_Form_Reference_ok.pdf",
-            "uploadedAt": "2026-07-06T09:50:08.876Z"
+            "uploadedAt": "2026-07-06T15:49:28.692Z"
           },
           {
             "name": "3D CAD Model Design",
@@ -495,7 +495,7 @@
             "direction": "OUT",
             "fileName": "3D_CAD_Model_Design_ok.pdf",
             "fileUrl": "/uploads/3D_CAD_Model_Design_ok.pdf",
-            "uploadedAt": "2026-07-06T09:50:08.876Z"
+            "uploadedAt": "2026-07-06T15:49:28.692Z"
           },
           {
             "name": "Technical Blueprint Blueprint",
@@ -504,7 +504,7 @@
             "direction": "OUT",
             "fileName": "Technical_Blueprint_Blueprint_ok.pdf",
             "fileUrl": "/uploads/Technical_Blueprint_Blueprint_ok.pdf",
-            "uploadedAt": "2026-07-06T09:50:08.876Z"
+            "uploadedAt": "2026-07-06T15:49:28.692Z"
           },
           {
             "name": "Material Specs Approval Sheet",
@@ -513,7 +513,7 @@
             "direction": "OUT",
             "fileName": "Material_Specs_Approval_Sheet_ok.pdf",
             "fileUrl": "/uploads/Material_Specs_Approval_Sheet_ok.pdf",
-            "uploadedAt": "2026-07-06T09:50:08.876Z"
+            "uploadedAt": "2026-07-06T15:49:28.692Z"
           }
         ],
         "MOLDING": [
@@ -524,7 +524,7 @@
             "direction": "IN",
             "fileName": "Technical_Blueprint_Reference_ok.pdf",
             "fileUrl": "/uploads/Technical_Blueprint_Reference_ok.pdf",
-            "uploadedAt": "2026-07-06T09:50:08.876Z"
+            "uploadedAt": "2026-07-06T15:49:28.692Z"
           },
           {
             "name": "Mold Integrity Report",
@@ -533,7 +533,7 @@
             "direction": "OUT",
             "fileName": "Mold_Integrity_Report_ok.pdf",
             "fileUrl": "/uploads/Mold_Integrity_Report_ok.pdf",
-            "uploadedAt": "2026-07-06T09:50:08.876Z"
+            "uploadedAt": "2026-07-06T15:49:28.692Z"
           },
           {
             "name": "Pattern Release Verification",
@@ -542,7 +542,7 @@
             "direction": "OUT",
             "fileName": "Pattern_Release_Verification_ok.pdf",
             "fileUrl": "/uploads/Pattern_Release_Verification_ok.pdf",
-            "uploadedAt": "2026-07-06T09:50:08.876Z"
+            "uploadedAt": "2026-07-06T15:49:28.692Z"
           }
         ],
         "CASTING": [
@@ -553,7 +553,7 @@
             "direction": "IN",
             "fileName": "Mold_Integrity_Report_Reference_ok.pdf",
             "fileUrl": "/uploads/Mold_Integrity_Report_Reference_ok.pdf",
-            "uploadedAt": "2026-07-06T09:50:08.876Z"
+            "uploadedAt": "2026-07-06T15:49:28.692Z"
           },
           {
             "name": "Pouring Logs and Temperature Sheet",
@@ -562,7 +562,7 @@
             "direction": "OUT",
             "fileName": "Pouring_Logs_and_Temperature_Sheet_ok.pdf",
             "fileUrl": "/uploads/Pouring_Logs_and_Temperature_Sheet_ok.pdf",
-            "uploadedAt": "2026-07-06T09:50:08.876Z"
+            "uploadedAt": "2026-07-06T15:49:28.692Z"
           },
           {
             "name": "Spectrochemical Metal Analysis",
@@ -571,7 +571,7 @@
             "direction": "OUT",
             "fileName": "Spectrochemical_Metal_Analysis_ok.pdf",
             "fileUrl": "/uploads/Spectrochemical_Metal_Analysis_ok.pdf",
-            "uploadedAt": "2026-07-06T09:50:08.876Z"
+            "uploadedAt": "2026-07-06T15:49:28.692Z"
           }
         ],
         "PRODUCTION": [
@@ -582,7 +582,7 @@
             "direction": "IN",
             "fileName": "Pouring_Logs_Reference_ok.pdf",
             "fileUrl": "/uploads/Pouring_Logs_Reference_ok.pdf",
-            "uploadedAt": "2026-07-06T09:50:08.876Z"
+            "uploadedAt": "2026-07-06T15:49:28.692Z"
           },
           {
             "name": "BOM Assembly Checklist",
@@ -591,7 +591,7 @@
             "direction": "OUT",
             "fileName": "BOM_Assembly_Checklist_ok.pdf",
             "fileUrl": "/uploads/BOM_Assembly_Checklist_ok.pdf",
-            "uploadedAt": "2026-07-06T09:50:08.876Z"
+            "uploadedAt": "2026-07-06T15:49:28.692Z"
           },
           {
             "name": "Subcomponent Quality Certificate",
@@ -600,7 +600,7 @@
             "direction": "OUT",
             "fileName": "Subcomponent_Quality_Certificate_ok.pdf",
             "fileUrl": "/uploads/Subcomponent_Quality_Certificate_ok.pdf",
-            "uploadedAt": "2026-07-06T09:50:08.876Z"
+            "uploadedAt": "2026-07-06T15:49:28.692Z"
           }
         ],
         "PAINTING": [
@@ -646,52 +646,52 @@
       },
       "stageTimestamps": {
         "SALES": {
-          "enteredAt": "2026-06-23T09:50:08.876Z",
-          "workCompletedAt": "2026-06-24T09:50:08.876Z",
-          "headCheckedAt": "2026-06-24T09:50:08.876Z",
-          "managerApprovedAt": "2026-06-25T09:50:08.876Z"
+          "enteredAt": "2026-06-23T15:49:28.692Z",
+          "workCompletedAt": "2026-06-24T15:49:28.692Z",
+          "headCheckedAt": "2026-06-24T15:49:28.692Z",
+          "managerApprovedAt": "2026-06-25T15:49:28.692Z"
         },
         "PDDAF": {
-          "enteredAt": "2026-06-25T09:50:08.876Z",
-          "workCompletedAt": "2026-06-26T09:50:08.876Z",
-          "headCheckedAt": "2026-06-27T09:50:08.876Z",
-          "managerApprovedAt": "2026-06-28T09:50:08.876Z"
+          "enteredAt": "2026-06-25T15:49:28.692Z",
+          "workCompletedAt": "2026-06-26T15:49:28.692Z",
+          "headCheckedAt": "2026-06-27T15:49:28.692Z",
+          "managerApprovedAt": "2026-06-28T15:49:28.692Z"
         },
         "MOLDING": {
-          "enteredAt": "2026-06-28T09:50:08.876Z",
-          "workCompletedAt": "2026-06-29T09:50:08.876Z",
-          "headCheckedAt": "2026-06-29T09:50:08.876Z",
-          "managerApprovedAt": "2026-06-30T09:50:08.876Z"
+          "enteredAt": "2026-06-28T15:49:28.692Z",
+          "workCompletedAt": "2026-06-29T15:49:28.692Z",
+          "headCheckedAt": "2026-06-29T15:49:28.692Z",
+          "managerApprovedAt": "2026-06-30T15:49:28.692Z"
         },
         "CASTING": {
-          "enteredAt": "2026-06-30T09:50:08.876Z",
-          "workCompletedAt": "2026-07-02T09:50:08.876Z",
-          "headCheckedAt": "2026-07-02T09:50:08.876Z",
-          "managerApprovedAt": "2026-07-03T09:50:08.876Z"
+          "enteredAt": "2026-06-30T15:49:28.692Z",
+          "workCompletedAt": "2026-07-02T15:49:28.692Z",
+          "headCheckedAt": "2026-07-02T15:49:28.692Z",
+          "managerApprovedAt": "2026-07-03T15:49:28.692Z"
         },
         "PRODUCTION": {
-          "enteredAt": "2026-07-03T09:50:08.876Z",
-          "workCompletedAt": "2026-07-05T09:50:08.876Z",
-          "headCheckedAt": "2026-07-05T09:50:08.876Z",
-          "managerApprovedAt": "2026-07-06T09:50:08.876Z"
+          "enteredAt": "2026-07-03T15:49:28.692Z",
+          "workCompletedAt": "2026-07-05T15:49:28.692Z",
+          "headCheckedAt": "2026-07-05T15:49:28.692Z",
+          "managerApprovedAt": "2026-07-06T15:49:28.692Z"
         },
         "PAINTING": {
-          "enteredAt": "2026-07-06T09:50:08.876Z",
-          "workStartedAt": "2026-07-06T09:50:08.876Z",
-          "workCompletedAt": "2026-07-07T09:50:08.876Z",
-          "headCheckedAt": "2026-07-07T09:50:08.876Z"
+          "enteredAt": "2026-07-06T15:49:28.692Z",
+          "workStartedAt": "2026-07-06T15:49:28.692Z",
+          "workCompletedAt": "2026-07-07T15:49:28.692Z",
+          "headCheckedAt": "2026-07-07T15:49:28.692Z"
         },
         "PACKING": {}
       },
-      "createdAt": "2026-06-23T09:50:08.876Z",
-      "updatedAt": "2026-07-07T09:50:08.876Z"
+      "createdAt": "2026-06-23T15:49:28.692Z",
+      "updatedAt": "2026-07-07T15:49:28.692Z"
     },
     {
       "id": "prod-004",
       "clientName": "Delta Dredging Equipments",
       "specs": "Heavy Duty Forged Steel Core Assembly Gearbox",
       "customizationNotes": "Dual customization specs regarding gear-tooth depth profile.",
-      "targetDeliveryDate": "2026-07-09T09:50:08.876Z",
+      "targetDeliveryDate": "2026-07-09T15:49:28.692Z",
       "currentStage": "PDDAF",
       "currentStatus": "queued",
       "priority": "high",
@@ -705,7 +705,7 @@
             "direction": "IN",
             "fileName": "Sales_Order_Form_submitted.pdf",
             "fileUrl": "/uploads/Sales_Order_Form_submitted.pdf",
-            "uploadedAt": "2026-07-06T09:50:08.876Z"
+            "uploadedAt": "2026-07-06T15:49:28.692Z"
           },
           {
             "name": "Customer Signed Contract",
@@ -714,7 +714,7 @@
             "direction": "IN",
             "fileName": "Customer_Signed_Contract_submitted.pdf",
             "fileUrl": "/uploads/Customer_Signed_Contract_submitted.pdf",
-            "uploadedAt": "2026-07-06T09:50:08.876Z"
+            "uploadedAt": "2026-07-06T15:49:28.692Z"
           }
         ],
         "PDDAF": [
@@ -846,13 +846,13 @@
       },
       "stageTimestamps": {
         "SALES": {
-          "enteredAt": "2026-07-05T09:50:08.876Z",
-          "workCompletedAt": "2026-07-06T09:50:08.876Z",
-          "headCheckedAt": "2026-07-06T09:50:08.876Z",
-          "managerApprovedAt": "2026-07-06T09:50:08.876Z"
+          "enteredAt": "2026-07-05T15:49:28.692Z",
+          "workCompletedAt": "2026-07-06T15:49:28.692Z",
+          "headCheckedAt": "2026-07-06T15:49:28.692Z",
+          "managerApprovedAt": "2026-07-06T15:49:28.692Z"
         },
         "PDDAF": {
-          "enteredAt": "2026-07-06T09:50:08.876Z"
+          "enteredAt": "2026-07-06T15:49:28.692Z"
         },
         "MOLDING": {},
         "CASTING": {},
@@ -860,15 +860,15 @@
         "PAINTING": {},
         "PACKING": {}
       },
-      "createdAt": "2026-07-05T09:50:08.876Z",
-      "updatedAt": "2026-07-06T09:50:08.876Z"
+      "createdAt": "2026-07-05T15:49:28.692Z",
+      "updatedAt": "2026-07-06T15:49:28.692Z"
     },
     {
       "id": "prod-005",
       "clientName": "Epsilon Energy Partners",
       "specs": "Subsea Flow-Control Valve Bodies (Batch of 5)",
       "customizationNotes": "Standard specs, expedited packing.",
-      "targetDeliveryDate": "2026-07-07T09:50:08.876Z",
+      "targetDeliveryDate": "2026-07-07T15:49:28.692Z",
       "currentStage": "PACKING",
       "currentStatus": "delivered",
       "priority": "low",
@@ -882,7 +882,7 @@
             "direction": "IN",
             "fileName": "Sales_Order_Form_verified.pdf",
             "fileUrl": "/uploads/Sales_Order_Form_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           },
           {
             "name": "Customer Signed Contract",
@@ -891,7 +891,7 @@
             "direction": "IN",
             "fileName": "Customer_Signed_Contract_verified.pdf",
             "fileUrl": "/uploads/Customer_Signed_Contract_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           }
         ],
         "PDDAF": [
@@ -902,7 +902,7 @@
             "direction": "IN",
             "fileName": "Sales_Order_Form_Reference_verified.pdf",
             "fileUrl": "/uploads/Sales_Order_Form_Reference_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           },
           {
             "name": "3D CAD Model Design",
@@ -911,7 +911,7 @@
             "direction": "OUT",
             "fileName": "3D_CAD_Model_Design_verified.pdf",
             "fileUrl": "/uploads/3D_CAD_Model_Design_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           },
           {
             "name": "Technical Blueprint Blueprint",
@@ -920,7 +920,7 @@
             "direction": "OUT",
             "fileName": "Technical_Blueprint_Blueprint_verified.pdf",
             "fileUrl": "/uploads/Technical_Blueprint_Blueprint_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           },
           {
             "name": "Material Specs Approval Sheet",
@@ -929,7 +929,7 @@
             "direction": "OUT",
             "fileName": "Material_Specs_Approval_Sheet_verified.pdf",
             "fileUrl": "/uploads/Material_Specs_Approval_Sheet_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           }
         ],
         "MOLDING": [
@@ -940,7 +940,7 @@
             "direction": "IN",
             "fileName": "Technical_Blueprint_Reference_verified.pdf",
             "fileUrl": "/uploads/Technical_Blueprint_Reference_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           },
           {
             "name": "Mold Integrity Report",
@@ -949,7 +949,7 @@
             "direction": "OUT",
             "fileName": "Mold_Integrity_Report_verified.pdf",
             "fileUrl": "/uploads/Mold_Integrity_Report_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           },
           {
             "name": "Pattern Release Verification",
@@ -958,7 +958,7 @@
             "direction": "OUT",
             "fileName": "Pattern_Release_Verification_verified.pdf",
             "fileUrl": "/uploads/Pattern_Release_Verification_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           }
         ],
         "CASTING": [
@@ -969,7 +969,7 @@
             "direction": "IN",
             "fileName": "Mold_Integrity_Report_Reference_verified.pdf",
             "fileUrl": "/uploads/Mold_Integrity_Report_Reference_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           },
           {
             "name": "Pouring Logs and Temperature Sheet",
@@ -978,7 +978,7 @@
             "direction": "OUT",
             "fileName": "Pouring_Logs_and_Temperature_Sheet_verified.pdf",
             "fileUrl": "/uploads/Pouring_Logs_and_Temperature_Sheet_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           },
           {
             "name": "Spectrochemical Metal Analysis",
@@ -987,7 +987,7 @@
             "direction": "OUT",
             "fileName": "Spectrochemical_Metal_Analysis_verified.pdf",
             "fileUrl": "/uploads/Spectrochemical_Metal_Analysis_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           }
         ],
         "PRODUCTION": [
@@ -998,7 +998,7 @@
             "direction": "IN",
             "fileName": "Pouring_Logs_Reference_verified.pdf",
             "fileUrl": "/uploads/Pouring_Logs_Reference_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           },
           {
             "name": "BOM Assembly Checklist",
@@ -1007,7 +1007,7 @@
             "direction": "OUT",
             "fileName": "BOM_Assembly_Checklist_verified.pdf",
             "fileUrl": "/uploads/BOM_Assembly_Checklist_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           },
           {
             "name": "Subcomponent Quality Certificate",
@@ -1016,7 +1016,7 @@
             "direction": "OUT",
             "fileName": "Subcomponent_Quality_Certificate_verified.pdf",
             "fileUrl": "/uploads/Subcomponent_Quality_Certificate_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           }
         ],
         "PAINTING": [
@@ -1027,7 +1027,7 @@
             "direction": "IN",
             "fileName": "BOM_Assembly_Checklist_Reference_verified.pdf",
             "fileUrl": "/uploads/BOM_Assembly_Checklist_Reference_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           },
           {
             "name": "Coating Dry Film Thickness Check",
@@ -1036,7 +1036,7 @@
             "direction": "OUT",
             "fileName": "Coating_Dry_Film_Thickness_Check_verified.pdf",
             "fileUrl": "/uploads/Coating_Dry_Film_Thickness_Check_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           },
           {
             "name": "Color Match Panel Approval",
@@ -1045,7 +1045,7 @@
             "direction": "OUT",
             "fileName": "Color_Match_Panel_Approval_verified.pdf",
             "fileUrl": "/uploads/Color_Match_Panel_Approval_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           }
         ],
         "PACKING": [
@@ -1056,7 +1056,7 @@
             "direction": "IN",
             "fileName": "Coating_Thickness_Reference_verified.pdf",
             "fileUrl": "/uploads/Coating_Thickness_Reference_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           },
           {
             "name": "Final Dimensional Inspection Report",
@@ -1065,7 +1065,7 @@
             "direction": "OUT",
             "fileName": "Final_Dimensional_Inspection_Report_verified.pdf",
             "fileUrl": "/uploads/Final_Dimensional_Inspection_Report_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           },
           {
             "name": "Pre-Shipment Packing QA Checklist",
@@ -1074,60 +1074,3507 @@
             "direction": "OUT",
             "fileName": "Pre-Shipment_Packing_QA_Checklist_verified.pdf",
             "fileUrl": "/uploads/Pre-Shipment_Packing_QA_Checklist_verified.pdf",
-            "uploadedAt": "2026-07-04T09:50:08.876Z"
+            "uploadedAt": "2026-07-04T15:49:28.692Z"
           }
         ]
       },
       "stageTimestamps": {
         "SALES": {
-          "enteredAt": "2026-06-26T09:50:08.876Z",
-          "workCompletedAt": "2026-06-27T09:50:08.876Z",
-          "headCheckedAt": "2026-06-27T09:50:08.876Z",
-          "managerApprovedAt": "2026-06-28T09:50:08.876Z"
+          "enteredAt": "2026-06-26T15:49:28.692Z",
+          "workCompletedAt": "2026-06-27T15:49:28.692Z",
+          "headCheckedAt": "2026-06-27T15:49:28.692Z",
+          "managerApprovedAt": "2026-06-28T15:49:28.692Z"
         },
         "PDDAF": {
-          "enteredAt": "2026-06-28T09:50:08.876Z",
-          "workCompletedAt": "2026-06-29T09:50:08.876Z",
-          "headCheckedAt": "2026-06-29T09:50:08.876Z",
-          "managerApprovedAt": "2026-06-30T09:50:08.876Z"
+          "enteredAt": "2026-06-28T15:49:28.692Z",
+          "workCompletedAt": "2026-06-29T15:49:28.692Z",
+          "headCheckedAt": "2026-06-29T15:49:28.692Z",
+          "managerApprovedAt": "2026-06-30T15:49:28.692Z"
         },
         "MOLDING": {
-          "enteredAt": "2026-06-30T09:50:08.876Z",
-          "workCompletedAt": "2026-07-01T09:50:08.876Z",
-          "headCheckedAt": "2026-07-01T09:50:08.876Z",
-          "managerApprovedAt": "2026-07-02T09:50:08.876Z"
+          "enteredAt": "2026-06-30T15:49:28.692Z",
+          "workCompletedAt": "2026-07-01T15:49:28.692Z",
+          "headCheckedAt": "2026-07-01T15:49:28.692Z",
+          "managerApprovedAt": "2026-07-02T15:49:28.692Z"
         },
         "CASTING": {
-          "enteredAt": "2026-07-02T09:50:08.876Z",
-          "workCompletedAt": "2026-07-03T09:50:08.876Z",
-          "headCheckedAt": "2026-07-03T09:50:08.876Z",
-          "managerApprovedAt": "2026-07-04T09:50:08.876Z"
+          "enteredAt": "2026-07-02T15:49:28.692Z",
+          "workCompletedAt": "2026-07-03T15:49:28.692Z",
+          "headCheckedAt": "2026-07-03T15:49:28.692Z",
+          "managerApprovedAt": "2026-07-04T15:49:28.692Z"
         },
         "PRODUCTION": {
-          "enteredAt": "2026-07-04T09:50:08.876Z",
-          "workCompletedAt": "2026-07-05T09:50:08.876Z",
-          "headCheckedAt": "2026-07-05T09:50:08.876Z",
-          "managerApprovedAt": "2026-07-05T09:50:08.876Z"
+          "enteredAt": "2026-07-04T15:49:28.692Z",
+          "workCompletedAt": "2026-07-05T15:49:28.692Z",
+          "headCheckedAt": "2026-07-05T15:49:28.692Z",
+          "managerApprovedAt": "2026-07-05T15:49:28.692Z"
         },
         "PAINTING": {
-          "enteredAt": "2026-07-05T09:50:08.876Z",
-          "workCompletedAt": "2026-07-06T09:50:08.876Z",
-          "headCheckedAt": "2026-07-06T09:50:08.876Z",
-          "managerApprovedAt": "2026-07-06T09:50:08.876Z"
+          "enteredAt": "2026-07-05T15:49:28.692Z",
+          "workCompletedAt": "2026-07-06T15:49:28.692Z",
+          "headCheckedAt": "2026-07-06T15:49:28.692Z",
+          "managerApprovedAt": "2026-07-06T15:49:28.692Z"
         },
         "PACKING": {
-          "enteredAt": "2026-07-06T09:50:08.876Z",
-          "workCompletedAt": "2026-07-06T09:50:08.876Z",
-          "headCheckedAt": "2026-07-06T09:50:08.876Z",
-          "managerApprovedAt": "2026-07-06T09:50:08.876Z"
+          "enteredAt": "2026-07-06T15:49:28.692Z",
+          "workCompletedAt": "2026-07-06T15:49:28.692Z",
+          "headCheckedAt": "2026-07-06T15:49:28.692Z",
+          "managerApprovedAt": "2026-07-06T15:49:28.692Z"
         }
       },
-      "deliveredAt": "2026-07-06T09:50:08.876Z",
-      "createdAt": "2026-06-26T09:50:08.876Z",
-      "updatedAt": "2026-07-06T09:50:08.876Z"
+      "deliveredAt": "2026-07-06T15:49:28.692Z",
+      "createdAt": "2026-06-26T15:49:28.692Z",
+      "updatedAt": "2026-07-06T15:49:28.692Z"
+    },
+    {
+      "id": "CUR-002",
+      "clientName": "White-Lane",
+      "specs": "Custom bronze relief panel (x49)",
+      "customizationNotes": "",
+      "targetDeliveryDate": "2026-08-02T15:49:28.693Z",
+      "currentStage": "CASTING",
+      "currentStatus": "in-progress",
+      "priority": "low",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_signed.pdf",
+            "uploadedAt": "2026-07-01T15:49:28.693Z"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Customer_Signed_Contract_signed.pdf",
+            "fileUrl": "/uploads/Customer_Signed_Contract_signed.pdf",
+            "uploadedAt": "2026-07-01T15:49:28.693Z"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_Reference_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_Reference_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "3D_CAD_Model_Design_signed.pdf",
+            "fileUrl": "/uploads/3D_CAD_Model_Design_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Technical_Blueprint_Blueprint_signed.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Blueprint_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Material_Specs_Approval_Sheet_signed.pdf",
+            "fileUrl": "/uploads/Material_Specs_Approval_Sheet_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Technical_Blueprint_Reference_signed.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Reference_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Mold_Integrity_Report_signed.pdf",
+            "fileUrl": "/uploads/Mold_Integrity_Report_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pattern_Release_Verification_signed.pdf",
+            "fileUrl": "/uploads/Pattern_Release_Verification_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-07-01T15:49:28.693Z",
+          "workCompletedAt": "2026-07-02T15:49:28.693Z",
+          "headCheckedAt": "2026-07-02T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-02T15:49:28.693Z"
+        },
+        "PDDAF": {
+          "enteredAt": "2026-07-02T15:49:28.693Z",
+          "workCompletedAt": "2026-07-04T15:49:28.693Z",
+          "headCheckedAt": "2026-07-04T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-04T15:49:28.693Z"
+        },
+        "MOLDING": {
+          "enteredAt": "2026-07-04T15:49:28.693Z",
+          "workCompletedAt": "2026-07-07T15:49:28.693Z",
+          "headCheckedAt": "2026-07-07T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-07T15:49:28.693Z"
+        },
+        "CASTING": {
+          "enteredAt": "2026-07-07T15:49:28.693Z",
+          "workStartedAt": "2026-07-07T15:49:28.693Z"
+        },
+        "PRODUCTION": {},
+        "PAINTING": {},
+        "PACKING": {}
+      },
+      "createdAt": "2026-07-01T15:49:28.693Z",
+      "updatedAt": "2026-07-07T15:49:28.693Z",
+      "productType": "custom",
+      "deliveryRegion": "luzon",
+      "quantity": 49,
+      "promisedDays": 32,
+      "modelSnapshot": {
+        "order_id": "CUR-002",
+        "current_step": "casting",
+        "current_step_idx": 3,
+        "days_in_current_step": 0.6396387629842174,
+        "days_left_until_deadline": 25.62216079938657,
+        "quantity": 49,
+        "promised_days": 32,
+        "snapshot_dow": 3,
+        "product_type": "custom",
+        "delivery_region": "luzon",
+        "days_spent_sales": 0.6099200667407222,
+        "days_spent_pddaf": 2.2017058264490554,
+        "days_spent_molding": 2.9265745444336604,
+        "days_spent_casting": 0.6396387629842174,
+        "days_spent_production": 0,
+        "days_spent_painting": 0,
+        "days_spent_packing": 0
+      }
+    },
+    {
+      "id": "CUR-029",
+      "clientName": "Clay Group",
+      "specs": "Bespoke heritage marker (x13)",
+      "customizationNotes": "",
+      "targetDeliveryDate": "2026-07-14T15:49:28.693Z",
+      "currentStage": "PACKING",
+      "currentStatus": "in-progress",
+      "priority": "normal",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_signed.pdf",
+            "uploadedAt": "2026-06-23T15:49:28.693Z"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Customer_Signed_Contract_signed.pdf",
+            "fileUrl": "/uploads/Customer_Signed_Contract_signed.pdf",
+            "uploadedAt": "2026-06-23T15:49:28.693Z"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_Reference_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_Reference_signed.pdf",
+            "uploadedAt": "2026-06-24T15:49:28.693Z"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "3D_CAD_Model_Design_signed.pdf",
+            "fileUrl": "/uploads/3D_CAD_Model_Design_signed.pdf",
+            "uploadedAt": "2026-06-24T15:49:28.693Z"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Technical_Blueprint_Blueprint_signed.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Blueprint_signed.pdf",
+            "uploadedAt": "2026-06-24T15:49:28.693Z"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Material_Specs_Approval_Sheet_signed.pdf",
+            "fileUrl": "/uploads/Material_Specs_Approval_Sheet_signed.pdf",
+            "uploadedAt": "2026-06-24T15:49:28.693Z"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Technical_Blueprint_Reference_signed.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Reference_signed.pdf",
+            "uploadedAt": "2026-06-26T15:49:28.693Z"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Mold_Integrity_Report_signed.pdf",
+            "fileUrl": "/uploads/Mold_Integrity_Report_signed.pdf",
+            "uploadedAt": "2026-06-26T15:49:28.693Z"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pattern_Release_Verification_signed.pdf",
+            "fileUrl": "/uploads/Pattern_Release_Verification_signed.pdf",
+            "uploadedAt": "2026-06-26T15:49:28.693Z"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Mold_Integrity_Report_Reference_signed.pdf",
+            "fileUrl": "/uploads/Mold_Integrity_Report_Reference_signed.pdf",
+            "uploadedAt": "2026-06-29T15:49:28.693Z"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pouring_Logs_and_Temperature_Sheet_signed.pdf",
+            "fileUrl": "/uploads/Pouring_Logs_and_Temperature_Sheet_signed.pdf",
+            "uploadedAt": "2026-06-29T15:49:28.693Z"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Spectrochemical_Metal_Analysis_signed.pdf",
+            "fileUrl": "/uploads/Spectrochemical_Metal_Analysis_signed.pdf",
+            "uploadedAt": "2026-06-29T15:49:28.693Z"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Pouring_Logs_Reference_signed.pdf",
+            "fileUrl": "/uploads/Pouring_Logs_Reference_signed.pdf",
+            "uploadedAt": "2026-06-30T15:49:28.693Z"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "BOM_Assembly_Checklist_signed.pdf",
+            "fileUrl": "/uploads/BOM_Assembly_Checklist_signed.pdf",
+            "uploadedAt": "2026-06-30T15:49:28.693Z"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Subcomponent_Quality_Certificate_signed.pdf",
+            "fileUrl": "/uploads/Subcomponent_Quality_Certificate_signed.pdf",
+            "uploadedAt": "2026-06-30T15:49:28.693Z"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "BOM_Assembly_Checklist_Reference_signed.pdf",
+            "fileUrl": "/uploads/BOM_Assembly_Checklist_Reference_signed.pdf",
+            "uploadedAt": "2026-07-03T15:49:28.693Z"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Coating_Dry_Film_Thickness_Check_signed.pdf",
+            "fileUrl": "/uploads/Coating_Dry_Film_Thickness_Check_signed.pdf",
+            "uploadedAt": "2026-07-03T15:49:28.693Z"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Color_Match_Panel_Approval_signed.pdf",
+            "fileUrl": "/uploads/Color_Match_Panel_Approval_signed.pdf",
+            "uploadedAt": "2026-07-03T15:49:28.693Z"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-06-23T15:49:28.693Z",
+          "workCompletedAt": "2026-06-24T15:49:28.693Z",
+          "headCheckedAt": "2026-06-24T15:49:28.693Z",
+          "managerApprovedAt": "2026-06-24T15:49:28.693Z"
+        },
+        "PDDAF": {
+          "enteredAt": "2026-06-24T15:49:28.693Z",
+          "workCompletedAt": "2026-06-26T15:49:28.693Z",
+          "headCheckedAt": "2026-06-26T15:49:28.693Z",
+          "managerApprovedAt": "2026-06-26T15:49:28.693Z"
+        },
+        "MOLDING": {
+          "enteredAt": "2026-06-26T15:49:28.693Z",
+          "workCompletedAt": "2026-06-29T15:49:28.693Z",
+          "headCheckedAt": "2026-06-29T15:49:28.693Z",
+          "managerApprovedAt": "2026-06-29T15:49:28.693Z"
+        },
+        "CASTING": {
+          "enteredAt": "2026-06-29T15:49:28.693Z",
+          "workCompletedAt": "2026-06-30T15:49:28.693Z",
+          "headCheckedAt": "2026-06-30T15:49:28.693Z",
+          "managerApprovedAt": "2026-06-30T15:49:28.693Z"
+        },
+        "PRODUCTION": {
+          "enteredAt": "2026-06-30T15:49:28.693Z",
+          "workCompletedAt": "2026-07-03T15:49:28.693Z",
+          "headCheckedAt": "2026-07-03T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-03T15:49:28.693Z"
+        },
+        "PAINTING": {
+          "enteredAt": "2026-07-03T15:49:28.693Z",
+          "workCompletedAt": "2026-07-07T15:49:28.693Z",
+          "headCheckedAt": "2026-07-07T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-07T15:49:28.693Z"
+        },
+        "PACKING": {
+          "enteredAt": "2026-07-07T15:49:28.693Z",
+          "workStartedAt": "2026-07-07T15:49:28.693Z"
+        }
+      },
+      "createdAt": "2026-06-23T15:49:28.693Z",
+      "updatedAt": "2026-07-07T15:49:28.693Z",
+      "productType": "custom",
+      "deliveryRegion": "visayas",
+      "quantity": 13,
+      "promisedDays": 22,
+      "modelSnapshot": {
+        "order_id": "CUR-029",
+        "current_step": "packing",
+        "current_step_idx": 6,
+        "days_in_current_step": 0.2342015793115991,
+        "days_left_until_deadline": 6.524887578171296,
+        "quantity": 13,
+        "promised_days": 22,
+        "snapshot_dow": 3,
+        "product_type": "custom",
+        "delivery_region": "visayas",
+        "days_spent_sales": 0.7519075794489811,
+        "days_spent_pddaf": 2.6013278042347414,
+        "days_spent_molding": 2.310335826407974,
+        "days_spent_casting": 2.699207976747409,
+        "days_spent_production": 2.4103571702958995,
+        "days_spent_painting": 4.467774485380852,
+        "days_spent_packing": 0.2342015793115991
+      }
+    },
+    {
+      "id": "CUR-011",
+      "clientName": "Blake, Patel and Fields",
+      "specs": "Custom sculpted emblem (x20)",
+      "customizationNotes": "",
+      "targetDeliveryDate": "2026-08-02T15:49:28.693Z",
+      "currentStage": "PDDAF",
+      "currentStatus": "in-progress",
+      "priority": "low",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_signed.pdf",
+            "uploadedAt": "2026-07-06T15:49:28.693Z"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Customer_Signed_Contract_signed.pdf",
+            "fileUrl": "/uploads/Customer_Signed_Contract_signed.pdf",
+            "uploadedAt": "2026-07-06T15:49:28.693Z"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-07-06T15:49:28.693Z",
+          "workCompletedAt": "2026-07-07T15:49:28.693Z",
+          "headCheckedAt": "2026-07-07T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-07T15:49:28.693Z"
+        },
+        "PDDAF": {
+          "enteredAt": "2026-07-07T15:49:28.693Z",
+          "workStartedAt": "2026-07-07T15:49:28.693Z"
+        },
+        "MOLDING": {},
+        "CASTING": {},
+        "PRODUCTION": {},
+        "PAINTING": {},
+        "PACKING": {}
+      },
+      "createdAt": "2026-07-06T15:49:28.693Z",
+      "updatedAt": "2026-07-07T15:49:28.693Z",
+      "productType": "custom",
+      "deliveryRegion": "mindanao",
+      "quantity": 20,
+      "promisedDays": 27,
+      "modelSnapshot": {
+        "order_id": "CUR-011",
+        "current_step": "pddaf",
+        "current_step_idx": 1,
+        "days_in_current_step": 0.8401135160870418,
+        "days_left_until_deadline": 25.661888498275463,
+        "quantity": 20,
+        "promised_days": 27,
+        "snapshot_dow": 4,
+        "product_type": "custom",
+        "delivery_region": "mindanao",
+        "days_spent_sales": 0.4979979856366546,
+        "days_spent_pddaf": 0.8401135160870418,
+        "days_spent_molding": 0,
+        "days_spent_casting": 0,
+        "days_spent_production": 0,
+        "days_spent_painting": 0,
+        "days_spent_packing": 0
+      }
+    },
+    {
+      "id": "CUR-012",
+      "clientName": "Jimenez, Perry and Luna",
+      "specs": "Standard trophy bases (x26)",
+      "customizationNotes": "",
+      "targetDeliveryDate": "2026-07-24T15:49:28.693Z",
+      "currentStage": "SALES",
+      "currentStatus": "in-progress",
+      "priority": "low",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": false,
+            "direction": "IN"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-07-07T15:49:28.693Z",
+          "workStartedAt": "2026-07-07T15:49:28.693Z"
+        },
+        "PDDAF": {},
+        "MOLDING": {},
+        "CASTING": {},
+        "PRODUCTION": {},
+        "PAINTING": {},
+        "PACKING": {}
+      },
+      "createdAt": "2026-07-07T15:49:28.693Z",
+      "updatedAt": "2026-07-07T15:49:28.693Z",
+      "productType": "standard",
+      "deliveryRegion": "mindanao",
+      "quantity": 26,
+      "promisedDays": 17,
+      "modelSnapshot": {
+        "order_id": "CUR-012",
+        "current_step": "sales",
+        "current_step_idx": 0,
+        "days_in_current_step": 0.9992892006071455,
+        "days_left_until_deadline": 16.000710799386574,
+        "quantity": 26,
+        "promised_days": 17,
+        "snapshot_dow": 3,
+        "product_type": "standard",
+        "delivery_region": "mindanao",
+        "days_spent_sales": 0.9992892006071455,
+        "days_spent_pddaf": 0,
+        "days_spent_molding": 0,
+        "days_spent_casting": 0,
+        "days_spent_production": 0,
+        "days_spent_painting": 0,
+        "days_spent_packing": 0
+      }
+    },
+    {
+      "id": "CUR-008",
+      "clientName": "Collins Ltd",
+      "specs": "Custom architectural casting (x40)",
+      "customizationNotes": "",
+      "targetDeliveryDate": "2026-07-17T15:49:28.693Z",
+      "currentStage": "PAINTING",
+      "currentStatus": "in-progress",
+      "priority": "normal",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_signed.pdf",
+            "uploadedAt": "2026-06-25T15:49:28.693Z"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Customer_Signed_Contract_signed.pdf",
+            "fileUrl": "/uploads/Customer_Signed_Contract_signed.pdf",
+            "uploadedAt": "2026-06-25T15:49:28.693Z"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_Reference_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_Reference_signed.pdf",
+            "uploadedAt": "2026-06-27T15:49:28.693Z"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "3D_CAD_Model_Design_signed.pdf",
+            "fileUrl": "/uploads/3D_CAD_Model_Design_signed.pdf",
+            "uploadedAt": "2026-06-27T15:49:28.693Z"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Technical_Blueprint_Blueprint_signed.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Blueprint_signed.pdf",
+            "uploadedAt": "2026-06-27T15:49:28.693Z"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Material_Specs_Approval_Sheet_signed.pdf",
+            "fileUrl": "/uploads/Material_Specs_Approval_Sheet_signed.pdf",
+            "uploadedAt": "2026-06-27T15:49:28.693Z"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Technical_Blueprint_Reference_signed.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Reference_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Mold_Integrity_Report_signed.pdf",
+            "fileUrl": "/uploads/Mold_Integrity_Report_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pattern_Release_Verification_signed.pdf",
+            "fileUrl": "/uploads/Pattern_Release_Verification_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Mold_Integrity_Report_Reference_signed.pdf",
+            "fileUrl": "/uploads/Mold_Integrity_Report_Reference_signed.pdf",
+            "uploadedAt": "2026-07-06T15:49:28.693Z"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pouring_Logs_and_Temperature_Sheet_signed.pdf",
+            "fileUrl": "/uploads/Pouring_Logs_and_Temperature_Sheet_signed.pdf",
+            "uploadedAt": "2026-07-06T15:49:28.693Z"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Spectrochemical_Metal_Analysis_signed.pdf",
+            "fileUrl": "/uploads/Spectrochemical_Metal_Analysis_signed.pdf",
+            "uploadedAt": "2026-07-06T15:49:28.693Z"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Pouring_Logs_Reference_signed.pdf",
+            "fileUrl": "/uploads/Pouring_Logs_Reference_signed.pdf",
+            "uploadedAt": "2026-07-06T15:49:28.693Z"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "BOM_Assembly_Checklist_signed.pdf",
+            "fileUrl": "/uploads/BOM_Assembly_Checklist_signed.pdf",
+            "uploadedAt": "2026-07-06T15:49:28.693Z"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Subcomponent_Quality_Certificate_signed.pdf",
+            "fileUrl": "/uploads/Subcomponent_Quality_Certificate_signed.pdf",
+            "uploadedAt": "2026-07-06T15:49:28.693Z"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-06-25T15:49:28.693Z",
+          "workCompletedAt": "2026-06-27T15:49:28.693Z",
+          "headCheckedAt": "2026-06-27T15:49:28.693Z",
+          "managerApprovedAt": "2026-06-27T15:49:28.693Z"
+        },
+        "PDDAF": {
+          "enteredAt": "2026-06-27T15:49:28.693Z",
+          "workCompletedAt": "2026-07-02T15:49:28.693Z",
+          "headCheckedAt": "2026-07-02T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-02T15:49:28.693Z"
+        },
+        "MOLDING": {
+          "enteredAt": "2026-07-02T15:49:28.693Z",
+          "workCompletedAt": "2026-07-06T15:49:28.693Z",
+          "headCheckedAt": "2026-07-06T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-06T15:49:28.693Z"
+        },
+        "CASTING": {
+          "enteredAt": "2026-07-06T15:49:28.693Z",
+          "workCompletedAt": "2026-07-06T15:49:28.693Z",
+          "headCheckedAt": "2026-07-06T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-06T15:49:28.693Z"
+        },
+        "PRODUCTION": {
+          "enteredAt": "2026-07-06T15:49:28.693Z",
+          "workCompletedAt": "2026-07-07T15:49:28.693Z",
+          "headCheckedAt": "2026-07-07T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-07T15:49:28.693Z"
+        },
+        "PAINTING": {
+          "enteredAt": "2026-07-07T15:49:28.693Z",
+          "workStartedAt": "2026-07-07T15:49:28.693Z"
+        },
+        "PACKING": {}
+      },
+      "createdAt": "2026-06-25T15:49:28.693Z",
+      "updatedAt": "2026-07-07T15:49:28.693Z",
+      "productType": "custom",
+      "deliveryRegion": "luzon",
+      "quantity": 40,
+      "promisedDays": 23,
+      "modelSnapshot": {
+        "order_id": "CUR-008",
+        "current_step": "painting",
+        "current_step_idx": 5,
+        "days_in_current_step": 0.3184096801094729,
+        "days_left_until_deadline": 9.637018812175926,
+        "quantity": 40,
+        "promised_days": 23,
+        "snapshot_dow": 3,
+        "product_type": "custom",
+        "delivery_region": "luzon",
+        "days_spent_sales": 1.5494068836683033,
+        "days_spent_pddaf": 6.135115458664124,
+        "days_spent_molding": 3.740056330778403,
+        "days_spent_casting": 0.1,
+        "days_spent_production": 1.5199928345975455,
+        "days_spent_painting": 0.3184096801094729,
+        "days_spent_packing": 0
+      }
+    },
+    {
+      "id": "CUR-023",
+      "clientName": "Stone-Simon",
+      "specs": "One-off award statuette (x15)",
+      "customizationNotes": "",
+      "targetDeliveryDate": "2026-07-19T15:49:28.693Z",
+      "currentStage": "CASTING",
+      "currentStatus": "in-progress",
+      "priority": "normal",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_signed.pdf",
+            "uploadedAt": "2026-06-30T15:49:28.693Z"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Customer_Signed_Contract_signed.pdf",
+            "fileUrl": "/uploads/Customer_Signed_Contract_signed.pdf",
+            "uploadedAt": "2026-06-30T15:49:28.693Z"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_Reference_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_Reference_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "3D_CAD_Model_Design_signed.pdf",
+            "fileUrl": "/uploads/3D_CAD_Model_Design_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Technical_Blueprint_Blueprint_signed.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Blueprint_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Material_Specs_Approval_Sheet_signed.pdf",
+            "fileUrl": "/uploads/Material_Specs_Approval_Sheet_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Technical_Blueprint_Reference_signed.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Reference_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Mold_Integrity_Report_signed.pdf",
+            "fileUrl": "/uploads/Mold_Integrity_Report_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pattern_Release_Verification_signed.pdf",
+            "fileUrl": "/uploads/Pattern_Release_Verification_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-06-30T15:49:28.693Z",
+          "workCompletedAt": "2026-07-02T15:49:28.693Z",
+          "headCheckedAt": "2026-07-02T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-02T15:49:28.693Z"
+        },
+        "PDDAF": {
+          "enteredAt": "2026-07-02T15:49:28.693Z",
+          "workCompletedAt": "2026-07-04T15:49:28.693Z",
+          "headCheckedAt": "2026-07-04T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-04T15:49:28.693Z"
+        },
+        "MOLDING": {
+          "enteredAt": "2026-07-04T15:49:28.693Z",
+          "workCompletedAt": "2026-07-06T15:49:28.693Z",
+          "headCheckedAt": "2026-07-06T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-06T15:49:28.693Z"
+        },
+        "CASTING": {
+          "enteredAt": "2026-07-06T15:49:28.693Z",
+          "workStartedAt": "2026-07-06T15:49:28.693Z"
+        },
+        "PRODUCTION": {},
+        "PAINTING": {},
+        "PACKING": {}
+      },
+      "createdAt": "2026-06-30T15:49:28.693Z",
+      "updatedAt": "2026-07-06T15:49:28.693Z",
+      "productType": "custom",
+      "deliveryRegion": "mindanao",
+      "quantity": 15,
+      "promisedDays": 19,
+      "modelSnapshot": {
+        "order_id": "CUR-023",
+        "current_step": "casting",
+        "current_step_idx": 3,
+        "days_in_current_step": 1.7524348902084266,
+        "days_left_until_deadline": 11.67410905599537,
+        "quantity": 15,
+        "promised_days": 19,
+        "snapshot_dow": 5,
+        "product_type": "custom",
+        "delivery_region": "mindanao",
+        "days_spent_sales": 2.016585411263133,
+        "days_spent_pddaf": 1.7722632278237591,
+        "days_spent_molding": 1.784607414699938,
+        "days_spent_casting": 1.7524348902084266,
+        "days_spent_production": 0,
+        "days_spent_painting": 0,
+        "days_spent_packing": 0
+      }
+    },
+    {
+      "id": "CUR-004",
+      "clientName": "Norris Ltd",
+      "specs": "Custom bronze relief panel (x7)",
+      "customizationNotes": "",
+      "targetDeliveryDate": "2026-07-18T15:49:28.693Z",
+      "currentStage": "CASTING",
+      "currentStatus": "in-progress",
+      "priority": "normal",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_signed.pdf",
+            "uploadedAt": "2026-06-30T15:49:28.693Z"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Customer_Signed_Contract_signed.pdf",
+            "fileUrl": "/uploads/Customer_Signed_Contract_signed.pdf",
+            "uploadedAt": "2026-06-30T15:49:28.693Z"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_Reference_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_Reference_signed.pdf",
+            "uploadedAt": "2026-06-30T15:49:28.693Z"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "3D_CAD_Model_Design_signed.pdf",
+            "fileUrl": "/uploads/3D_CAD_Model_Design_signed.pdf",
+            "uploadedAt": "2026-06-30T15:49:28.693Z"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Technical_Blueprint_Blueprint_signed.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Blueprint_signed.pdf",
+            "uploadedAt": "2026-06-30T15:49:28.693Z"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Material_Specs_Approval_Sheet_signed.pdf",
+            "fileUrl": "/uploads/Material_Specs_Approval_Sheet_signed.pdf",
+            "uploadedAt": "2026-06-30T15:49:28.693Z"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Technical_Blueprint_Reference_signed.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Reference_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Mold_Integrity_Report_signed.pdf",
+            "fileUrl": "/uploads/Mold_Integrity_Report_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pattern_Release_Verification_signed.pdf",
+            "fileUrl": "/uploads/Pattern_Release_Verification_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-06-30T15:49:28.693Z",
+          "workCompletedAt": "2026-06-30T15:49:28.693Z",
+          "headCheckedAt": "2026-06-30T15:49:28.693Z",
+          "managerApprovedAt": "2026-06-30T15:49:28.693Z"
+        },
+        "PDDAF": {
+          "enteredAt": "2026-06-30T15:49:28.693Z",
+          "workCompletedAt": "2026-07-04T15:49:28.693Z",
+          "headCheckedAt": "2026-07-04T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-04T15:49:28.693Z"
+        },
+        "MOLDING": {
+          "enteredAt": "2026-07-04T15:49:28.693Z",
+          "workCompletedAt": "2026-07-05T15:49:28.693Z",
+          "headCheckedAt": "2026-07-05T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-05T15:49:28.693Z"
+        },
+        "CASTING": {
+          "enteredAt": "2026-07-05T15:49:28.693Z",
+          "workStartedAt": "2026-07-05T15:49:28.693Z"
+        },
+        "PRODUCTION": {},
+        "PAINTING": {},
+        "PACKING": {}
+      },
+      "createdAt": "2026-06-30T15:49:28.693Z",
+      "updatedAt": "2026-07-05T15:49:28.693Z",
+      "productType": "custom",
+      "deliveryRegion": "mindanao",
+      "quantity": 7,
+      "promisedDays": 19,
+      "modelSnapshot": {
+        "order_id": "CUR-004",
+        "current_step": "casting",
+        "current_step_idx": 3,
+        "days_in_current_step": 2.0645705337689333,
+        "days_left_until_deadline": 10.189529236967592,
+        "quantity": 7,
+        "promised_days": 19,
+        "snapshot_dow": 6,
+        "product_type": "custom",
+        "delivery_region": "mindanao",
+        "days_spent_sales": 1.091947161334062,
+        "days_spent_pddaf": 3.802954193141216,
+        "days_spent_molding": 1.850998874779867,
+        "days_spent_casting": 2.0645705337689333,
+        "days_spent_production": 0,
+        "days_spent_painting": 0,
+        "days_spent_packing": 0
+      }
+    },
+    {
+      "id": "CUR-006",
+      "clientName": "Middleton-Decker",
+      "specs": "Zinc-alloy brackets (x26)",
+      "customizationNotes": "",
+      "targetDeliveryDate": "2026-07-15T15:49:28.693Z",
+      "currentStage": "PRODUCTION",
+      "currentStatus": "in-progress",
+      "priority": "normal",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_signed.pdf",
+            "uploadedAt": "2026-06-30T15:49:28.693Z"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Customer_Signed_Contract_signed.pdf",
+            "fileUrl": "/uploads/Customer_Signed_Contract_signed.pdf",
+            "uploadedAt": "2026-06-30T15:49:28.693Z"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_Reference_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_Reference_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "3D_CAD_Model_Design_signed.pdf",
+            "fileUrl": "/uploads/3D_CAD_Model_Design_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Technical_Blueprint_Blueprint_signed.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Blueprint_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Material_Specs_Approval_Sheet_signed.pdf",
+            "fileUrl": "/uploads/Material_Specs_Approval_Sheet_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Technical_Blueprint_Reference_signed.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Reference_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Mold_Integrity_Report_signed.pdf",
+            "fileUrl": "/uploads/Mold_Integrity_Report_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pattern_Release_Verification_signed.pdf",
+            "fileUrl": "/uploads/Pattern_Release_Verification_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Mold_Integrity_Report_Reference_signed.pdf",
+            "fileUrl": "/uploads/Mold_Integrity_Report_Reference_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pouring_Logs_and_Temperature_Sheet_signed.pdf",
+            "fileUrl": "/uploads/Pouring_Logs_and_Temperature_Sheet_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Spectrochemical_Metal_Analysis_signed.pdf",
+            "fileUrl": "/uploads/Spectrochemical_Metal_Analysis_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-06-30T15:49:28.693Z",
+          "workCompletedAt": "2026-07-02T15:49:28.693Z",
+          "headCheckedAt": "2026-07-02T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-02T15:49:28.693Z"
+        },
+        "PDDAF": {
+          "enteredAt": "2026-07-02T15:49:28.693Z",
+          "workCompletedAt": "2026-07-04T15:49:28.693Z",
+          "headCheckedAt": "2026-07-04T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-04T15:49:28.693Z"
+        },
+        "MOLDING": {
+          "enteredAt": "2026-07-04T15:49:28.693Z",
+          "workCompletedAt": "2026-07-04T15:49:28.693Z",
+          "headCheckedAt": "2026-07-04T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-04T15:49:28.693Z"
+        },
+        "CASTING": {
+          "enteredAt": "2026-07-04T15:49:28.693Z",
+          "workCompletedAt": "2026-07-06T15:49:28.693Z",
+          "headCheckedAt": "2026-07-06T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-06T15:49:28.693Z"
+        },
+        "PRODUCTION": {
+          "enteredAt": "2026-07-06T15:49:28.693Z",
+          "workStartedAt": "2026-07-06T15:49:28.693Z"
+        },
+        "PAINTING": {},
+        "PACKING": {}
+      },
+      "createdAt": "2026-06-30T15:49:28.693Z",
+      "updatedAt": "2026-07-06T15:49:28.693Z",
+      "productType": "standard",
+      "deliveryRegion": "visayas",
+      "quantity": 26,
+      "promisedDays": 15,
+      "modelSnapshot": {
+        "order_id": "CUR-006",
+        "current_step": "production",
+        "current_step_idx": 4,
+        "days_in_current_step": 1.8955867715439103,
+        "days_left_until_deadline": 7.926499022245371,
+        "quantity": 26,
+        "promised_days": 15,
+        "snapshot_dow": 4,
+        "product_type": "standard",
+        "delivery_region": "visayas",
+        "days_spent_sales": 1.9670338845874944,
+        "days_spent_pddaf": 1.1504821308741624,
+        "days_spent_molding": 0.1,
+        "days_spent_casting": 1.9603981907429155,
+        "days_spent_production": 1.8955867715439103,
+        "days_spent_painting": 0,
+        "days_spent_packing": 0
+      }
+    },
+    {
+      "id": "CUR-025",
+      "clientName": "Hernandez, Lewis and Jenkins",
+      "specs": "Aluminium name plates (x8)",
+      "customizationNotes": "",
+      "targetDeliveryDate": "2026-07-21T15:49:28.693Z",
+      "currentStage": "PDDAF",
+      "currentStatus": "in-progress",
+      "priority": "normal",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_signed.pdf",
+            "uploadedAt": "2026-07-06T15:49:28.693Z"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Customer_Signed_Contract_signed.pdf",
+            "fileUrl": "/uploads/Customer_Signed_Contract_signed.pdf",
+            "uploadedAt": "2026-07-06T15:49:28.693Z"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-07-06T15:49:28.693Z",
+          "workCompletedAt": "2026-07-07T15:49:28.693Z",
+          "headCheckedAt": "2026-07-07T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-07T15:49:28.693Z"
+        },
+        "PDDAF": {
+          "enteredAt": "2026-07-07T15:49:28.693Z",
+          "workStartedAt": "2026-07-07T15:49:28.693Z"
+        },
+        "MOLDING": {},
+        "CASTING": {},
+        "PRODUCTION": {},
+        "PAINTING": {},
+        "PACKING": {}
+      },
+      "createdAt": "2026-07-06T15:49:28.693Z",
+      "updatedAt": "2026-07-07T15:49:28.693Z",
+      "productType": "standard",
+      "deliveryRegion": "visayas",
+      "quantity": 8,
+      "promisedDays": 15,
+      "modelSnapshot": {
+        "order_id": "CUR-025",
+        "current_step": "pddaf",
+        "current_step_idx": 1,
+        "days_in_current_step": 0.9979378653656428,
+        "days_left_until_deadline": 13.406636995324074,
+        "quantity": 8,
+        "promised_days": 15,
+        "snapshot_dow": 5,
+        "product_type": "standard",
+        "delivery_region": "visayas",
+        "days_spent_sales": 0.595425139304671,
+        "days_spent_pddaf": 0.9979378653656428,
+        "days_spent_molding": 0,
+        "days_spent_casting": 0,
+        "days_spent_production": 0,
+        "days_spent_painting": 0,
+        "days_spent_packing": 0
+      }
+    },
+    {
+      "id": "CUR-014",
+      "clientName": "Townsend Ltd",
+      "specs": "Made-to-order memorial plaque (x5)",
+      "customizationNotes": "",
+      "targetDeliveryDate": "2026-07-26T15:49:28.693Z",
+      "currentStage": "SALES",
+      "currentStatus": "in-progress",
+      "priority": "normal",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": false,
+            "direction": "IN"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-07-07T15:49:28.693Z",
+          "workStartedAt": "2026-07-07T15:49:28.693Z"
+        },
+        "PDDAF": {},
+        "MOLDING": {},
+        "CASTING": {},
+        "PRODUCTION": {},
+        "PAINTING": {},
+        "PACKING": {}
+      },
+      "createdAt": "2026-07-07T15:49:28.693Z",
+      "updatedAt": "2026-07-07T15:49:28.693Z",
+      "productType": "custom",
+      "deliveryRegion": "mindanao",
+      "quantity": 5,
+      "promisedDays": 19,
+      "modelSnapshot": {
+        "order_id": "CUR-014",
+        "current_step": "sales",
+        "current_step_idx": 0,
+        "days_in_current_step": 0.8201411374676677,
+        "days_left_until_deadline": 18.179858862523147,
+        "quantity": 5,
+        "promised_days": 19,
+        "snapshot_dow": 6,
+        "product_type": "custom",
+        "delivery_region": "mindanao",
+        "days_spent_sales": 0.8201411374676677,
+        "days_spent_pddaf": 0,
+        "days_spent_molding": 0,
+        "days_spent_casting": 0,
+        "days_spent_production": 0,
+        "days_spent_painting": 0,
+        "days_spent_packing": 0
+      }
+    },
+    {
+      "id": "CUR-001",
+      "clientName": "Owens-Swanson",
+      "specs": "Cast iron fixtures (x72)",
+      "customizationNotes": "",
+      "targetDeliveryDate": "2026-07-14T15:49:28.693Z",
+      "currentStage": "PRODUCTION",
+      "currentStatus": "in-progress",
+      "priority": "rush",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Customer_Signed_Contract_signed.pdf",
+            "fileUrl": "/uploads/Customer_Signed_Contract_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_Reference_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_Reference_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "3D_CAD_Model_Design_signed.pdf",
+            "fileUrl": "/uploads/3D_CAD_Model_Design_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Technical_Blueprint_Blueprint_signed.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Blueprint_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Material_Specs_Approval_Sheet_signed.pdf",
+            "fileUrl": "/uploads/Material_Specs_Approval_Sheet_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Technical_Blueprint_Reference_signed.pdf",
+            "fileUrl": "/uploads/Technical_Blueprint_Reference_signed.pdf",
+            "uploadedAt": "2026-07-05T15:49:28.693Z"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Mold_Integrity_Report_signed.pdf",
+            "fileUrl": "/uploads/Mold_Integrity_Report_signed.pdf",
+            "uploadedAt": "2026-07-05T15:49:28.693Z"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pattern_Release_Verification_signed.pdf",
+            "fileUrl": "/uploads/Pattern_Release_Verification_signed.pdf",
+            "uploadedAt": "2026-07-05T15:49:28.693Z"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Mold_Integrity_Report_Reference_signed.pdf",
+            "fileUrl": "/uploads/Mold_Integrity_Report_Reference_signed.pdf",
+            "uploadedAt": "2026-07-06T15:49:28.693Z"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Pouring_Logs_and_Temperature_Sheet_signed.pdf",
+            "fileUrl": "/uploads/Pouring_Logs_and_Temperature_Sheet_signed.pdf",
+            "uploadedAt": "2026-07-06T15:49:28.693Z"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": true,
+            "direction": "OUT",
+            "fileName": "Spectrochemical_Metal_Analysis_signed.pdf",
+            "fileUrl": "/uploads/Spectrochemical_Metal_Analysis_signed.pdf",
+            "uploadedAt": "2026-07-06T15:49:28.693Z"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-07-02T15:49:28.693Z",
+          "workCompletedAt": "2026-07-04T15:49:28.693Z",
+          "headCheckedAt": "2026-07-04T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-04T15:49:28.693Z"
+        },
+        "PDDAF": {
+          "enteredAt": "2026-07-04T15:49:28.693Z",
+          "workCompletedAt": "2026-07-05T15:49:28.693Z",
+          "headCheckedAt": "2026-07-05T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-05T15:49:28.693Z"
+        },
+        "MOLDING": {
+          "enteredAt": "2026-07-05T15:49:28.693Z",
+          "workCompletedAt": "2026-07-06T15:49:28.693Z",
+          "headCheckedAt": "2026-07-06T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-06T15:49:28.693Z"
+        },
+        "CASTING": {
+          "enteredAt": "2026-07-06T15:49:28.693Z",
+          "workCompletedAt": "2026-07-07T15:49:28.693Z",
+          "headCheckedAt": "2026-07-07T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-07T15:49:28.693Z"
+        },
+        "PRODUCTION": {
+          "enteredAt": "2026-07-07T15:49:28.693Z",
+          "workStartedAt": "2026-07-07T15:49:28.693Z"
+        },
+        "PAINTING": {},
+        "PACKING": {}
+      },
+      "createdAt": "2026-07-02T15:49:28.693Z",
+      "updatedAt": "2026-07-07T15:49:28.693Z",
+      "productType": "standard",
+      "deliveryRegion": "luzon",
+      "quantity": 72,
+      "promisedDays": 12,
+      "modelSnapshot": {
+        "order_id": "CUR-001",
+        "current_step": "production",
+        "current_step_idx": 4,
+        "days_in_current_step": 0.3776446593631671,
+        "days_left_until_deadline": 6.9597008385763885,
+        "quantity": 72,
+        "promised_days": 12,
+        "snapshot_dow": 6,
+        "product_type": "standard",
+        "delivery_region": "luzon",
+        "days_spent_sales": 1.378358871443788,
+        "days_spent_pddaf": 0.7614366197606736,
+        "days_spent_molding": 0.9203919987082168,
+        "days_spent_casting": 1.60246701213803,
+        "days_spent_production": 0.3776446593631671,
+        "days_spent_painting": 0,
+        "days_spent_packing": 0
+      }
+    },
+    {
+      "id": "CUR-007",
+      "clientName": "Farmer Group",
+      "specs": "Galvanised mounting kits (x32)",
+      "customizationNotes": "",
+      "targetDeliveryDate": "2026-07-19T15:49:28.693Z",
+      "currentStage": "SALES",
+      "currentStatus": "in-progress",
+      "priority": "high",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": false,
+            "direction": "IN"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-07-07T15:49:28.693Z",
+          "workStartedAt": "2026-07-07T15:49:28.693Z"
+        },
+        "PDDAF": {},
+        "MOLDING": {},
+        "CASTING": {},
+        "PRODUCTION": {},
+        "PAINTING": {},
+        "PACKING": {}
+      },
+      "createdAt": "2026-07-07T15:49:28.693Z",
+      "updatedAt": "2026-07-07T15:49:28.693Z",
+      "productType": "standard",
+      "deliveryRegion": "visayas",
+      "quantity": 32,
+      "promisedDays": 12,
+      "modelSnapshot": {
+        "order_id": "CUR-007",
+        "current_step": "sales",
+        "current_step_idx": 0,
+        "days_in_current_step": 0.2752053595882936,
+        "days_left_until_deadline": 11.724794640405094,
+        "quantity": 32,
+        "promised_days": 12,
+        "snapshot_dow": 2,
+        "product_type": "standard",
+        "delivery_region": "visayas",
+        "days_spent_sales": 0.2752053595882936,
+        "days_spent_pddaf": 0,
+        "days_spent_molding": 0,
+        "days_spent_casting": 0,
+        "days_spent_production": 0,
+        "days_spent_painting": 0,
+        "days_spent_packing": 0
+      }
+    },
+    {
+      "id": "CUR-009",
+      "clientName": "Reed-Harris",
+      "specs": "Custom bronze relief panel (x16)",
+      "customizationNotes": "",
+      "targetDeliveryDate": "2026-07-23T15:49:28.693Z",
+      "currentStage": "PDDAF",
+      "currentStatus": "in-progress",
+      "priority": "high",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Customer_Signed_Contract_signed.pdf",
+            "fileUrl": "/uploads/Customer_Signed_Contract_signed.pdf",
+            "uploadedAt": "2026-07-04T15:49:28.693Z"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-07-04T15:49:28.693Z",
+          "workCompletedAt": "2026-07-05T15:49:28.693Z",
+          "headCheckedAt": "2026-07-05T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-05T15:49:28.693Z"
+        },
+        "PDDAF": {
+          "enteredAt": "2026-07-05T15:49:28.693Z",
+          "workStartedAt": "2026-07-05T15:49:28.693Z"
+        },
+        "MOLDING": {},
+        "CASTING": {},
+        "PRODUCTION": {},
+        "PAINTING": {},
+        "PACKING": {}
+      },
+      "createdAt": "2026-07-04T15:49:28.693Z",
+      "updatedAt": "2026-07-05T15:49:28.693Z",
+      "productType": "custom",
+      "deliveryRegion": "luzon",
+      "quantity": 16,
+      "promisedDays": 19,
+      "modelSnapshot": {
+        "order_id": "CUR-009",
+        "current_step": "pddaf",
+        "current_step_idx": 1,
+        "days_in_current_step": 2.33782999025512,
+        "days_left_until_deadline": 15.118259922500002,
+        "quantity": 16,
+        "promised_days": 19,
+        "snapshot_dow": 4,
+        "product_type": "custom",
+        "delivery_region": "luzon",
+        "days_spent_sales": 1.5439100872433795,
+        "days_spent_pddaf": 2.33782999025512,
+        "days_spent_molding": 0,
+        "days_spent_casting": 0,
+        "days_spent_production": 0,
+        "days_spent_painting": 0,
+        "days_spent_packing": 0
+      }
+    },
+    {
+      "id": "CUR-024",
+      "clientName": "Perry-Bradley",
+      "specs": "Zinc-alloy brackets (x41)",
+      "customizationNotes": "",
+      "targetDeliveryDate": "2026-07-13T15:49:28.693Z",
+      "currentStage": "PDDAF",
+      "currentStatus": "in-progress",
+      "priority": "high",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_signed.pdf",
+            "uploadedAt": "2026-07-03T15:49:28.693Z"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Customer_Signed_Contract_signed.pdf",
+            "fileUrl": "/uploads/Customer_Signed_Contract_signed.pdf",
+            "uploadedAt": "2026-07-03T15:49:28.693Z"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-07-03T15:49:28.693Z",
+          "workCompletedAt": "2026-07-05T15:49:28.693Z",
+          "headCheckedAt": "2026-07-05T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-05T15:49:28.693Z"
+        },
+        "PDDAF": {
+          "enteredAt": "2026-07-05T15:49:28.693Z",
+          "workStartedAt": "2026-07-05T15:49:28.693Z"
+        },
+        "MOLDING": {},
+        "CASTING": {},
+        "PRODUCTION": {},
+        "PAINTING": {},
+        "PACKING": {}
+      },
+      "createdAt": "2026-07-03T15:49:28.693Z",
+      "updatedAt": "2026-07-05T15:49:28.693Z",
+      "productType": "standard",
+      "deliveryRegion": "mindanao",
+      "quantity": 41,
+      "promisedDays": 10,
+      "modelSnapshot": {
+        "order_id": "CUR-024",
+        "current_step": "pddaf",
+        "current_step_idx": 1,
+        "days_in_current_step": 2.3983675834746494,
+        "days_left_until_deadline": 5.218498892638889,
+        "quantity": 41,
+        "promised_days": 10,
+        "snapshot_dow": 4,
+        "product_type": "standard",
+        "delivery_region": "mindanao",
+        "days_spent_sales": 2.383133523884644,
+        "days_spent_pddaf": 2.3983675834746494,
+        "days_spent_molding": 0,
+        "days_spent_casting": 0,
+        "days_spent_production": 0,
+        "days_spent_painting": 0,
+        "days_spent_packing": 0
+      }
+    },
+    {
+      "id": "CUR-005",
+      "clientName": "Perez-Williams",
+      "specs": "Aluminium name plates (x10)",
+      "customizationNotes": "",
+      "targetDeliveryDate": "2026-07-14T15:49:28.693Z",
+      "currentStage": "PDDAF",
+      "currentStatus": "in-progress",
+      "priority": "rush",
+      "customizationRequests": [],
+      "documents": {
+        "SALES": [
+          {
+            "name": "Sales Order Form",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Sales_Order_Form_signed.pdf",
+            "fileUrl": "/uploads/Sales_Order_Form_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          },
+          {
+            "name": "Customer Signed Contract",
+            "required": true,
+            "uploaded": true,
+            "direction": "IN",
+            "fileName": "Customer_Signed_Contract_signed.pdf",
+            "fileUrl": "/uploads/Customer_Signed_Contract_signed.pdf",
+            "uploadedAt": "2026-07-02T15:49:28.693Z"
+          }
+        ],
+        "PDDAF": [
+          {
+            "name": "Sales Order Form Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "3D CAD Model Design",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Technical Blueprint Blueprint",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Material Specs Approval Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "MOLDING": [
+          {
+            "name": "Technical Blueprint Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Mold Integrity Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pattern Release Verification",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "CASTING": [
+          {
+            "name": "Mold Integrity Report Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Pouring Logs and Temperature Sheet",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Spectrochemical Metal Analysis",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PRODUCTION": [
+          {
+            "name": "Pouring Logs Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "BOM Assembly Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Subcomponent Quality Certificate",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PAINTING": [
+          {
+            "name": "BOM Assembly Checklist Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Coating Dry Film Thickness Check",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Color Match Panel Approval",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ],
+        "PACKING": [
+          {
+            "name": "Coating Thickness Reference",
+            "required": false,
+            "uploaded": false,
+            "direction": "IN"
+          },
+          {
+            "name": "Final Dimensional Inspection Report",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          },
+          {
+            "name": "Pre-Shipment Packing QA Checklist",
+            "required": true,
+            "uploaded": false,
+            "direction": "OUT"
+          }
+        ]
+      },
+      "stageTimestamps": {
+        "SALES": {
+          "enteredAt": "2026-07-02T15:49:28.693Z",
+          "workCompletedAt": "2026-07-02T15:49:28.693Z",
+          "headCheckedAt": "2026-07-02T15:49:28.693Z",
+          "managerApprovedAt": "2026-07-02T15:49:28.693Z"
+        },
+        "PDDAF": {
+          "enteredAt": "2026-07-02T15:49:28.693Z",
+          "workStartedAt": "2026-07-02T15:49:28.693Z"
+        },
+        "MOLDING": {},
+        "CASTING": {},
+        "PRODUCTION": {},
+        "PAINTING": {},
+        "PACKING": {}
+      },
+      "createdAt": "2026-07-02T15:49:28.693Z",
+      "updatedAt": "2026-07-02T15:49:28.693Z",
+      "productType": "standard",
+      "deliveryRegion": "luzon",
+      "quantity": 10,
+      "promisedDays": 12,
+      "modelSnapshot": {
+        "order_id": "CUR-005",
+        "current_step": "pddaf",
+        "current_step_idx": 1,
+        "days_in_current_step": 5.744077685969485,
+        "days_left_until_deadline": 6.051826238877315,
+        "quantity": 10,
+        "promised_days": 12,
+        "snapshot_dow": 0,
+        "product_type": "standard",
+        "delivery_region": "luzon",
+        "days_spent_sales": 0.2040960751441742,
+        "days_spent_pddaf": 5.744077685969485,
+        "days_spent_molding": 0,
+        "days_spent_casting": 0,
+        "days_spent_production": 0,
+        "days_spent_painting": 0,
+        "days_spent_packing": 0
+      }
     }
   ],
   "historyLogs": [
+    {
+      "id": "log-CUR-002",
+      "productId": "CUR-002",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_agent1",
+      "timestamp": "2026-07-01T15:49:28.693Z",
+      "details": "Registered custom order for White-Lane."
+    },
+    {
+      "id": "log-CUR-029",
+      "productId": "CUR-029",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_agent1",
+      "timestamp": "2026-06-23T15:49:28.693Z",
+      "details": "Registered custom order for Clay Group."
+    },
+    {
+      "id": "log-CUR-011",
+      "productId": "CUR-011",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_agent1",
+      "timestamp": "2026-07-06T15:49:28.693Z",
+      "details": "Registered custom order for Blake, Patel and Fields."
+    },
+    {
+      "id": "log-CUR-012",
+      "productId": "CUR-012",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_agent1",
+      "timestamp": "2026-07-07T15:49:28.693Z",
+      "details": "Registered standard order for Jimenez, Perry and Luna."
+    },
+    {
+      "id": "log-CUR-008",
+      "productId": "CUR-008",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_agent1",
+      "timestamp": "2026-06-25T15:49:28.693Z",
+      "details": "Registered custom order for Collins Ltd."
+    },
+    {
+      "id": "log-CUR-023",
+      "productId": "CUR-023",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_agent1",
+      "timestamp": "2026-06-30T15:49:28.693Z",
+      "details": "Registered custom order for Stone-Simon."
+    },
+    {
+      "id": "log-CUR-004",
+      "productId": "CUR-004",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_agent1",
+      "timestamp": "2026-06-30T15:49:28.693Z",
+      "details": "Registered custom order for Norris Ltd."
+    },
+    {
+      "id": "log-CUR-006",
+      "productId": "CUR-006",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_agent1",
+      "timestamp": "2026-06-30T15:49:28.693Z",
+      "details": "Registered standard order for Middleton-Decker."
+    },
+    {
+      "id": "log-CUR-025",
+      "productId": "CUR-025",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_agent1",
+      "timestamp": "2026-07-06T15:49:28.693Z",
+      "details": "Registered standard order for Hernandez, Lewis and Jenkins."
+    },
+    {
+      "id": "log-CUR-014",
+      "productId": "CUR-014",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_agent1",
+      "timestamp": "2026-07-07T15:49:28.693Z",
+      "details": "Registered custom order for Townsend Ltd."
+    },
+    {
+      "id": "log-CUR-001",
+      "productId": "CUR-001",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_agent1",
+      "timestamp": "2026-07-02T15:49:28.693Z",
+      "details": "Registered standard order for Owens-Swanson."
+    },
+    {
+      "id": "log-CUR-007",
+      "productId": "CUR-007",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_agent1",
+      "timestamp": "2026-07-07T15:49:28.693Z",
+      "details": "Registered standard order for Farmer Group."
+    },
+    {
+      "id": "log-CUR-009",
+      "productId": "CUR-009",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_agent1",
+      "timestamp": "2026-07-04T15:49:28.693Z",
+      "details": "Registered custom order for Reed-Harris."
+    },
+    {
+      "id": "log-CUR-024",
+      "productId": "CUR-024",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_agent1",
+      "timestamp": "2026-07-03T15:49:28.693Z",
+      "details": "Registered standard order for Perry-Bradley."
+    },
+    {
+      "id": "log-CUR-005",
+      "productId": "CUR-005",
+      "action": "REGISTER",
+      "stage": "SALES",
+      "performedByRole": "Sales",
+      "performedByUserName": "sales_agent1",
+      "timestamp": "2026-07-02T15:49:28.693Z",
+      "details": "Registered standard order for Perez-Williams."
+    },
     {
       "id": "log-101",
       "productId": "prod-001",
@@ -1135,7 +4582,7 @@
       "stage": "SALES",
       "performedByRole": "Sales",
       "performedByUserName": "sales_rep1",
-      "timestamp": "2026-06-28T09:50:08.876Z",
+      "timestamp": "2026-06-28T15:49:28.693Z",
       "details": "Registered order for Alpha Aerospace."
     },
     {
@@ -1145,7 +4592,7 @@
       "stage": "SALES",
       "performedByRole": "Department Head",
       "performedByUserName": "sales_head",
-      "timestamp": "2026-06-29T09:50:08.876Z",
+      "timestamp": "2026-06-29T15:49:28.693Z",
       "details": "Submitted files for Manager approval."
     },
     {
@@ -1155,7 +4602,7 @@
       "stage": "SALES",
       "performedByRole": "Manufacturing Manager",
       "performedByUserName": "chief_manager",
-      "timestamp": "2026-06-30T09:50:08.876Z",
+      "timestamp": "2026-06-30T15:49:28.693Z",
       "details": "Approved order entry. Advanced to PDDAF stage."
     },
     {
@@ -1165,7 +4612,7 @@
       "stage": "PDDAF",
       "performedByRole": "Manufacturing Manager",
       "performedByUserName": "chief_manager",
-      "timestamp": "2026-07-02T09:50:08.876Z",
+      "timestamp": "2026-07-02T15:49:28.693Z",
       "details": "Approved designs. Advanced to MOLDING."
     },
     {
@@ -1175,7 +4622,7 @@
       "stage": "MOLDING",
       "performedByRole": "Manufacturing Manager",
       "performedByUserName": "chief_manager",
-      "timestamp": "2026-07-04T09:50:08.876Z",
+      "timestamp": "2026-07-04T15:49:28.693Z",
       "details": "Approved molds. Advanced to CASTING."
     },
     {
@@ -1185,7 +4632,7 @@
       "stage": "CASTING",
       "performedByRole": "Manufacturing Manager",
       "performedByUserName": "chief_manager",
-      "timestamp": "2026-07-07T09:50:08.876Z",
+      "timestamp": "2026-07-07T15:49:28.693Z",
       "details": "Approved castings. Advanced to PRODUCTION."
     },
     {
@@ -1195,7 +4642,7 @@
       "stage": "PRODUCTION",
       "performedByRole": "Department Staff",
       "performedByUserName": "production_staff",
-      "timestamp": "2026-07-07T09:50:08.876Z",
+      "timestamp": "2026-07-07T15:49:28.693Z",
       "details": "Began assembly work on the shop floor."
     },
     {
@@ -1205,7 +4652,7 @@
       "stage": "SALES",
       "performedByRole": "Sales",
       "performedByUserName": "sales_rep2",
-      "timestamp": "2026-06-26T09:50:08.876Z",
+      "timestamp": "2026-06-26T15:49:28.693Z",
       "details": "Registered order for Beta BioMedical."
     },
     {
@@ -1215,7 +4662,7 @@
       "stage": "SALES",
       "performedByRole": "Manufacturing Manager",
       "performedByUserName": "chief_manager",
-      "timestamp": "2026-06-28T09:50:08.876Z",
+      "timestamp": "2026-06-28T15:49:28.693Z",
       "details": "Approved order entry."
     },
     {
@@ -1225,7 +4672,7 @@
       "stage": "PDDAF",
       "performedByRole": "Manufacturing Manager",
       "performedByUserName": "chief_manager",
-      "timestamp": "2026-07-02T09:50:08.876Z",
+      "timestamp": "2026-07-02T15:49:28.693Z",
       "details": "Approved design blueprints. Advanced to MOLDING."
     },
     {
@@ -1235,7 +4682,7 @@
       "stage": "SALES",
       "performedByRole": "Sales",
       "performedByUserName": "sales_rep1",
-      "timestamp": "2026-06-23T09:50:08.876Z",
+      "timestamp": "2026-06-23T15:49:28.693Z",
       "details": "Registered rush order for Gamma Gaskets."
     },
     {
@@ -1245,7 +4692,7 @@
       "stage": "PRODUCTION",
       "performedByRole": "Manufacturing Manager",
       "performedByUserName": "chief_manager",
-      "timestamp": "2026-07-06T09:50:08.876Z",
+      "timestamp": "2026-07-06T15:49:28.693Z",
       "details": "Approved production work. Advanced to PAINTING."
     },
     {
@@ -1255,7 +4702,7 @@
       "stage": "PAINTING",
       "performedByRole": "Department Staff",
       "performedByUserName": "painting_staff",
-      "timestamp": "2026-07-06T09:50:08.876Z",
+      "timestamp": "2026-07-06T15:49:28.693Z",
       "details": "Began red sealant coating spraying."
     },
     {
@@ -1265,7 +4712,7 @@
       "stage": "PAINTING",
       "performedByRole": "Department Staff",
       "performedByUserName": "painting_staff",
-      "timestamp": "2026-07-07T09:50:08.876Z",
+      "timestamp": "2026-07-07T15:49:28.693Z",
       "details": "Spraying complete, documents uploaded."
     },
     {
@@ -1275,7 +4722,7 @@
       "stage": "PAINTING",
       "performedByRole": "Department Head",
       "performedByUserName": "painting_head",
-      "timestamp": "2026-07-07T09:50:08.876Z",
+      "timestamp": "2026-07-07T15:49:28.693Z",
       "details": "Verified checklists and submitted to Manager."
     },
     {
@@ -1285,7 +4732,7 @@
       "stage": "SALES",
       "performedByRole": "Sales",
       "performedByUserName": "sales_rep1",
-      "timestamp": "2026-07-05T09:50:08.876Z",
+      "timestamp": "2026-07-05T15:49:28.693Z",
       "details": "Registered heavy assembly order for Delta Dredging."
     },
     {
@@ -1295,7 +4742,7 @@
       "stage": "SALES",
       "performedByRole": "Manufacturing Manager",
       "performedByUserName": "chief_manager",
-      "timestamp": "2026-07-06T09:50:08.876Z",
+      "timestamp": "2026-07-06T15:49:28.693Z",
       "details": "Approved and advanced to PDDAF."
     },
     {
@@ -1305,7 +4752,7 @@
       "stage": "SALES",
       "performedByRole": "Sales",
       "performedByUserName": "sales_rep2",
-      "timestamp": "2026-06-26T09:50:08.876Z",
+      "timestamp": "2026-06-26T15:49:28.693Z",
       "details": "Registered order for Epsilon Energy."
     },
     {
@@ -1315,7 +4762,7 @@
       "stage": "PACKING",
       "performedByRole": "Manufacturing Manager",
       "performedByUserName": "chief_manager",
-      "timestamp": "2026-07-06T09:50:08.876Z",
+      "timestamp": "2026-07-06T15:49:28.693Z",
       "details": "Final packing approved. Shipped and delivered to Epsilon."
     }
   ],
@@ -1327,7 +4774,7 @@
       "type": "stuck",
       "message": "Product has been stuck in stage MOLDING for 144.0 hours (Threshold: 48h). Status is currently 'queued'.",
       "stage": "MOLDING",
-      "detectedAt": "2026-07-08T09:50:08.876Z",
+      "detectedAt": "2026-07-08T15:49:28.693Z",
       "resolved": false
     },
     {
@@ -1337,7 +4784,7 @@
       "type": "stuck",
       "message": "Product has been stuck in stage PAINTING for 48.0 hours (Threshold: 48h). Status is currently 'pending_head_review'.",
       "stage": "PAINTING",
-      "detectedAt": "2026-07-08T09:50:08.876Z",
+      "detectedAt": "2026-07-08T15:49:28.693Z",
       "resolved": false
     },
     {
@@ -1347,7 +4794,7 @@
       "type": "overdue",
       "message": "Product has breached target delivery date (7/6/2026). Current stage: PAINTING.",
       "stage": "PAINTING",
-      "detectedAt": "2026-07-08T09:50:08.876Z",
+      "detectedAt": "2026-07-08T15:49:28.693Z",
       "resolved": false
     },
     {
@@ -1357,7 +4804,7 @@
       "type": "stuck",
       "message": "Product has been stuck in stage PDDAF for 48.0 hours (Threshold: 48h). Status is currently 'queued'.",
       "stage": "PDDAF",
-      "detectedAt": "2026-07-08T09:50:08.876Z",
+      "detectedAt": "2026-07-08T15:49:28.693Z",
       "resolved": false
     },
     {
@@ -1367,7 +4814,67 @@
       "type": "at_risk",
       "message": "At Risk of Delay: 6 remaining stages but only 1.0 days until target delivery (7/9/2026).",
       "stage": "PDDAF",
-      "detectedAt": "2026-07-08T09:50:08.876Z",
+      "detectedAt": "2026-07-08T15:49:28.693Z",
+      "resolved": false
+    },
+    {
+      "id": "alert-stuck-CUR-023",
+      "productId": "CUR-023",
+      "productName": "Stone-Simon (One-off award statuette (x15)...)",
+      "type": "stuck",
+      "message": "Product has been stuck in stage CASTING for 48.0 hours (Threshold: 48h). Status is currently 'in-progress'.",
+      "stage": "CASTING",
+      "detectedAt": "2026-07-08T15:49:28.693Z",
+      "resolved": false
+    },
+    {
+      "id": "alert-stuck-CUR-004",
+      "productId": "CUR-004",
+      "productName": "Norris Ltd (Custom bronze relief panel (x7...)",
+      "type": "stuck",
+      "message": "Product has been stuck in stage CASTING for 72.0 hours (Threshold: 48h). Status is currently 'in-progress'.",
+      "stage": "CASTING",
+      "detectedAt": "2026-07-08T15:49:28.693Z",
+      "resolved": false
+    },
+    {
+      "id": "alert-stuck-CUR-006",
+      "productId": "CUR-006",
+      "productName": "Middleton-Decker (Zinc-alloy brackets (x26)...)",
+      "type": "stuck",
+      "message": "Product has been stuck in stage PRODUCTION for 48.0 hours (Threshold: 48h). Status is currently 'in-progress'.",
+      "stage": "PRODUCTION",
+      "detectedAt": "2026-07-08T15:49:28.693Z",
+      "resolved": false
+    },
+    {
+      "id": "alert-stuck-CUR-009",
+      "productId": "CUR-009",
+      "productName": "Reed-Harris (Custom bronze relief panel (x1...)",
+      "type": "stuck",
+      "message": "Product has been stuck in stage PDDAF for 72.0 hours (Threshold: 48h). Status is currently 'in-progress'.",
+      "stage": "PDDAF",
+      "detectedAt": "2026-07-08T15:49:28.693Z",
+      "resolved": false
+    },
+    {
+      "id": "alert-stuck-CUR-024",
+      "productId": "CUR-024",
+      "productName": "Perry-Bradley (Zinc-alloy brackets (x41)...)",
+      "type": "stuck",
+      "message": "Product has been stuck in stage PDDAF for 72.0 hours (Threshold: 48h). Status is currently 'in-progress'.",
+      "stage": "PDDAF",
+      "detectedAt": "2026-07-08T15:49:28.693Z",
+      "resolved": false
+    },
+    {
+      "id": "alert-stuck-CUR-005",
+      "productId": "CUR-005",
+      "productName": "Perez-Williams (Aluminium name plates (x10)...)",
+      "type": "stuck",
+      "message": "Product has been stuck in stage PDDAF for 144.0 hours (Threshold: 48h). Status is currently 'in-progress'.",
+      "stage": "PDDAF",
+      "detectedAt": "2026-07-08T15:49:28.693Z",
       "resolved": false
     }
   ]

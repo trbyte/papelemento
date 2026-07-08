@@ -1,0 +1,689 @@
+[
+  {
+    "id": "CUR-002",
+    "clientName": "White-Lane",
+    "specs": "Custom bronze relief panel (x49)",
+    "priority": "low",
+    "productType": "custom",
+    "deliveryRegion": "luzon",
+    "quantity": 49,
+    "promisedDays": 32,
+    "currentStage": "CASTING",
+    "createdDaysAgo": 6.3778,
+    "daysLeft": 25.6222,
+    "stageOffsets": {
+      "SALES": {
+        "enteredDaysAgo": 6.3778,
+        "completedDaysAgo": 5.7679
+      },
+      "PDDAF": {
+        "enteredDaysAgo": 5.7679,
+        "completedDaysAgo": 3.5662
+      },
+      "MOLDING": {
+        "enteredDaysAgo": 3.5662,
+        "completedDaysAgo": 0.6396
+      },
+      "CASTING": {
+        "enteredDaysAgo": 0.6396
+      }
+    },
+    "modelSnapshot": {
+      "order_id": "CUR-002",
+      "current_step": "casting",
+      "current_step_idx": 3,
+      "days_in_current_step": 0.6396387629842174,
+      "days_left_until_deadline": 25.62216079938657,
+      "quantity": 49,
+      "promised_days": 32,
+      "snapshot_dow": 3,
+      "product_type": "custom",
+      "delivery_region": "luzon",
+      "days_spent_sales": 0.6099200667407222,
+      "days_spent_pddaf": 2.2017058264490554,
+      "days_spent_molding": 2.9265745444336604,
+      "days_spent_casting": 0.6396387629842174,
+      "days_spent_production": 0.0,
+      "days_spent_painting": 0.0,
+      "days_spent_packing": 0.0
+    }
+  },
+  {
+    "id": "CUR-029",
+    "clientName": "Clay Group",
+    "specs": "Bespoke heritage marker (x13)",
+    "priority": "normal",
+    "productType": "custom",
+    "deliveryRegion": "visayas",
+    "quantity": 13,
+    "promisedDays": 22,
+    "currentStage": "PACKING",
+    "createdDaysAgo": 15.4751,
+    "daysLeft": 6.5249,
+    "stageOffsets": {
+      "SALES": {
+        "enteredDaysAgo": 15.4751,
+        "completedDaysAgo": 14.7232
+      },
+      "PDDAF": {
+        "enteredDaysAgo": 14.7232,
+        "completedDaysAgo": 12.1219
+      },
+      "MOLDING": {
+        "enteredDaysAgo": 12.1219,
+        "completedDaysAgo": 9.8115
+      },
+      "CASTING": {
+        "enteredDaysAgo": 9.8115,
+        "completedDaysAgo": 7.1123
+      },
+      "PRODUCTION": {
+        "enteredDaysAgo": 7.1123,
+        "completedDaysAgo": 4.702
+      },
+      "PAINTING": {
+        "enteredDaysAgo": 4.702,
+        "completedDaysAgo": 0.2342
+      },
+      "PACKING": {
+        "enteredDaysAgo": 0.2342
+      }
+    },
+    "modelSnapshot": {
+      "order_id": "CUR-029",
+      "current_step": "packing",
+      "current_step_idx": 6,
+      "days_in_current_step": 0.2342015793115991,
+      "days_left_until_deadline": 6.524887578171296,
+      "quantity": 13,
+      "promised_days": 22,
+      "snapshot_dow": 3,
+      "product_type": "custom",
+      "delivery_region": "visayas",
+      "days_spent_sales": 0.7519075794489811,
+      "days_spent_pddaf": 2.6013278042347414,
+      "days_spent_molding": 2.310335826407974,
+      "days_spent_casting": 2.699207976747409,
+      "days_spent_production": 2.4103571702958995,
+      "days_spent_painting": 4.467774485380852,
+      "days_spent_packing": 0.2342015793115991
+    }
+  },
+  {
+    "id": "CUR-011",
+    "clientName": "Blake, Patel and Fields",
+    "specs": "Custom sculpted emblem (x20)",
+    "priority": "low",
+    "productType": "custom",
+    "deliveryRegion": "mindanao",
+    "quantity": 20,
+    "promisedDays": 27,
+    "currentStage": "PDDAF",
+    "createdDaysAgo": 1.3381,
+    "daysLeft": 25.6619,
+    "stageOffsets": {
+      "SALES": {
+        "enteredDaysAgo": 1.3381,
+        "completedDaysAgo": 0.8401
+      },
+      "PDDAF": {
+        "enteredDaysAgo": 0.8401
+      }
+    },
+    "modelSnapshot": {
+      "order_id": "CUR-011",
+      "current_step": "pddaf",
+      "current_step_idx": 1,
+      "days_in_current_step": 0.8401135160870418,
+      "days_left_until_deadline": 25.661888498275463,
+      "quantity": 20,
+      "promised_days": 27,
+      "snapshot_dow": 4,
+      "product_type": "custom",
+      "delivery_region": "mindanao",
+      "days_spent_sales": 0.4979979856366546,
+      "days_spent_pddaf": 0.8401135160870418,
+      "days_spent_molding": 0.0,
+      "days_spent_casting": 0.0,
+      "days_spent_production": 0.0,
+      "days_spent_painting": 0.0,
+      "days_spent_packing": 0.0
+    }
+  },
+  {
+    "id": "CUR-012",
+    "clientName": "Jimenez, Perry and Luna",
+    "specs": "Standard trophy bases (x26)",
+    "priority": "low",
+    "productType": "standard",
+    "deliveryRegion": "mindanao",
+    "quantity": 26,
+    "promisedDays": 17,
+    "currentStage": "SALES",
+    "createdDaysAgo": 0.9993,
+    "daysLeft": 16.0007,
+    "stageOffsets": {
+      "SALES": {
+        "enteredDaysAgo": 0.9993
+      }
+    },
+    "modelSnapshot": {
+      "order_id": "CUR-012",
+      "current_step": "sales",
+      "current_step_idx": 0,
+      "days_in_current_step": 0.9992892006071455,
+      "days_left_until_deadline": 16.000710799386574,
+      "quantity": 26,
+      "promised_days": 17,
+      "snapshot_dow": 3,
+      "product_type": "standard",
+      "delivery_region": "mindanao",
+      "days_spent_sales": 0.9992892006071455,
+      "days_spent_pddaf": 0.0,
+      "days_spent_molding": 0.0,
+      "days_spent_casting": 0.0,
+      "days_spent_production": 0.0,
+      "days_spent_painting": 0.0,
+      "days_spent_packing": 0.0
+    }
+  },
+  {
+    "id": "CUR-008",
+    "clientName": "Collins Ltd",
+    "specs": "Custom architectural casting (x40)",
+    "priority": "normal",
+    "productType": "custom",
+    "deliveryRegion": "luzon",
+    "quantity": 40,
+    "promisedDays": 23,
+    "currentStage": "PAINTING",
+    "createdDaysAgo": 13.363,
+    "daysLeft": 9.637,
+    "stageOffsets": {
+      "SALES": {
+        "enteredDaysAgo": 13.363,
+        "completedDaysAgo": 11.8136
+      },
+      "PDDAF": {
+        "enteredDaysAgo": 11.8136,
+        "completedDaysAgo": 5.6785
+      },
+      "MOLDING": {
+        "enteredDaysAgo": 5.6785,
+        "completedDaysAgo": 1.9384
+      },
+      "CASTING": {
+        "enteredDaysAgo": 1.9384,
+        "completedDaysAgo": 1.8384
+      },
+      "PRODUCTION": {
+        "enteredDaysAgo": 1.8384,
+        "completedDaysAgo": 0.3184
+      },
+      "PAINTING": {
+        "enteredDaysAgo": 0.3184
+      }
+    },
+    "modelSnapshot": {
+      "order_id": "CUR-008",
+      "current_step": "painting",
+      "current_step_idx": 5,
+      "days_in_current_step": 0.3184096801094729,
+      "days_left_until_deadline": 9.637018812175926,
+      "quantity": 40,
+      "promised_days": 23,
+      "snapshot_dow": 3,
+      "product_type": "custom",
+      "delivery_region": "luzon",
+      "days_spent_sales": 1.5494068836683033,
+      "days_spent_pddaf": 6.135115458664124,
+      "days_spent_molding": 3.740056330778403,
+      "days_spent_casting": 0.1,
+      "days_spent_production": 1.5199928345975455,
+      "days_spent_painting": 0.3184096801094729,
+      "days_spent_packing": 0.0
+    }
+  },
+  {
+    "id": "CUR-023",
+    "clientName": "Stone-Simon",
+    "specs": "One-off award statuette (x15)",
+    "priority": "normal",
+    "productType": "custom",
+    "deliveryRegion": "mindanao",
+    "quantity": 15,
+    "promisedDays": 19,
+    "currentStage": "CASTING",
+    "createdDaysAgo": 7.3259,
+    "daysLeft": 11.6741,
+    "stageOffsets": {
+      "SALES": {
+        "enteredDaysAgo": 7.3259,
+        "completedDaysAgo": 5.3093
+      },
+      "PDDAF": {
+        "enteredDaysAgo": 5.3093,
+        "completedDaysAgo": 3.537
+      },
+      "MOLDING": {
+        "enteredDaysAgo": 3.537,
+        "completedDaysAgo": 1.7524
+      },
+      "CASTING": {
+        "enteredDaysAgo": 1.7524
+      }
+    },
+    "modelSnapshot": {
+      "order_id": "CUR-023",
+      "current_step": "casting",
+      "current_step_idx": 3,
+      "days_in_current_step": 1.7524348902084266,
+      "days_left_until_deadline": 11.67410905599537,
+      "quantity": 15,
+      "promised_days": 19,
+      "snapshot_dow": 5,
+      "product_type": "custom",
+      "delivery_region": "mindanao",
+      "days_spent_sales": 2.016585411263133,
+      "days_spent_pddaf": 1.7722632278237591,
+      "days_spent_molding": 1.784607414699938,
+      "days_spent_casting": 1.7524348902084266,
+      "days_spent_production": 0.0,
+      "days_spent_painting": 0.0,
+      "days_spent_packing": 0.0
+    }
+  },
+  {
+    "id": "CUR-004",
+    "clientName": "Norris Ltd",
+    "specs": "Custom bronze relief panel (x7)",
+    "priority": "normal",
+    "productType": "custom",
+    "deliveryRegion": "mindanao",
+    "quantity": 7,
+    "promisedDays": 19,
+    "currentStage": "CASTING",
+    "createdDaysAgo": 8.8105,
+    "daysLeft": 10.1895,
+    "stageOffsets": {
+      "SALES": {
+        "enteredDaysAgo": 8.8105,
+        "completedDaysAgo": 7.7185
+      },
+      "PDDAF": {
+        "enteredDaysAgo": 7.7185,
+        "completedDaysAgo": 3.9156
+      },
+      "MOLDING": {
+        "enteredDaysAgo": 3.9156,
+        "completedDaysAgo": 2.0646
+      },
+      "CASTING": {
+        "enteredDaysAgo": 2.0646
+      }
+    },
+    "modelSnapshot": {
+      "order_id": "CUR-004",
+      "current_step": "casting",
+      "current_step_idx": 3,
+      "days_in_current_step": 2.0645705337689333,
+      "days_left_until_deadline": 10.189529236967592,
+      "quantity": 7,
+      "promised_days": 19,
+      "snapshot_dow": 6,
+      "product_type": "custom",
+      "delivery_region": "mindanao",
+      "days_spent_sales": 1.091947161334062,
+      "days_spent_pddaf": 3.802954193141216,
+      "days_spent_molding": 1.850998874779867,
+      "days_spent_casting": 2.0645705337689333,
+      "days_spent_production": 0.0,
+      "days_spent_painting": 0.0,
+      "days_spent_packing": 0.0
+    }
+  },
+  {
+    "id": "CUR-006",
+    "clientName": "Middleton-Decker",
+    "specs": "Zinc-alloy brackets (x26)",
+    "priority": "normal",
+    "productType": "standard",
+    "deliveryRegion": "visayas",
+    "quantity": 26,
+    "promisedDays": 15,
+    "currentStage": "PRODUCTION",
+    "createdDaysAgo": 7.0735,
+    "daysLeft": 7.9265,
+    "stageOffsets": {
+      "SALES": {
+        "enteredDaysAgo": 7.0735,
+        "completedDaysAgo": 5.1065
+      },
+      "PDDAF": {
+        "enteredDaysAgo": 5.1065,
+        "completedDaysAgo": 3.956
+      },
+      "MOLDING": {
+        "enteredDaysAgo": 3.956,
+        "completedDaysAgo": 3.856
+      },
+      "CASTING": {
+        "enteredDaysAgo": 3.856,
+        "completedDaysAgo": 1.8956
+      },
+      "PRODUCTION": {
+        "enteredDaysAgo": 1.8956
+      }
+    },
+    "modelSnapshot": {
+      "order_id": "CUR-006",
+      "current_step": "production",
+      "current_step_idx": 4,
+      "days_in_current_step": 1.8955867715439103,
+      "days_left_until_deadline": 7.926499022245371,
+      "quantity": 26,
+      "promised_days": 15,
+      "snapshot_dow": 4,
+      "product_type": "standard",
+      "delivery_region": "visayas",
+      "days_spent_sales": 1.9670338845874944,
+      "days_spent_pddaf": 1.1504821308741624,
+      "days_spent_molding": 0.1,
+      "days_spent_casting": 1.9603981907429155,
+      "days_spent_production": 1.8955867715439103,
+      "days_spent_painting": 0.0,
+      "days_spent_packing": 0.0
+    }
+  },
+  {
+    "id": "CUR-025",
+    "clientName": "Hernandez, Lewis and Jenkins",
+    "specs": "Aluminium name plates (x8)",
+    "priority": "normal",
+    "productType": "standard",
+    "deliveryRegion": "visayas",
+    "quantity": 8,
+    "promisedDays": 15,
+    "currentStage": "PDDAF",
+    "createdDaysAgo": 1.5934,
+    "daysLeft": 13.4066,
+    "stageOffsets": {
+      "SALES": {
+        "enteredDaysAgo": 1.5934,
+        "completedDaysAgo": 0.9979
+      },
+      "PDDAF": {
+        "enteredDaysAgo": 0.9979
+      }
+    },
+    "modelSnapshot": {
+      "order_id": "CUR-025",
+      "current_step": "pddaf",
+      "current_step_idx": 1,
+      "days_in_current_step": 0.9979378653656428,
+      "days_left_until_deadline": 13.406636995324074,
+      "quantity": 8,
+      "promised_days": 15,
+      "snapshot_dow": 5,
+      "product_type": "standard",
+      "delivery_region": "visayas",
+      "days_spent_sales": 0.595425139304671,
+      "days_spent_pddaf": 0.9979378653656428,
+      "days_spent_molding": 0.0,
+      "days_spent_casting": 0.0,
+      "days_spent_production": 0.0,
+      "days_spent_painting": 0.0,
+      "days_spent_packing": 0.0
+    }
+  },
+  {
+    "id": "CUR-014",
+    "clientName": "Townsend Ltd",
+    "specs": "Made-to-order memorial plaque (x5)",
+    "priority": "normal",
+    "productType": "custom",
+    "deliveryRegion": "mindanao",
+    "quantity": 5,
+    "promisedDays": 19,
+    "currentStage": "SALES",
+    "createdDaysAgo": 0.8201,
+    "daysLeft": 18.1799,
+    "stageOffsets": {
+      "SALES": {
+        "enteredDaysAgo": 0.8201
+      }
+    },
+    "modelSnapshot": {
+      "order_id": "CUR-014",
+      "current_step": "sales",
+      "current_step_idx": 0,
+      "days_in_current_step": 0.8201411374676677,
+      "days_left_until_deadline": 18.179858862523147,
+      "quantity": 5,
+      "promised_days": 19,
+      "snapshot_dow": 6,
+      "product_type": "custom",
+      "delivery_region": "mindanao",
+      "days_spent_sales": 0.8201411374676677,
+      "days_spent_pddaf": 0.0,
+      "days_spent_molding": 0.0,
+      "days_spent_casting": 0.0,
+      "days_spent_production": 0.0,
+      "days_spent_painting": 0.0,
+      "days_spent_packing": 0.0
+    }
+  },
+  {
+    "id": "CUR-001",
+    "clientName": "Owens-Swanson",
+    "specs": "Cast iron fixtures (x72)",
+    "priority": "rush",
+    "productType": "standard",
+    "deliveryRegion": "luzon",
+    "quantity": 72,
+    "promisedDays": 12,
+    "currentStage": "PRODUCTION",
+    "createdDaysAgo": 5.0403,
+    "daysLeft": 6.9597,
+    "stageOffsets": {
+      "SALES": {
+        "enteredDaysAgo": 5.0403,
+        "completedDaysAgo": 3.6619
+      },
+      "PDDAF": {
+        "enteredDaysAgo": 3.6619,
+        "completedDaysAgo": 2.9005
+      },
+      "MOLDING": {
+        "enteredDaysAgo": 2.9005,
+        "completedDaysAgo": 1.9801
+      },
+      "CASTING": {
+        "enteredDaysAgo": 1.9801,
+        "completedDaysAgo": 0.3776
+      },
+      "PRODUCTION": {
+        "enteredDaysAgo": 0.3776
+      }
+    },
+    "modelSnapshot": {
+      "order_id": "CUR-001",
+      "current_step": "production",
+      "current_step_idx": 4,
+      "days_in_current_step": 0.3776446593631671,
+      "days_left_until_deadline": 6.9597008385763885,
+      "quantity": 72,
+      "promised_days": 12,
+      "snapshot_dow": 6,
+      "product_type": "standard",
+      "delivery_region": "luzon",
+      "days_spent_sales": 1.378358871443788,
+      "days_spent_pddaf": 0.7614366197606736,
+      "days_spent_molding": 0.9203919987082168,
+      "days_spent_casting": 1.60246701213803,
+      "days_spent_production": 0.3776446593631671,
+      "days_spent_painting": 0.0,
+      "days_spent_packing": 0.0
+    }
+  },
+  {
+    "id": "CUR-007",
+    "clientName": "Farmer Group",
+    "specs": "Galvanised mounting kits (x32)",
+    "priority": "high",
+    "productType": "standard",
+    "deliveryRegion": "visayas",
+    "quantity": 32,
+    "promisedDays": 12,
+    "currentStage": "SALES",
+    "createdDaysAgo": 0.2752,
+    "daysLeft": 11.7248,
+    "stageOffsets": {
+      "SALES": {
+        "enteredDaysAgo": 0.2752
+      }
+    },
+    "modelSnapshot": {
+      "order_id": "CUR-007",
+      "current_step": "sales",
+      "current_step_idx": 0,
+      "days_in_current_step": 0.2752053595882936,
+      "days_left_until_deadline": 11.724794640405094,
+      "quantity": 32,
+      "promised_days": 12,
+      "snapshot_dow": 2,
+      "product_type": "standard",
+      "delivery_region": "visayas",
+      "days_spent_sales": 0.2752053595882936,
+      "days_spent_pddaf": 0.0,
+      "days_spent_molding": 0.0,
+      "days_spent_casting": 0.0,
+      "days_spent_production": 0.0,
+      "days_spent_painting": 0.0,
+      "days_spent_packing": 0.0
+    }
+  },
+  {
+    "id": "CUR-009",
+    "clientName": "Reed-Harris",
+    "specs": "Custom bronze relief panel (x16)",
+    "priority": "high",
+    "productType": "custom",
+    "deliveryRegion": "luzon",
+    "quantity": 16,
+    "promisedDays": 19,
+    "currentStage": "PDDAF",
+    "createdDaysAgo": 3.8817,
+    "daysLeft": 15.1183,
+    "stageOffsets": {
+      "SALES": {
+        "enteredDaysAgo": 3.8817,
+        "completedDaysAgo": 2.3378
+      },
+      "PDDAF": {
+        "enteredDaysAgo": 2.3378
+      }
+    },
+    "modelSnapshot": {
+      "order_id": "CUR-009",
+      "current_step": "pddaf",
+      "current_step_idx": 1,
+      "days_in_current_step": 2.33782999025512,
+      "days_left_until_deadline": 15.118259922500002,
+      "quantity": 16,
+      "promised_days": 19,
+      "snapshot_dow": 4,
+      "product_type": "custom",
+      "delivery_region": "luzon",
+      "days_spent_sales": 1.5439100872433795,
+      "days_spent_pddaf": 2.33782999025512,
+      "days_spent_molding": 0.0,
+      "days_spent_casting": 0.0,
+      "days_spent_production": 0.0,
+      "days_spent_painting": 0.0,
+      "days_spent_packing": 0.0
+    }
+  },
+  {
+    "id": "CUR-024",
+    "clientName": "Perry-Bradley",
+    "specs": "Zinc-alloy brackets (x41)",
+    "priority": "high",
+    "productType": "standard",
+    "deliveryRegion": "mindanao",
+    "quantity": 41,
+    "promisedDays": 10,
+    "currentStage": "PDDAF",
+    "createdDaysAgo": 4.7815,
+    "daysLeft": 5.2185,
+    "stageOffsets": {
+      "SALES": {
+        "enteredDaysAgo": 4.7815,
+        "completedDaysAgo": 2.3984
+      },
+      "PDDAF": {
+        "enteredDaysAgo": 2.3984
+      }
+    },
+    "modelSnapshot": {
+      "order_id": "CUR-024",
+      "current_step": "pddaf",
+      "current_step_idx": 1,
+      "days_in_current_step": 2.3983675834746494,
+      "days_left_until_deadline": 5.218498892638889,
+      "quantity": 41,
+      "promised_days": 10,
+      "snapshot_dow": 4,
+      "product_type": "standard",
+      "delivery_region": "mindanao",
+      "days_spent_sales": 2.383133523884644,
+      "days_spent_pddaf": 2.3983675834746494,
+      "days_spent_molding": 0.0,
+      "days_spent_casting": 0.0,
+      "days_spent_production": 0.0,
+      "days_spent_painting": 0.0,
+      "days_spent_packing": 0.0
+    }
+  },
+  {
+    "id": "CUR-005",
+    "clientName": "Perez-Williams",
+    "specs": "Aluminium name plates (x10)",
+    "priority": "rush",
+    "productType": "standard",
+    "deliveryRegion": "luzon",
+    "quantity": 10,
+    "promisedDays": 12,
+    "currentStage": "PDDAF",
+    "createdDaysAgo": 5.9482,
+    "daysLeft": 6.0518,
+    "stageOffsets": {
+      "SALES": {
+        "enteredDaysAgo": 5.9482,
+        "completedDaysAgo": 5.7441
+      },
+      "PDDAF": {
+        "enteredDaysAgo": 5.7441
+      }
+    },
+    "modelSnapshot": {
+      "order_id": "CUR-005",
+      "current_step": "pddaf",
+      "current_step_idx": 1,
+      "days_in_current_step": 5.744077685969485,
+      "days_left_until_deadline": 6.051826238877315,
+      "quantity": 10,
+      "promised_days": 12,
+      "snapshot_dow": 0,
+      "product_type": "standard",
+      "delivery_region": "luzon",
+      "days_spent_sales": 0.2040960751441742,
+      "days_spent_pddaf": 5.744077685969485,
+      "days_spent_molding": 0.0,
+      "days_spent_casting": 0.0,
+      "days_spent_production": 0.0,
+      "days_spent_painting": 0.0,
+      "days_spent_packing": 0.0
+    }
+  }
+]

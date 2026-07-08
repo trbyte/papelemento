@@ -18,7 +18,8 @@ import {
   createProduct,
   getPerformanceMetrics,
   performAtomicAction,
-  seedDatabase
+  seedDatabase,
+  buildSnapshots
 } from './src/server_db';
 import { Stage, Role, PriorityLevel, STAGES } from './src/types';
 
@@ -161,8 +162,9 @@ async function startServer() {
 
   // POST Create Product (Sales only)
   app.post('/api/products', requireRoles(['Sales', 'Manufacturing Manager']), (req: AuthRequest, res: Response) => {
-    const { clientName, specs, customizationNotes, targetDeliveryDate, priority } = req.body;
-    
+    const { clientName, specs, customizationNotes, targetDeliveryDate, priority,
+            productType, deliveryRegion, quantity, promisedDays } = req.body;
+
     if (!clientName || !specs) {
       return res.status(400).json({ error: 'Client name and specifications are required.' });
     }
@@ -174,7 +176,11 @@ async function startServer() {
         specs,
         customizationNotes,
         targetDeliveryDate,
-        priority
+        priority,
+        productType,
+        deliveryRegion,
+        quantity: quantity != null ? Number(quantity) : undefined,
+        promisedDays: promisedDays != null ? Number(promisedDays) : undefined
       },
       user.role,
       user.username
@@ -489,6 +495,43 @@ async function startServer() {
   app.get('/api/reports', (req: Request, res: Response) => {
     evaluateAlerts();
     res.json(getPerformanceMetrics());
+  });
+
+  // GET Stall-detection scores — proxies in-progress orders to the Python
+  // XGBoost scoring sidecar and merges the predictions back per product.
+  // Fails soft: if the sidecar is unreachable, returns an empty result set with
+  // `available: false` so the UI can show a graceful "service offline" state.
+  const STALL_SERVICE_URL = process.env.STALL_SERVICE_URL || 'http://localhost:8000';
+  app.get('/api/stall/scores', async (req: Request, res: Response) => {
+    const snapshots = buildSnapshots(getProducts());
+    if (snapshots.length === 0) {
+      return res.json({ available: true, scores: [] });
+    }
+    try {
+      const upstream = await fetch(`${STALL_SERVICE_URL}/score`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ orders: snapshots }),
+        signal: AbortSignal.timeout(8000),
+      });
+      if (!upstream.ok) {
+        console.error(`[Stall] scoring service returned ${upstream.status}`);
+        return res.json({ available: false, scores: [] });
+      }
+      const data = await upstream.json() as { results: any[] };
+      const scores = (data.results || []).map((r) => ({
+        productId: r.order_id,
+        predicted_remaining_days: r.predicted_remaining_days,
+        late_probability: r.late_probability,
+        flag_as_stale: r.flag_as_stale,
+        top_reason: r.top_reason,
+        reasons: r.reasons,
+      }));
+      res.json({ available: true, scores });
+    } catch (err) {
+      console.error('[Stall] scoring service unreachable:', (err as Error).message);
+      res.json({ available: false, scores: [] });
+    }
   });
 
   // --- Vite integration for SPA ---
