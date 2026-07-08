@@ -21,10 +21,15 @@ import {
   HistoryLog, 
   Alert, 
   PerformanceSummary, 
-  Role, 
+  Role,
   Stage,
   STAGE_LABELS,
-  STAGES
+  STAGES,
+  StallScore,
+  ProductType,
+  DeliveryRegion,
+  PRODUCT_TYPES,
+  DELIVERY_REGIONS
 } from './types';
 import { 
   FolderGit, 
@@ -49,7 +54,11 @@ import {
   Send,
   Sliders,
   CheckCircle2,
-  AlertCircle
+  AlertCircle,
+  Gauge,
+  Flag,
+  ChevronDown,
+  ChevronRight
 } from 'lucide-react';
 
 const STAGE_SHORT_NAMES: Record<Stage, string> = {
@@ -87,7 +96,7 @@ export default function App() {
   const [authToken, setAuthToken] = useState<string>('');
 
   // Sidebar Tabs
-  const [sidebarTab, setSidebarTab] = useState<'overview' | 'incoming' | 'outgoing' | 'create' | 'analytics' | 'register'>('overview');
+  const [sidebarTab, setSidebarTab] = useState<'overview' | 'incoming' | 'outgoing' | 'create' | 'analytics' | 'register' | 'stall'>('overview');
   
   // Active product details view
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
@@ -104,6 +113,9 @@ export default function App() {
   const [newDocRemark, setNewDocRemark] = useState<string>('');
   const [newDocClient, setNewDocClient] = useState<string>('');
   const [newDocSpecs, setNewDocSpecs] = useState<string>('');
+  const [newDocProductType, setNewDocProductType] = useState<ProductType>('standard');
+  const [newDocRegion, setNewDocRegion] = useState<DeliveryRegion>('mindanao');
+  const [newDocQuantity, setNewDocQuantity] = useState<number>(50);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [dragActive, setDragActive] = useState<boolean>(false);
 
@@ -112,6 +124,9 @@ export default function App() {
   const [historyLogs, setHistoryLogs] = useState<HistoryLog[]>([]);
   const [alerts, setAlerts] = useState<Alert[]>([]);
   const [reports, setReports] = useState<PerformanceSummary | null>(null);
+  const [stallScores, setStallScores] = useState<StallScore[]>([]);
+  const [stallAvailable, setStallAvailable] = useState<boolean>(true);
+  const [expandedStallId, setExpandedStallId] = useState<string | null>(null);
   
   // UI States
   const [systemTime, setSystemTime] = useState<Date>(new Date());
@@ -193,11 +208,11 @@ export default function App() {
       const prodData = await prodRes.json();
       if (Array.isArray(prodData)) {
         setProducts(prodData);
-        // Sync selected product if currently open
-        if (selectedProduct) {
-          const fresh = prodData.find(p => p.id === selectedProduct.id);
-          if (fresh) setSelectedProduct(fresh);
-        }
+        // Sync the open product to its freshest copy via a functional update so
+        // fetchData does NOT depend on selectedProduct — otherwise setting it
+        // here would recreate fetchData and re-trigger the fetch effect, a
+        // feedback loop that compounds across consecutive open/back cycles.
+        setSelectedProduct(prev => prev ? (prodData.find(p => p.id === prev.id) || prev) : prev);
       }
 
       // History Logs (Fetched as single optimized request)
@@ -219,12 +234,24 @@ export default function App() {
       const reportsData = await reportsRes.json();
       setReports(reportsData);
 
+      // Stall-detection model scores (Python sidecar, fails soft)
+      try {
+        const stallRes = await fetch('/api/stall/scores', { headers });
+        const stallData = await stallRes.json();
+        setStallAvailable(!!stallData.available);
+        if (Array.isArray(stallData.scores)) {
+          setStallScores(stallData.scores);
+        }
+      } catch {
+        setStallAvailable(false);
+      }
+
     } catch (err) {
       console.error('Data sync error:', err);
     } finally {
       setIsLoading(false);
     }
-  }, [authToken, selectedProduct]);
+  }, [authToken]);
 
   useEffect(() => {
     if (authToken && isLoggedIn) {
@@ -283,7 +310,10 @@ export default function App() {
         specs: newDocSpecs,
         priority: newDocPriority,
         customizationNotes: newDocRemark,
-        initialStage: newDocDept
+        initialStage: newDocDept,
+        productType: newDocProductType,
+        deliveryRegion: newDocRegion,
+        quantity: newDocQuantity
       };
 
       const response = await fetch('/api/products', {
@@ -798,6 +828,25 @@ export default function App() {
                 <FolderGit className="w-4 h-4 shrink-0" />
                 <span>Central Register</span>
               </div>
+            </button>
+
+            <button
+              onClick={() => { setSelectedProduct(null); setSidebarTab('stall'); }}
+              className={`w-full px-4 py-3 rounded-xl text-xs font-bold tracking-tight transition-all flex items-center justify-between ${
+                sidebarTab === 'stall' && !selectedProduct
+                  ? 'bg-slate-900 text-white shadow-sm'
+                  : 'text-slate-600 hover:text-slate-900 hover:bg-slate-50'
+              }`}
+            >
+              <div className="flex items-center space-x-2.5">
+                <Gauge className="w-4 h-4 shrink-0" />
+                <span>Stall Detection</span>
+              </div>
+              {stallScores.filter(s => s.flag_as_stale).length > 0 && (
+                <span className="bg-rose-600 text-white text-[9px] font-black font-mono w-4 h-4 rounded-full flex items-center justify-center shrink-0">
+                  {stallScores.filter(s => s.flag_as_stale).length}
+                </span>
+              )}
             </button>
           </nav>
 
@@ -1546,11 +1595,55 @@ export default function App() {
                         <label className="text-[10px] font-bold text-slate-400 font-mono block mb-1.5 uppercase">
                           PRODUCT SPECIFICATIONS
                         </label>
-                        <input 
-                          type="text" 
+                        <input
+                          type="text"
                           placeholder="e.g., EcoCast Plaque Lot 50-A, 100x Glass Brackets"
-                          value={newDocSpecs} 
+                          value={newDocSpecs}
                           onChange={(e) => setNewDocSpecs(e.target.value)}
+                          className="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 focus:outline-none focus:ring-1 focus:ring-indigo-500"
+                        />
+                      </div>
+
+                      {/* Stall-detection attributes — fed to the AI risk model */}
+                      <div>
+                        <label className="text-[10px] font-bold text-slate-400 font-mono block mb-1.5 uppercase">
+                          PRODUCT TYPE
+                        </label>
+                        <select
+                          value={newDocProductType}
+                          onChange={(e) => setNewDocProductType(e.target.value as ProductType)}
+                          className="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 focus:outline-none focus:ring-1 focus:ring-indigo-500"
+                        >
+                          {PRODUCT_TYPES.map((t) => (
+                            <option key={t} value={t}>{t.charAt(0).toUpperCase() + t.slice(1)}</option>
+                          ))}
+                        </select>
+                      </div>
+
+                      <div>
+                        <label className="text-[10px] font-bold text-slate-400 font-mono block mb-1.5 uppercase">
+                          DELIVERY REGION
+                        </label>
+                        <select
+                          value={newDocRegion}
+                          onChange={(e) => setNewDocRegion(e.target.value as DeliveryRegion)}
+                          className="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 focus:outline-none focus:ring-1 focus:ring-indigo-500"
+                        >
+                          {DELIVERY_REGIONS.map((r) => (
+                            <option key={r} value={r}>{r.charAt(0).toUpperCase() + r.slice(1)}</option>
+                          ))}
+                        </select>
+                      </div>
+
+                      <div>
+                        <label className="text-[10px] font-bold text-slate-400 font-mono block mb-1.5 uppercase">
+                          QUANTITY
+                        </label>
+                        <input
+                          type="number"
+                          min={1}
+                          value={newDocQuantity}
+                          onChange={(e) => setNewDocQuantity(Math.max(1, Number(e.target.value) || 1))}
                           className="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 focus:outline-none focus:ring-1 focus:ring-indigo-500"
                         />
                       </div>
@@ -1714,6 +1807,200 @@ export default function App() {
                           </tbody>
                         </table>
                       </div>
+                    );
+                  })()}
+                </div>
+              )}
+
+              {/* SUB-VIEW: STALL DETECTION (AI model monitor) */}
+              {sidebarTab === 'stall' && (
+                <div className="bg-white border border-slate-200 rounded-2xl shadow-sm p-6 space-y-6">
+                  <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                    <div>
+                      <div className="flex items-center gap-2">
+                        <Gauge className="w-5 h-5 text-indigo-600" />
+                        <h2 className="font-display font-bold text-lg text-slate-900">Stall Detection</h2>
+                      </div>
+                      <p className="text-slate-500 text-xs mt-0.5">
+                        XGBoost model scoring every in-progress order — flags the ones to prioritize
+                        before their promised date slips.
+                      </p>
+                    </div>
+
+                    <div className="relative w-full md:w-80">
+                      <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+                      <input
+                        type="text"
+                        placeholder="Search client, specs, stage..."
+                        value={searchTerm}
+                        onChange={(e) => setSearchTerm(e.target.value)}
+                        className="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl pl-10 pr-4 py-2.5 focus:outline-none focus:ring-1 focus:ring-slate-900 focus:bg-white transition-all"
+                      />
+                    </div>
+                  </div>
+
+                  {!stallAvailable && (
+                    <div className="bg-amber-50/60 border border-amber-200 rounded-xl p-4 flex items-start gap-3">
+                      <AlertOctagon className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
+                      <div>
+                        <strong className="text-xs font-bold text-amber-900 block">Scoring service offline</strong>
+                        <p className="text-[11px] text-amber-800 leading-relaxed mt-0.5">
+                          The Python stall-detection sidecar isn't reachable. Start it with{' '}
+                          <code className="font-mono bg-amber-100 px-1 rounded">uvicorn scoring_service:app --port 8000</code>{' '}
+                          from the <code className="font-mono bg-amber-100 px-1 rounded">stall_detection/</code> folder.
+                        </p>
+                      </div>
+                    </div>
+                  )}
+
+                  {(() => {
+                    const scoreById: Record<string, StallScore> = {};
+                    stallScores.forEach(s => { scoreById[s.productId] = s; });
+
+                    const term = searchTerm.toLowerCase();
+                    const rows = products
+                      .filter(p => scoreById[p.id])
+                      .filter(p =>
+                        p.clientName.toLowerCase().includes(term) ||
+                        p.specs.toLowerCase().includes(term) ||
+                        p.id.toLowerCase().includes(term) ||
+                        p.currentStage.toLowerCase().includes(term)
+                      )
+                      .map(p => ({ product: p, score: scoreById[p.id] }))
+                      .sort((a, b) =>
+                        // Highest late probability first — a clean monotonic ramp
+                        // from most-likely-late down to safest.
+                        b.score.late_probability - a.score.late_probability
+                      );
+
+                    const flaggedCount = stallScores.filter(s => s.flag_as_stale).length;
+                    const scoredCount = stallScores.length;
+
+                    return (
+                      <>
+                        {/* Summary chips */}
+                        <div className="grid grid-cols-3 gap-4">
+                          <div className="bg-slate-50 border border-slate-200 rounded-xl p-4">
+                            <span className="text-[10px] font-mono font-bold tracking-wider text-slate-400 uppercase block">Orders scored</span>
+                            <p className="font-display font-black text-2xl text-slate-900 mt-1">{scoredCount}</p>
+                          </div>
+                          <div className="bg-rose-50 border border-rose-200 rounded-xl p-4">
+                            <span className="text-[10px] font-mono font-bold tracking-wider text-rose-500 uppercase block">Flagged to prioritize</span>
+                            <p className="font-display font-black text-2xl text-rose-600 mt-1">{flaggedCount}</p>
+                          </div>
+                          <div className="bg-slate-50 border border-slate-200 rounded-xl p-4">
+                            <span className="text-[10px] font-mono font-bold tracking-wider text-slate-400 uppercase block">Share flagged</span>
+                            <p className="font-display font-black text-2xl text-slate-900 mt-1">
+                              {scoredCount ? Math.round((flaggedCount / scoredCount) * 100) : 0}%
+                            </p>
+                          </div>
+                        </div>
+
+                        {rows.length === 0 ? (
+                          <div className="text-center py-12 border border-dashed border-slate-200 rounded-2xl text-slate-400 text-sm">
+                            {stallAvailable ? 'No scored in-progress orders match this search.' : 'No scores available while the service is offline.'}
+                          </div>
+                        ) : (
+                          <div className="overflow-x-auto border border-slate-100 rounded-xl">
+                            <table className="w-full text-left text-xs border-collapse">
+                              <thead>
+                                <tr className="bg-slate-50 border-b border-slate-100 font-mono text-slate-400 font-semibold uppercase tracking-wider">
+                                  <th className="px-4 py-3 w-8"></th>
+                                  <th className="px-4 py-3">Lot / Client</th>
+                                  <th className="px-4 py-3">Current stage</th>
+                                  <th className="px-4 py-3 text-center">Days left</th>
+                                  <th className="px-4 py-3 text-center">Pred. remaining</th>
+                                  <th className="px-4 py-3 text-center">Late %</th>
+                                  <th className="px-4 py-3 text-center">Model call</th>
+                                  <th className="px-4 py-3">Top reason</th>
+                                </tr>
+                              </thead>
+                              <tbody className="divide-y divide-slate-100 font-sans text-slate-600">
+                                {rows.map(({ product: p, score }) => {
+                                  const daysLeft = Math.ceil(
+                                    (new Date(p.targetDeliveryDate).getTime() - Date.now()) / (1000 * 60 * 60 * 24)
+                                  );
+                                  const latePct = Math.round(score.late_probability * 100);
+                                  const isOpen = expandedStallId === p.id;
+                                  return (
+                                    <React.Fragment key={p.id}>
+                                      <tr
+                                        onClick={() => setExpandedStallId(isOpen ? null : p.id)}
+                                        className={`cursor-pointer transition-colors ${score.flag_as_stale ? 'bg-rose-50/40 hover:bg-rose-50/70' : 'hover:bg-slate-50'}`}
+                                      >
+                                        <td className="px-4 py-3.5 text-slate-400">
+                                          {isOpen ? <ChevronDown className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
+                                        </td>
+                                        <td className="px-4 py-3.5">
+                                          <div className="font-bold text-slate-800 text-xs">{p.clientName}</div>
+                                          <div className="text-[10.5px] text-slate-400 font-mono">#{p.id} · {p.specs}</div>
+                                        </td>
+                                        <td className="px-4 py-3.5 font-mono text-[11px] font-bold text-indigo-600">
+                                          {STAGE_SHORT_NAMES[p.currentStage]}
+                                        </td>
+                                        <td className={`px-4 py-3.5 text-center font-mono font-bold ${daysLeft < 0 ? 'text-rose-600' : daysLeft <= 2 ? 'text-amber-600' : 'text-slate-600'}`}>
+                                          {daysLeft < 0 ? `${Math.abs(daysLeft)}d over` : `${daysLeft}d`}
+                                        </td>
+                                        <td className="px-4 py-3.5 text-center font-mono text-slate-700">
+                                          {score.predicted_remaining_days.toFixed(1)}d
+                                        </td>
+                                        <td className="px-4 py-3.5 text-center">
+                                          <span className={`font-mono font-bold ${latePct >= 60 ? 'text-rose-600' : latePct >= 40 ? 'text-amber-600' : 'text-emerald-600'}`}>
+                                            {latePct}%
+                                          </span>
+                                        </td>
+                                        <td className="px-4 py-3.5 text-center">
+                                          {score.flag_as_stale ? (
+                                            <span className="inline-flex items-center gap-1 bg-rose-100 text-rose-700 text-[9px] font-black font-mono uppercase px-2 py-0.5 rounded border border-rose-200">
+                                              <Flag className="w-3 h-3" /> Prioritize
+                                            </span>
+                                          ) : (
+                                            <span className="inline-flex items-center gap-1 bg-emerald-100 text-emerald-700 text-[9px] font-black font-mono uppercase px-2 py-0.5 rounded border border-emerald-200">
+                                              <CheckCircle className="w-3 h-3" /> On track
+                                            </span>
+                                          )}
+                                        </td>
+                                        <td className="px-4 py-3.5 text-[11px] text-slate-500 max-w-[180px] truncate">
+                                          {score.top_reason}
+                                        </td>
+                                      </tr>
+                                      {isOpen && (
+                                        <tr className="bg-slate-50/60">
+                                          <td colSpan={8} className="px-6 py-4">
+                                            <div className="space-y-3">
+                                              <div className="flex items-center gap-2 text-[10px] font-mono font-bold text-slate-400 uppercase tracking-widest">
+                                                <span>Why the model made this call</span>
+                                              </div>
+                                              <ul className="space-y-1.5">
+                                                {score.reasons.map((r, i) => (
+                                                  <li key={i} className="text-[12px] text-slate-700 leading-relaxed">{r}</li>
+                                                ))}
+                                              </ul>
+                                              <div className="flex flex-wrap gap-4 pt-2 border-t border-slate-200 mt-2 text-[11px] font-mono text-slate-500">
+                                                <span>Predicted remaining: <strong className="text-slate-800">{score.predicted_remaining_days.toFixed(1)} days</strong></span>
+                                                <span>Late probability: <strong className="text-slate-800">{latePct}%</strong></span>
+                                                <span>Product: <strong className="text-slate-800">{p.productType ?? '—'}</strong></span>
+                                                <span>Region: <strong className="text-slate-800">{p.deliveryRegion ?? '—'}</strong></span>
+                                                <span>Qty: <strong className="text-slate-800">{p.quantity ?? '—'}</strong></span>
+                                              </div>
+                                              <button
+                                                onClick={(e) => { e.stopPropagation(); setSelectedProduct(p); }}
+                                                className="mt-1 bg-slate-900 hover:bg-slate-800 text-white font-bold text-[11px] px-3.5 py-1.5 rounded-lg transition-colors"
+                                              >
+                                                Open order
+                                              </button>
+                                            </div>
+                                          </td>
+                                        </tr>
+                                      )}
+                                    </React.Fragment>
+                                  );
+                                })}
+                              </tbody>
+                            </table>
+                          </div>
+                        )}
+                      </>
                     );
                   })()}
                 </div>

@@ -6,3 +6,10 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Python (stall_detection sidecar)
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc

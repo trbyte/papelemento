@@ -5,19 +5,138 @@
 
 import fs from 'fs';
 import path from 'path';
-import { 
-  Product, 
-  HistoryLog, 
-  Alert, 
-  Stage, 
-  DocumentChecklistItem, 
-  PerformanceSummary, 
+import {
+  Product,
+  HistoryLog,
+  Alert,
+  Stage,
+  DocumentChecklistItem,
+  PerformanceSummary,
   StageMetrics,
   STAGES,
-  Role
+  Role,
+  ModelSnapshot,
+  PriorityLevel,
+  ProductType,
+  DeliveryRegion
 } from './types';
+import stallSeed from './seed_stall_orders.json';
 
 const DB_FILE = path.join(process.cwd(), 'data_store.json');
+
+// Shape of one record in seed_stall_orders.json (generated from the model's
+// current_orders.csv demo board by stall_detection/gen_seed_orders.py).
+interface StallSeedRecord {
+  id: string;
+  clientName: string;
+  specs: string;
+  priority: PriorityLevel;
+  productType: ProductType;
+  deliveryRegion: DeliveryRegion;
+  quantity: number;
+  promisedDays: number;
+  currentStage: string;
+  createdDaysAgo: number;
+  daysLeft: number;
+  stageOffsets: Record<string, { enteredDaysAgo: number; completedDaysAgo?: number }>;
+  modelSnapshot: ModelSnapshot;
+}
+
+const DAY_MS = 1000 * 60 * 60 * 24;
+
+// ---------------------------------------------------------------------------
+// Stall-detection feature mapping
+// ---------------------------------------------------------------------------
+
+// Convert JS getDay() (Sun=0..Sat=6) to Python weekday() (Mon=0..Sun=6),
+// which is what the model was trained on for snapshot_dow.
+function pythonWeekday(d: Date): number {
+  return (d.getDay() + 6) % 7;
+}
+
+/**
+ * Derive the raw model feature snapshot from an app Product's stage timestamps.
+ *
+ * Used for orders CREATED inside the app. The 30 seeded demo orders instead
+ * carry a verbatim `modelSnapshot` copied from current_orders.csv (Option A),
+ * so their scores match the Streamlit monitor exactly — see productSnapshot().
+ */
+export function deriveSnapshot(product: Product): ModelSnapshot {
+  const now = Date.now();
+  const currentIdx = STAGES.indexOf(product.currentStage);
+
+  const daysSpent: Record<string, number> = {};
+  STAGES.forEach((stage, i) => {
+    const ts = product.stageTimestamps?.[stage] || {};
+    let spent = 0;
+    if (i < currentIdx) {
+      const entered = ts.enteredAt ? new Date(ts.enteredAt).getTime() : undefined;
+      const nextEntered = product.stageTimestamps?.[STAGES[i + 1]]?.enteredAt;
+      const exit = nextEntered
+        ? new Date(nextEntered).getTime()
+        : ts.managerApprovedAt ? new Date(ts.managerApprovedAt).getTime()
+        : ts.workCompletedAt ? new Date(ts.workCompletedAt).getTime()
+        : entered;
+      if (entered !== undefined && exit !== undefined) {
+        spent = Math.max(0, (exit - entered) / DAY_MS);
+      }
+    } else if (i === currentIdx) {
+      const entered = ts.enteredAt ? new Date(ts.enteredAt).getTime() : new Date(product.createdAt).getTime();
+      spent = Math.max(0, (now - entered) / DAY_MS);
+    }
+    daysSpent[`days_spent_${stage.toLowerCase()}`] = Number(spent.toFixed(4));
+  });
+
+  const daysInCurrent = daysSpent[`days_spent_${product.currentStage.toLowerCase()}`] || 0;
+  const daysLeft = (new Date(product.targetDeliveryDate).getTime() - now) / DAY_MS;
+
+  // promised_days: prefer the stored value, else the original promised window
+  // (target delivery minus order creation).
+  const promised = product.promisedDays
+    ?? Math.max(3, Math.round((new Date(product.targetDeliveryDate).getTime() - new Date(product.createdAt).getTime()) / DAY_MS));
+
+  return {
+    order_id: product.id,
+    current_step: product.currentStage.toLowerCase(),
+    current_step_idx: currentIdx,
+    days_in_current_step: Number(daysInCurrent.toFixed(4)),
+    days_left_until_deadline: Number(daysLeft.toFixed(4)),
+    quantity: product.quantity ?? 50,
+    promised_days: promised,
+    snapshot_dow: pythonWeekday(new Date()),
+    product_type: product.productType ?? 'standard',
+    delivery_region: product.deliveryRegion ?? 'mindanao',
+    days_spent_sales: daysSpent['days_spent_sales'],
+    days_spent_pddaf: daysSpent['days_spent_pddaf'],
+    days_spent_molding: daysSpent['days_spent_molding'],
+    days_spent_casting: daysSpent['days_spent_casting'],
+    days_spent_production: daysSpent['days_spent_production'],
+    days_spent_painting: daysSpent['days_spent_painting'],
+    days_spent_packing: daysSpent['days_spent_packing'],
+  };
+}
+
+/**
+ * The snapshot to send to the scoring service for one product: the stored
+ * verbatim CSV snapshot when present (seeded demo orders), else derived live.
+ */
+export function productSnapshot(product: Product): ModelSnapshot {
+  if (product.modelSnapshot) {
+    // keep order_id aligned to the app's product id
+    return { ...product.modelSnapshot, order_id: product.id };
+  }
+  return deriveSnapshot(product);
+}
+
+export function buildSnapshots(list: Product[]): ModelSnapshot[] {
+  // Score orders that (a) are still in progress and (b) carry model attributes:
+  // the seeded stall-detection demo set (has modelSnapshot) plus any order
+  // created inside the app (createProduct sets productType). Legacy workflow
+  // seed products without these fields are left out of the ML module.
+  return list
+    .filter(p => p.currentStatus !== 'delivered' && (p.modelSnapshot || p.productType))
+    .map(productSnapshot);
+}
 
 // Memory storage cache
 let products: Product[] = [];
@@ -368,6 +487,80 @@ export function seedDatabase() {
 
   products.push(p1, p2, p3, p4, p5);
 
+  // --- Stall-detection demo board: the 30 in-progress orders from the model's
+  // current_orders.csv, seeded as real Products so they appear in the Central
+  // Register AND get scored by the XGBoost service. Each carries its verbatim
+  // model feature snapshot (Option A) so scores match the Streamlit monitor.
+  (stallSeed as StallSeedRecord[]).forEach((rec) => {
+    const currentStage = rec.currentStage as Stage;
+    const currentIdx = STAGES.indexOf(currentStage);
+    const checklists = initializeAllChecklists();
+
+    const stageTimestamps: Product['stageTimestamps'] = {} as Product['stageTimestamps'];
+    STAGES.forEach((stage) => {
+      const off = rec.stageOffsets[stage];
+      const idx = STAGES.indexOf(stage);
+      if (!off) {
+        stageTimestamps[stage] = {};
+        return;
+      }
+      if (idx < currentIdx) {
+        // completed prior stage — mark its checklist uploaded
+        checklists[stage].forEach((doc) => {
+          doc.uploaded = true;
+          doc.fileName = `${doc.name.replace(/\s+/g, '_')}_signed.pdf`;
+          doc.fileUrl = `/uploads/${doc.fileName}`;
+          doc.uploadedAt = daysAgo(off.enteredDaysAgo);
+        });
+        stageTimestamps[stage] = {
+          enteredAt: daysAgo(off.enteredDaysAgo),
+          workCompletedAt: off.completedDaysAgo != null ? daysAgo(off.completedDaysAgo) : undefined,
+          headCheckedAt: off.completedDaysAgo != null ? daysAgo(off.completedDaysAgo) : undefined,
+          managerApprovedAt: off.completedDaysAgo != null ? daysAgo(off.completedDaysAgo) : undefined,
+        };
+      } else if (idx === currentIdx) {
+        stageTimestamps[stage] = {
+          enteredAt: daysAgo(off.enteredDaysAgo),
+          workStartedAt: daysAgo(off.enteredDaysAgo),
+        };
+      } else {
+        stageTimestamps[stage] = {};
+      }
+    });
+
+    products.push({
+      id: rec.id,
+      clientName: rec.clientName,
+      specs: rec.specs,
+      customizationNotes: '',
+      targetDeliveryDate: daysAhead(rec.daysLeft),
+      currentStage,
+      currentStatus: 'in-progress',
+      priority: rec.priority,
+      customizationRequests: [],
+      documents: checklists,
+      stageTimestamps,
+      createdAt: daysAgo(rec.createdDaysAgo),
+      updatedAt: daysAgo(rec.stageOffsets[currentStage]?.enteredDaysAgo ?? 0),
+      productType: rec.productType,
+      deliveryRegion: rec.deliveryRegion,
+      quantity: rec.quantity,
+      promisedDays: rec.promisedDays,
+      modelSnapshot: rec.modelSnapshot,
+    });
+
+    historyLogs.push({
+      id: `log-${rec.id}`,
+      productId: rec.id,
+      action: 'REGISTER',
+      stage: 'SALES',
+      performedByRole: 'Sales',
+      performedByUserName: 'sales_agent1',
+      timestamp: daysAgo(rec.createdDaysAgo),
+      details: `Registered ${rec.productType} order for ${rec.clientName}.`,
+    });
+  });
+
   // Write base history logs
   historyLogs.push(
     // Product 1
@@ -595,7 +788,12 @@ export function createProduct(data: Partial<Product>, role: Role, username: stri
       PDDAF: {}, MOLDING: {}, CASTING: {}, PRODUCTION: {}, PAINTING: {}, PACKING: {}
     },
     createdAt: nowStr,
-    updatedAt: nowStr
+    updatedAt: nowStr,
+    // Stall-detection attributes so newly created orders are scorable too.
+    productType: data.productType || 'standard',
+    deliveryRegion: data.deliveryRegion || 'mindanao',
+    quantity: data.quantity ?? 50,
+    promisedDays: data.promisedDays
   };
 
   products.push(newProduct);

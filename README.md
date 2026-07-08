@@ -64,6 +64,32 @@ In the header, the following custom utility buttons are available:
 
 ---
 
+## 📊 Stall Detection Module (ML Risk Monitor)
+
+Beyond the heuristic Watchdog, the app integrates a trained **XGBoost stall-detection
+model** as a native dashboard module (**Stall Detection** in the sidebar, visible to all
+roles). It scores every in-progress order and flags the ones to prioritize before their
+promised date slips — showing predicted remaining days, late probability, a
+prioritize/on-track call, and a plain-language "why" breakdown per order.
+
+> 📄 **Full technical deep-dive** (why this approach, mock-data generation, data prep,
+> training, testing, per-parameter derivation): [stall_detection/STALL_DETECTION.md](stall_detection/STALL_DETECTION.md).
+
+- **Models**: `stall_detection/` holds two pre-trained models — a regressor (remaining
+  days) and a classifier (late probability) — fused into a single `flag_as_stale` call.
+- **Serving**: a small **FastAPI sidecar** (`stall_detection/scoring_service.py`) loads
+  the models and exposes `POST /score`; the Node backend proxies to it at
+  `GET /api/stall/scores` and **fails soft** (shows an "offline" banner) if it isn't running.
+- **Data**: a curated **15-order** subset of the model's demo board (`current_orders.csv`)
+  is seeded as **real app products** carrying their verbatim feature snapshot, so their
+  scores match the standalone monitor exactly. The subset samples the model's late-%
+  range smoothly (~2% → ~99%, only one near-certain order) so the spread is visible in the
+  demo (edit `SELECTED_ORDER_IDS` in `stall_detection/gen_seed_orders.py` and re-run it to
+  change the mix). Only orders carrying model attributes are scored — the legacy workflow
+  seed lots are left out of the ML module. Newly created orders are scored live from their
+  stage timestamps — which is why the **Create** form now collects Product type / Delivery
+  region / Quantity.
+
 ## ⚙️ Running Locally
 
 1. **Install dependencies**:
@@ -71,8 +97,21 @@ In the header, the following custom utility buttons are available:
    npm install
    ```
 
-2. **Run the application (Full-Stack dev mode)**:
+2. **Start the stall-detection scoring sidecar** (Python, in a separate terminal):
+   ```bash
+   cd stall_detection
+   pip install -r requirements.txt          # first run only (or use the bundled .venv)
+   python -m uvicorn scoring_service:app --port 8000
+   ```
+   Or from the project root: `npm run dev:stall`. Override its URL with the
+   `STALL_SERVICE_URL` env var (defaults to `http://localhost:8000`). The app runs fine
+   without it — the Stall Detection tab just shows a "service offline" state.
+
+3. **Run the application (Full-Stack dev mode)**:
    ```bash
    npm run dev
    ```
    Both the Express REST server and Vite asset manager will boot concurrently on **Port 3000**.
+
+> **Note**: If you have an existing `data_store.json` from before this module, click the
+> **Seed Reset** (↻) button in the header once to reseed with the 15 scored demo orders.
